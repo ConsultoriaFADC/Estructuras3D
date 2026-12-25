@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# DLL de AutoCAD: son de Autodesk; se usan desde la instalación local (AcadInstallPath)
+Resource/Referencias/

@@ -25,7 +25,7 @@ Base SQLite con normas INECEL, del Ministerio y de la EEQ: estructuras, redes so
 - Cada dato lleva documento y página. No añadas valores sin fuente.
 
 ## Entorno y cómo probar
-- Requiere Visual Studio en Windows con el SDK de **.NET 10**, y AutoCAD 2027 instalado (o las DLL vendored en `Resource/Referencias/2027/inc`, apuntadas por `AcadInstallPath` en el `.csproj`).
+- Requiere Visual Studio en Windows con el SDK de **.NET 10**, y AutoCAD 2027 instalado. Las DLL se toman de esa instalación; si está en otra carpeta, compile con `-p:AcadInstallPath="<ruta>"`. No se suben al repositorio: son de Autodesk.
 - Perfil de depuración **"Perfil 1"**: F5 abre AutoCAD 2027 y corre `test.SCR` (hace `NETLOAD` del plugin y abre `SG0.dwg`).
 - En la consola de AutoCAD, escribir `CABINA` abre la paleta; ajustar parámetros y generar.
 - No hay CI configurada; las pruebas son manuales en AutoCAD.
