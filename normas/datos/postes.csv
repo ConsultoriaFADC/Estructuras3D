@@ -1,0 +1,10 @@
+material,forma,altura_m,rotura_kg,factor_seguridad,empotramiento_m,autosoportante,codigo_eeq,documento,pagina
+Hormigón,circular,10,400,2,1.5,0,02420410,eeq-seccion-c-i-2024-10-18-signed,7
+Hormigón,circular,12,500,2,1.7,0,02420512,eeq-seccion-c-i-2024-10-18-signed,11
+Hormigón,circular,14,500,2,1.9,0,02420514,eeq-seccion-c-i-2024-10-18-signed,15
+Hormigón,circular,10,2000,2,1.5,1,02422010,eeq-seccion-c-i-2024-10-18-signed,19
+Hormigón,circular,12,2000,2,1.7,1,02422012,eeq-seccion-c-i-2024-10-18-signed,23
+Hormigón,circular,14,2000,2,1.9,1,02422014,eeq-seccion-c-i-2024-10-18-signed,27
+Fibra de vidrio,circular,10,400,2,1.5,0,02460410,eeq-seccion-c-i-2024-10-18-signed,31
+Fibra de vidrio,circular,12,500,2,1.7,0,02460512,eeq-seccion-c-i-2024-10-18-signed,34
+Fibra de vidrio,circular,14,500,2,1.9,0,02460514,eeq-seccion-c-i-2024-10-18-signed,37

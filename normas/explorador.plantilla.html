@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estructuras de distribución</title>
+<meta name="claude:search" content="Catálogo navegable de estructuras de redes eléctricas de distribución del Ecuador. Se filtra por fases, calibre, vano y ángulo; cada estructura se gira y se separa en piezas en 3D, con sus límites, lo que exige la lámina y sus materiales. Permite sumar los materiales de un proyecto. También: explorador de normas INECEL, unidades de construcción, despiece.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1210);--ink:light-dark(#1d1513,#f6efec);--sub:light-dark(#66574f,#b9a79f);--line:light-dark(#ddd3ce,#43322c);--soft:light-dark(#f5efec,#271b18);--brand:#6d2918;--acc:light-dark(#0050c8,#7db4ff);--accink:light-dark(#fff,#0b1a30);--warn:light-dark(#a32100,#ff9d80);--sky:light-dark(#dcebf7,#22313d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.cod{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+button,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 12px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{background:var(--brand);color:#fff;padding:20px max(3vw,16px)}
+header>div,main{max-width:1560px;margin:auto}
+header h1{font-size:clamp(32px,4.4vw,46px)}
+header p{margin:6px 0 14px;max-width:64ch}
+#q{width:100%;font-size:18px;min-height:52px;color:var(--ink);border:0}
+main{padding:0 max(3vw,16px) 48px}
+form{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;padding:16px 0;border-bottom:1px solid var(--line)}
+form label{display:grid;gap:3px;font-size:14px;color:var(--sub);flex:1 1 128px}
+form label>*{color:var(--ink);width:100%}
+form button{flex:0 0 auto}
+#cuenta{margin:14px 0 0;color:var(--sub)}
+#vista{display:grid;gap:0 32px}
+h2{font-size:24px;margin:22px 0 10px}
+.rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}
+.rej button{display:block;text-align:start;padding:0 0 10px;overflow:hidden;line-height:1.3}
+.rej canvas,.rej svg{display:block;width:100%;aspect-ratio:4/3;background:var(--sky)}
+.rej span{display:block;padding:0 10px;font-size:14px;color:var(--sub)}
+.rej .cod{font-size:26px;color:var(--ink);padding-top:8px}
+.rej button[aria-current=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.rej b{color:var(--warn);font-weight:600}
+#det{background:var(--bg)}
+#det>.cab{display:flex;gap:8px;align-items:center;padding:12px 0}
+#det .cab .cod{font-size:40px;flex:1;outline:0}
+#det .cab button{min-width:44px}
+#lienzo{position:relative;background:var(--sky);border-radius:8px;overflow:hidden;height:min(52vh,520px)}
+#lienzo canvas,#lienzo svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#pieza{position:absolute;inset:auto 10px 10px;margin:0;background:var(--bg);padding:6px 10px;border-radius:6px;font-size:15px;width:fit-content;max-width:calc(100% - 20px)}
+.sep{display:flex;gap:12px;align-items:center;margin:10px 0}
+.sep input{flex:1;padding:0;accent-color:var(--acc);border:0;background:none}
+.exige{background:var(--soft);padding:10px 14px;border-radius:8px;margin:12px 0}
+.exige p{margin:2px 0}.exige strong{color:var(--warn)}
+h3{font-size:21px;margin:20px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:start;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--sub);font-size:14px}
+td.num,th.num{text-align:end;white-space:nowrap}
+tr.pz{cursor:pointer}tr.pz[aria-selected=true]{background:var(--soft)}tr.pz button{all:unset;cursor:pointer}tr.pz button:focus-visible{outline:3px solid var(--acc)}
+a{color:var(--acc)}
+.pri{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
+.fila{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+#lista input{width:76px}
+.nota{color:var(--sub);font-size:15px;max-width:75ch}
+@media(min-width:1000px){#vista{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}#det{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:0 4px 24px}#cerrar{display:none}}
+@media(max-width:999px){#det{position:fixed;inset:0;z-index:5;overflow-y:auto;padding:0 16px 32px}#det:not(.abierto){display:none}#det>.cab{position:sticky;top:0;background:var(--bg);z-index:2}#lienzo{height:44vh}body.fijo{overflow:hidden}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Estructuras de distribución</h1>
+<p>Escriba su caso y vea qué estructuras lo admiten. Toque una para girarla, separar sus piezas y ver sus materiales.</p>
+<input id="q" type="search" placeholder="Buscar: 3CP, CP2, volado, aislador rollo…" aria-label="Buscar estructura, código antiguo o material">
+</div></header>
+<main>
+<form id="filtros">
+<label>Red<select id="f-red"><option value="">Todas</option><option value="3">MT trifásica</option><option value="1">MT monofásica</option><option value="E">BT en bastidor</option><option value="P">BT preensamblada</option></select></label>
+<label>Función<select id="f-fun"><option value="">Todas</option><option value="paso">Paso</option><option value="angulo">Ángulo</option><option value="terminal">Terminal</option><option value="doble_retencion">Doble retención</option><option value="derivacion">Derivación</option></select></label>
+<label>Calibre ACSR<select id="f-cal"><option value="">Cualquiera</option><option>4</option><option>2</option><option>1/0</option><option>2/0</option><option>3/0</option><option>4/0</option><option>266.8</option><option>336.4</option></select></label>
+<label>Vano (m)<input id="f-vano" type="number" inputmode="decimal" min="0" placeholder="70"></label>
+<label>Ángulo (°)<input id="f-ang" type="number" inputmode="decimal" min="0" max="90" placeholder="8"></label>
+<label>Norma<select id="f-nor"><option value="MINISTERIO">Ministerio (con 3D)</option><option value="EEQ">EEQ</option><option value="INECEL-1980">INECEL 1980</option><option value="INECEL-1974-LINEAS">INECEL 1974, líneas</option><option value="INECEL-1974-REDES">INECEL 1974, redes</option></select></label>
+<button type="button" id="limpiar">Limpiar</button>
+</form>
+<div id="vista">
+<section aria-label="Estructuras"><p id="cuenta" role="status"></p><div id="grupos"></div></section>
+<aside id="det" aria-label="Detalle"></aside>
+</div>
+<section id="lista" aria-label="Lista del proyecto"></section>
+<p class="nota">Predimensionamiento: debe revisarlo un profesional y manda la norma vigente de su distribuidora. Las formas de porcelana y fundición son aproximadas. No se dibujan el tensor, la puesta a tierra ni el resto del poste.</p>
+</main>
+<script>
+{
+'use strict';
+const D = /*DATOS*/null, M = /*MALLAS*/null;
+const $ = i => document.getElementById(i), esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), num = v => String(v).replace('.', ',');
+const CAL = ['4', '2', '1/0', '2/0', '3/0', '4/0', '266.8', '336.4'];
+const FUN = { paso: 'Paso', angulo: 'Ángulo', terminal: 'Terminal', doble_retencion: 'Doble retención', derivacion: 'Derivación' };
+const DIS = { centrada: 'centradas', semicentrada: 'semicentradas', volado: 'en volado', bandera: 'en bandera', dos_postes: 'de dos postes', tres_postes: 'de tres postes', doble_circuito: 'de doble circuito' };
+const OD = Object.keys(DIS), OF = Object.keys(FUN), porId = Object.fromEntries(D.e.map(e => [e.id, e]));
+const llano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const guarda = (k, v) => { try { localStorage.setItem('normas-' + k, JSON.stringify(v)); } catch {} }, lee = (k, d) => { try { return JSON.parse(localStorage.getItem('normas-' + k)) ?? d; } catch { return d; } };
+for (const e of D.e) e.busca = llano([e.id, e.codigo, e.unidad_construccion, e.nombre, ...(e.equivale_a || []), ...(D.m[e.id] || []).map(m => m.d)].join(' '));
+
+/* ---- Selección: la misma regla que consulta.py ---- */
+const cumple = (e, c) => {
+  const L = (e.limites || []).filter(l => (!c.cal || !l.calibre || l.calibre === c.cal) && (!l.kv || l.kv === '22') && (l.neutro === undefined || l.neutro === 1));
+  return L.some(l => {
+    if (c.v !== null && (c.v < l.vano_min_m || (l.vano_max_m !== undefined && c.v > l.vano_max_m))) return false;
+    // «hasta 80 m» incluye los 80: en el borde manda el primer rango.
+    if (c.v !== null && l.vano_min_m > 0 && c.v === l.vano_min_m && L.some(b => b.calibre === l.calibre && b.vano_max_m === l.vano_min_m)) return false;
+    return c.a === null || e.funcion === 'terminal' || l.angulo_max === undefined || (c.a >= l.angulo_min && c.a <= l.angulo_max);
+  });
+};
+const caso = () => { const n = i => $(i).value.trim() === '' ? null : +$(i).value; return { q: llano($('q').value).split(/\s+/).filter(Boolean), red: $('f-red').value, fun: $('f-fun').value, cal: $('f-cal').value, v: n('f-vano'), a: n('f-ang'), nor: $('f-nor').value }; };
+const filtra = c => D.e.filter(e => e.fuente === c.nor && (!c.red || (e.nivel === 'MT' ? String(e.fases) === c.red : (e.disposicion === 'preensamblada' ? 'P' : 'E') === c.red)) &&
+  (!c.fun || e.funcion === c.fun) && c.q.every(p => e.busca.includes(p)) && ((!c.cal && c.v === null && c.a === null) || cumple(e, c)));
+const familia = e => e.nivel === 'BT' ? (e.disposicion === 'preensamblada' ? 'Bajo voltaje preensamblado' : 'Bajo voltaje en bastidor') : `${e.fases === 3 ? 'Trifásicas' : 'Monofásicas'} ${DIS[e.disposicion] || e.disposicion}`;
+const orden = e => (e.nivel === 'BT' ? 200 + (e.disposicion === 'preensamblada' ? 10 : 0) : (e.fases === 3 ? 0 : 100) + OD.indexOf(e.disposicion)) * 1000 + (e.vias || 0) * 10 + OF.indexOf(e.funcion);
+const uso = l => (l.vano_max_m === undefined ? (l.vano_min_m ? `desde ${num(l.vano_min_m)} m` : 'sin vano máximo') : l.vano_min_m ? `${num(l.vano_min_m)} a ${num(l.vano_max_m)} m` : `hasta ${num(l.vano_max_m)} m`);
+const angulo = l => l.angulo_max === undefined ? '' : l.angulo_max === 0 ? '0°' : `${num(l.angulo_min)} a ${num(l.angulo_max)}°`;
+const eeq = e => porId['EEQ-' + e.codigo];
+const resumen = (e, c) => { if (!e.limites && e.fuente === 'MINISTERIO' && eeq(e)?.limites) return 'EEQ: ' + resumen(eeq(e), c); const L = e.limites || [], l = L.find(l => l.calibre === (c.cal || '1/0') && (c.v === null || l.vano_max_m === undefined || c.v <= l.vano_max_m)) || L[0]; return l ? [uso(l), angulo(l)].filter(Boolean).join(' · ') : 'Hoja sin límites'; };
+const exigeTensor = e => (e.requisitos || (e.fuente === 'MINISTERIO' && e.nivel === 'MT' && eeq(e)?.requisitos) || []).find(r => r.requisito === 'tensor');
+
+/* ---- 3D (WebGL2, un solo contexto que se copia a cada lienzo) ---- */
+const gl = (() => { const c = document.createElement('canvas'); return c.getContext('webgl2', { antialias: true, preserveDrawingBuffer: true, alpha: true, premultipliedAlpha: true }); })();
+let P3 = null;
+if (gl) {
+  const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; }, p = gl.createProgram();
+  gl.attachShader(p, sh(gl.VERTEX_SHADER, `#version 300 es
+in vec3 p; uniform mat4 vp; uniform mat3 r; uniform vec3 o; uniform float e; out vec3 w; void main(){ w = r*(p*e)+o; gl_Position = vp*vec4(w,1.); }`));
+  gl.attachShader(p, sh(gl.FRAGMENT_SHADER, `#version 300 es
+precision highp float; in vec3 w; uniform vec3 c; uniform vec3 ojo; uniform float plano; out vec4 f;
+void main(){ if(plano>.5){ f=vec4(c,1.); return; } vec3 n=normalize(cross(dFdx(w),dFdy(w))), v=normalize(ojo-w); if(dot(n,v)<0.) n=-n;
+float d=max(dot(n,normalize(vec3(-.5,-.55,.8))),0.), s=pow(max(dot(n,normalize(v+vec3(-.4,-.5,.8))),0.),28.); f=vec4(c*(.42+.62*d)+s*.16,1.); }`));
+  gl.linkProgram(p); gl.useProgram(p); gl.enable(gl.DEPTH_TEST);
+  const u = k => gl.getUniformLocation(p, k), bin = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
+  P3 = { u: { vp: u('vp'), r: u('r'), o: u('o'), e: u('e'), c: u('c'), ojo: u('ojo'), plano: u('plano') }, a: gl.getAttribLocation(p, 'p'), f: [], bin };
+}
+const forma = i => P3.f[i] ??= (() => {
+  const m = M.formas[i], v = new Int16Array(P3.bin(m.v)), t = new Uint16Array(P3.bin(m.t)), va = gl.createVertexArray(); gl.bindVertexArray(va);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, v, gl.STATIC_DRAW); gl.enableVertexAttribArray(P3.a); gl.vertexAttribPointer(P3.a, 3, gl.SHORT, false, 0, 0);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, t, gl.STATIC_DRAW);
+  let lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (let k = 0; k < v.length; k++) { const j = k % 3, x = v[k] * m.e; if (x < lo[j]) lo[j] = x; if (x > hi[j]) hi[j] = x; }
+  return { va, n: t.length, e: m.e, c: [1, 3, 5].map(k => parseInt(m.c.slice(k, k + 2), 16) / 255), lo, hi };
+})();
+const unit = v => { const l = Math.hypot(...v); return v.map(x => x / l); }, cruz = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], punto = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const mod = {};
+const modelo = id => mod[id] ??= (() => {
+  const cs = D.d[id].map(([n, d, o, x, z, ex]) => { x = unit(x); z = unit(z); const y = cruz(z, x), f = forma(M.cuerpos[id][n]); return { n, d, o, ex, f, r: [...x, ...y, ...z] }; });
+  const caja = s => { const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (const c of cs) for (let k = 0; k < 8; k++) { const p = [0, 1, 2].map(j => k >> j & 1 ? c.f.hi[j] : c.f.lo[j]); if (c.n === 'poste') p[2] = Math.max(p[2], c.f.hi[2] - 1); for (let j = 0; j < 3; j++) { const q = c.r[j] * p[0] + c.r[3 + j] * p[1] + c.r[6 + j] * p[2] + c.o[j] + c.ex[j] * s; lo[j] = Math.min(lo[j], q); hi[j] = Math.max(hi[j], q); } } return [lo, hi]; };
+  return { cs, c0: caja(0), c1: caja(1) };
+})();
+const VISTA = { az: -2.2, el: .33, zoom: 1 };
+function dibuja(id, w, h, v, s, sel, ids) {
+  const m = modelo(id), mez = (i, j) => m.c0[i][j] * (1 - s) + m.c1[i][j] * s, lo = [0, 1, 2].map(j => mez(0, j)), hi = [0, 1, 2].map(j => mez(1, j)), cen = lo.map((x, j) => (x + hi[j]) / 2), R = Math.hypot(...lo.map((x, j) => hi[j] - x)) / 2;
+  if (gl.canvas.width < w || gl.canvas.height < h) { gl.canvas.width = Math.max(w, gl.canvas.width); gl.canvas.height = Math.max(h, gl.canvas.height); }
+  gl.viewport(0, gl.canvas.height - h, w, h); gl.disable(gl.SCISSOR_TEST); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  const dir = [Math.cos(v.el) * Math.cos(v.az), Math.cos(v.el) * Math.sin(v.az), Math.sin(v.el)], fr = dir.map(x => -x), der = unit(cruz(fr, [0, 0, 1])), arr = cruz(der, fr);
+  const tg = .22, k = Math.min(1, w / h), dist = R / tg / k / v.zoom * .86, ojo = cen.map((x, j) => x + dir[j] * dist), n = Math.max(dist - R * 1.6, 20), f = dist + R * 1.6;
+  const fx = 1 / tg * h / w, fy = 1 / tg, A = (f + n) / (n - f), B = 2 * f * n / (n - f), t = [der, arr, fr].map(a => -punto(a, ojo));
+  gl.uniformMatrix4fv(P3.u.vp, false, [0, 1, 2].flatMap(j => [fx * der[j], fy * arr[j], -A * fr[j], fr[j]]).concat([fx * t[0], fy * t[1], -A * t[2] + B, t[2]]));
+  gl.uniform3fv(P3.u.ojo, ojo); gl.uniform1f(P3.u.plano, ids ? 1 : 0);
+  m.cs.forEach((c, i) => {
+    const on = !sel || c.d === sel || c.n === sel;
+    gl.uniformMatrix3fv(P3.u.r, false, c.r); gl.uniform3fv(P3.u.o, c.o.map((x, j) => x + c.ex[j] * s)); gl.uniform1f(P3.u.e, c.f.e);
+    gl.uniform3fv(P3.u.c, ids ? [(i + 1) / 255, 0, 0] : !sel ? c.f.c : on ? [.05, .42, .95] : c.f.c.map(x => x * .25 + .6)); gl.bindVertexArray(c.f.va); gl.drawElements(gl.TRIANGLES, c.f.n, gl.UNSIGNED_SHORT, 0);
+  });
+}
+const copia = (cv, w, h) => { cv.width = w; cv.height = h; cv.getContext('2d').drawImage(gl.canvas, 0, 0, w, h, 0, 0, w, h); };
+
+/* ---- Esquema de frente para las estructuras sin 3D (medidas en cm) ---- */
+const esquema = e => {
+  const g = D.g[e.id]; if (!g) return '<svg viewBox="0 0 160 120" role="img" aria-label="Sin dibujo"><text x="80" y="64" text-anchor="middle" fill="currentColor" font-size="11">Sin dibujo en la norma</text></svg>';
+  const po = g.po || [0], cr = g.cr || [], pin = g.pin || [], ch = g.ch || [], br = g.br || [], xs = [-60, 60, ...po.flatMap(x => [x - 30, x + 30]), ...cr.flatMap(c => [c[1], c[2]]), ...pin.map(p => p[0]), ...ch.map(c => c[0])], ys = [130, ...cr.map(c => c[0] + 60), ...ch.map(c => c[1] + 80), ...br.map(b => b[3] + 40), ...(g.n || []).map(y => y + 30)];
+  const x0 = Math.min(...xs) - 20, W = Math.max(...xs) + 20 - x0, H = Math.max(...ys) + 45;
+  return `<svg viewBox="${x0} -45 ${W} ${H}" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Esquema de ${esc(e.codigo)}">` + po.map(p => `<path d="M${p - 8} 0H${p + 8}L${p + 12} ${H}H${p - 12}Z" fill="#a9a29a"/>`).join('') +
+    br.map(b => `<path d="M${b[0]} ${b[1]}L${b[2]} ${b[3]}" stroke="#5d7285" stroke-width="5"/>`).join('') + cr.map(c => `<rect x="${c[1]}" y="${c[0] - 5}" width="${c[2] - c[1]}" height="10" fill="#4b6072"/>`).join('') +
+    pin.map(p => `<path d="M${p[0] - 9} ${p[1] - 8}Q${p[0]} ${p[1] - 38} ${p[0] + 9} ${p[1] - 8}Z" fill="#7a2e1a"/>`).join('') + ch.map(c => c[2] === 's' ? `<rect x="${c[0] - 8}" y="${c[1] + 6}" width="16" height="42" rx="5" fill="#7a2e1a"/>` : `<circle cx="${c[0]}" cy="${c[1]}" r="10" fill="#7a2e1a"/>`).join('') +
+    (g.n || []).map(y => `<rect x="${po[0] - 15}" y="${y - 6}" width="30" height="12" rx="4" fill="#2f6b4f"/>`).join('') + '</svg>';
+};
+
+/* ---- Lista de estructuras ---- */
+let sel = null, visibles = [], pieza = null, sepa = 0, vista = { ...VISTA }, foto = {};
+const tresD = e => !!(gl && D.d[e.id]);
+function mini(cv) {
+  const id = cv.dataset.id;
+  if (!foto[id]) { dibuja(id, 360, 270, VISTA, 0); foto[id] = document.createElement('canvas'); copia(foto[id], 360, 270); }
+  cv.width = 360; cv.height = 270; cv.getContext('2d').drawImage(foto[id], 0, 0);
+}
+const ojo = 'IntersectionObserver' in self ? new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { ojo.unobserve(e.target); mini(e.target); } }, { rootMargin: '400px' }) : null;
+function lista() {
+  const c = caso(); visibles = filtra(c).sort((a, b) => orden(a) - orden(b) || a.codigo.localeCompare(b.codigo)); guarda('filtros', Object.fromEntries(IDS.map(i => [i, $(i).value])));
+  const g = new Map(); for (const e of visibles) { const k = familia(e); g.has(k) ? g.get(k).push(e) : g.set(k, [e]); }
+  const sin = c.v !== null || c.a !== null || c.cal ? D.e.filter(e => e.fuente === c.nor && !e.limites).map(e => e.codigo) : [];
+  $('cuenta').textContent = (visibles.length ? `${visibles.length} estructura${visibles.length > 1 ? 's' : ''}${c.v !== null || c.a !== null || c.cal ? ' que admiten su caso' : ''}.` : 'Ninguna estructura admite ese caso. Cambie el vano, el calibre o la norma.') + (sin.length ? ` ${sin.join(' y ')} no se evalúan: su hoja no trae límites.` : '');
+  $('grupos').innerHTML = [...g].map(([k, es]) => `<h2>${esc(k)}</h2><div class="rej">${es.map(e => { const t = exigeTensor(e); return `<button type="button" data-id="${esc(e.id)}" aria-current="${e.id === sel}">${tresD(e) ? `<canvas data-id="${esc(e.id)}" role="img" aria-label="Vista 3D de ${esc(e.codigo)}"></canvas>` : esquema(e)}<span class="cod">${esc(e.codigo)}</span><span>${esc(FUN[e.funcion] || e.funcion)}</span><span>${esc(resumen(e, c))}</span>${t ? `<span><b>${t.condicion === 'siempre' ? 'Con tensor' : 'Tensor si hay ángulo'}</b></span>` : ''}</button>`; }).join('')}</div>`).join('');
+  for (const cv of $('grupos').querySelectorAll('canvas')) ojo ? ojo.observe(cv) : mini(cv);
+}
+
+/* ---- Detalle ---- */
+function pinta() {
+  const cv = $('v3'); if (!cv) return; const k = Math.min(devicePixelRatio || 1, 2), w = Math.round(cv.clientWidth * k), h = Math.round(cv.clientHeight * k); if (!w || !h) return;
+  dibuja(sel, w, h, vista, sepa, pieza); copia(cv, w, h);
+}
+let pend = 0; const repinta = () => { pend ||= requestAnimationFrame(() => { pend = 0; pinta(); }); };
+function marca(p) {
+  pieza = pieza === p ? null : p; const e = $('pieza'); if (e) { const c = D.d[sel].find(x => x[1] === pieza || x[0] === pieza); e.hidden = !pieza; e.textContent = pieza ? (c?.[1] || pieza.replace(/_\d+$/, '').replaceAll('_', ' ') + ' (referencia)') : ''; }
+  for (const t of $('det').querySelectorAll('tr.pz')) t.setAttribute('aria-selected', t.dataset.d === pieza); repinta();
+}
+function detalle(id, abre) {
+  const e = porId[id]; if (!e) return; sel = id; pieza = null; vista = { ...VISTA };
+  const L = e.limites || [], G = new Map(); for (const l of L) { const k = [uso(l), angulo(l), l.kv ? `${l.kv} kV` : '', l.neutro === undefined ? '' : l.neutro ? 'con neutro' : 'sin neutro'].join('|'); G.has(k) ? G.get(k).push(l) : G.set(k, [l]); }
+  const mats = D.m[id] || [], otras = D.e.filter(x => x.codigo === e.codigo && x.id !== id), rq = e.requisitos || [], qx = rq.length ? rq : (porId['EEQ-' + e.codigo]?.requisitos || []);
+  $('det').innerHTML = `<div class="cab"><h2 class="cod" tabindex="-1" id="tit">${esc(e.codigo)}</h2><button type="button" data-ir="-1" aria-label="Anterior">‹</button><button type="button" data-ir="1" aria-label="Siguiente">›</button><button type="button" id="cerrar">Cerrar</button></div>
+<div id="lienzo">${tresD(e) ? `<canvas id="v3" tabindex="0" role="img" aria-label="Modelo 3D de ${esc(e.codigo)}. Flechas para girar."></canvas><p id="pieza" hidden></p>` : esquema(e)}</div>
+${tresD(e) ? `<div class="sep"><label for="sep">Separar piezas</label><input id="sep" type="range" min="0" max="1" step="0.01" value="${sepa}"><button type="button" id="centro">Centrar</button></div>` : ''}
+<p>${esc(e.nombre)}.${e.poste_kg ? ` Poste de ${num(e.poste_kg)} kg.` : ''} ${esc(e.nota || '')}</p>
+${qx.length ? `<div class="exige">${rq.length ? '' : '<p>Según la hoja de la EEQ:</p>'}${qx.map(r => `<p><strong>Exige ${esc(r.requisito)}</strong> (${esc(r.condicion)}). ${esc(r.texto)}.</p>`).join('')}</div>` : ''}
+${G.size ? `<h3>Hasta dónde se usa</h3><table><thead><tr><th>Calibre</th><th>Vano</th><th>Ángulo</th></tr></thead><tbody>${[...G].map(([k, ls]) => { const [v, a, kv, n] = k.split('|'); const cs = [...new Set(ls.map(l => l.calibre).filter(Boolean))].sort((x, y) => CAL.indexOf(x) - CAL.indexOf(y)); return `<tr><td>${esc(cs.join(', ') || 'Todos')}${kv || n ? `<br><small>${esc([kv, n].filter(Boolean).join(', '))}</small>` : ''}</td><td>${esc(v)}</td><td>${esc(a || '—')}</td></tr>`; }).join('')}</tbody></table>` : '<p>Su hoja no trae límites de vano ni ángulo.</p>'}
+<p>${e.enlace ? `<a href="${esc(e.enlace)}" target="_blank" rel="noopener noreferrer">Ver la lámina oficial</a>` : 'Lámina no disponible en línea.'}${otras.length ? ` · También en ${otras.map(o => `<a href="#${esc(o.id)}">${esc(o.fuente)}</a>`).join(', ')}` : ''}${e.equivale_a ? ` · Equivale a ${esc(e.equivale_a.join(', '))}` : ''}</p>
+${mats.length ? `<h3>Materiales</h3><table><thead><tr><th>Material</th><th class="num">Cantidad</th></tr></thead><tbody>${mats.map(m => `<tr class="pz" data-d="${esc(m.d)}" aria-selected="false"><td><button type="button">${esc(m.d)}</button></td><td class="num">${m.n === undefined || m.n === null ? 'según lámina' : num(m.n)} ${esc(m.u)}</td></tr>`).join('')}</tbody></table>
+<div class="fila"><button type="button" class="pri" id="agregar">Sumar ${esc(e.codigo)} a mi proyecto</button><button type="button" id="verproy">Ver mi proyecto</button></div>` : ''}`;
+  for (const b of $('grupos').querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.id === id);
+  if (abre) { $('det').classList.add('abierto'); document.body.classList.add('fijo'); $('det').scrollTop = 0; $('tit').focus({ preventScroll: true }); }
+  tam.disconnect(); if ($('v3')) tam.observe($('v3'));
+}
+const tam = new ResizeObserver(() => repinta());
+const abre = id => { if (location.hash === '#' + id) detalle(id, true); else location.hash = id; };
+const cierra = () => { $('det').classList.remove('abierto'); document.body.classList.remove('fijo'); $('grupos').querySelector(`[data-id="${CSS.escape(sel || '')}"]`)?.focus(); };
+
+/* ---- Lista del proyecto ---- */
+let proy = Object.fromEntries(Object.entries(lee('proyecto', {})).filter(([k, v]) => D.m[k] && v > 0));
+const suma = () => { const t = new Map(); for (const [id, n] of Object.entries(proy)) for (const m of D.m[id]) { const k = m.d + '|' + m.u, x = t.get(k) || { ...m, n: 0, var: false }; if (m.n === null) x.var = true; else x.n += m.n * n; t.set(k, x); } return [...t.values()].sort((a, b) => a.c.localeCompare(b.c) || a.d.localeCompare(b.d)); };
+const cant = m => `${num(+m.n.toFixed(3))}${m.var ? ' + según lámina' : ''}`;
+function tabProy() { const T = suma(), b = $('tproy'); if (b) b.innerHTML = T.map(m => `<tr><td>${esc(m.d)}</td><td class="num">${esc(cant(m))} ${esc(m.u)}</td></tr>`).join(''); }
+function proyecto() {
+  guarda('proyecto', proy); const ks = Object.keys(proy);
+  $('lista').innerHTML = `<h2>Materiales de mi proyecto</h2>` + (ks.length ? `<div class="fila">${ks.map(k => `<label>${esc(porId[k].codigo)} <input id="n-${esc(k)}" type="number" min="0" inputmode="numeric" value="${proy[k]}" data-k="${esc(k)}"></label>`).join('')}</div><table><thead><tr><th>Material</th><th class="num">Total</th></tr></thead><tbody id="tproy"></tbody></table><div class="fila"><button type="button" class="pri" id="copiar">Copiar para Excel</button><button type="button" id="vaciar">Vaciar</button><span id="ok" role="status"></span></div>` : '<p class="nota">Abra una estructura y pulse «Sumar a mi proyecto». Aquí verá la lista de materiales consolidada.</p>');
+  tabProy();
+}
+
+/* ---- Eventos ---- */
+const IDS = ['q', 'f-red', 'f-fun', 'f-cal', 'f-vano', 'f-ang', 'f-nor'];
+for (const [k, v] of Object.entries(lee('filtros', {}))) if (IDS.includes(k)) { $(k).value = v; if ($(k).value !== v) $(k).selectedIndex = 0; }
+for (const i of IDS) $(i).addEventListener('input', lista);
+$('filtros').addEventListener('submit', e => e.preventDefault());
+$('limpiar').addEventListener('click', () => { for (const i of IDS) { const x = $(i); x.tagName === 'SELECT' ? x.selectedIndex = 0 : x.value = ''; } lista(); });
+$('grupos').addEventListener('click', e => { const b = e.target.closest('button'); if (b) abre(b.dataset.id); });
+$('det').addEventListener('click', e => {
+  const b = e.target.closest('button'), t = e.target.closest('tr.pz');
+  if (t) { if ($('v3')) marca(t.dataset.d); return; } if (!b) return;
+  if (b.dataset.ir) { const V = visibles.length ? visibles : D.e, i = V.findIndex(x => x.id === sel); abre(V[(i + +b.dataset.ir + V.length) % V.length].id); }
+  else if (b.id === 'cerrar') cierra();
+  else if (b.id === 'centro') { vista = { ...VISTA }; sepa = 0; $('sep').value = 0; repinta(); }
+  else if (b.id === 'verproy') { cierra(); $('lista').scrollIntoView({ block: 'start' }); }
+  else if (b.id === 'agregar') { proy[sel] = (proy[sel] || 0) + 1; proyecto(); b.textContent = `${porId[sel].codigo}: ${proy[sel]} en el proyecto. Sumar otra`; }
+});
+$('det').addEventListener('input', e => { if (e.target.id === 'sep') { sepa = +e.target.value; repinta(); } });
+let toque = new Map(), mueve = 0;
+$('det').addEventListener('pointerdown', e => { if (e.target.id !== 'v3') return; e.target.setPointerCapture(e.pointerId); toque.set(e.pointerId, [e.clientX, e.clientY]); if (toque.size === 1) mueve = 0; });
+$('det').addEventListener('pointermove', e => {
+  const a = toque.get(e.pointerId); if (!a) return; const dx = e.clientX - a[0], dy = e.clientY - a[1];
+  if (toque.size === 2) { const o = [...toque].find(([k]) => k !== e.pointerId)[1], d = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]); vista.zoom = Math.min(8, Math.max(.6, vista.zoom * d([e.clientX, e.clientY], o) / Math.max(d(a, o), 1))); mueve = 99; }
+  else { vista.az -= dx * .008; vista.el = Math.min(1.5, Math.max(-1.2, vista.el + dy * .008)); mueve += Math.abs(dx) + Math.abs(dy); }
+  toque.set(e.pointerId, [e.clientX, e.clientY]); repinta();
+});
+const suelta = e => {
+  if (!toque.delete(e.pointerId) || e.type === 'pointercancel' || mueve > 6) return;
+  const cv = $('v3'), r = cv.getBoundingClientRect(), k = cv.width / r.width, x = Math.round((e.clientX - r.left) * k), y = Math.round((e.clientY - r.top) * k), p = new Uint8Array(4);
+  gl.disable(gl.DITHER); dibuja(sel, cv.width, cv.height, vista, sepa, null, true); gl.readPixels(x, gl.canvas.height - 1 - y, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, p);
+  const c = p[3] ? modelo(sel).cs[p[0] - 1] : null; if (c) marca(c.d || c.n); else if (pieza) marca(pieza);
+};
+$('det').addEventListener('pointerup', suelta); $('det').addEventListener('pointercancel', suelta);
+$('det').addEventListener('wheel', e => { if (e.target.id !== 'v3') return; e.preventDefault(); vista.zoom = Math.min(8, Math.max(.6, vista.zoom * Math.exp(-e.deltaY * .0012))); repinta(); }, { passive: false });
+$('det').addEventListener('keydown', e => { if (e.key === 'Escape') return cierra(); if (e.target.id !== 'v3') return; const k = { ArrowLeft: [.12, 0], ArrowRight: [-.12, 0], ArrowUp: [0, .1], ArrowDown: [0, -.1] }[e.key]; if (k) { e.preventDefault(); vista.az += k[0]; vista.el = Math.min(1.5, Math.max(-1.2, vista.el + k[1])); repinta(); } });
+$('lista').addEventListener('input', e => { const k = e.target.dataset.k; if (k) { proy[k] = Math.max(0, Math.floor(+e.target.value) || 0); guarda('proyecto', proy); tabProy(); } });
+$('lista').addEventListener('change', e => { if (e.target.dataset.k && !proy[e.target.dataset.k]) { delete proy[e.target.dataset.k]; proyecto(); } });
+$('lista').addEventListener('click', async e => {
+  if (e.target.id === 'vaciar') { proy = {}; proyecto(); }
+  if (e.target.id === 'copiar') { const t = 'Categoría\tMaterial\tUnidad\tCantidad\n' + suma().map(m => [m.c, m.d, m.u, cant(m)].join('\t')).join('\n'); try { await navigator.clipboard.writeText(t); $('ok').textContent = 'Copiado. Péguelo en Excel.'; } catch { $('ok').textContent = 'El navegador no permitió copiar: seleccione la tabla.'; } }
+});
+const ruta = primera => { let h = ''; try { h = decodeURIComponent(location.hash.slice(1)).toUpperCase(); } catch {} const e = porId[h] || porId['MIN-' + h] || D.e.find(x => x.codigo === h); if (e) { if (e.fuente !== $('f-nor').value) { $('f-nor').value = e.fuente; lista(); } detalle(e.id, true); } else if (primera) detalle('MIN-3CP'); };
+addEventListener('hashchange', () => ruta(false));
+lista(); proyecto(); ruta(true);
+self.NORMAS = { filtra, cumple, porId, D };
+}
+</script>
+</body>
+</html>

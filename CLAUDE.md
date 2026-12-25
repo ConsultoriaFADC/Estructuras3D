@@ -18,6 +18,12 @@ Plugin de AutoCAD (WPF, `net10.0-windows`, AutoCAD 2027) que genera paramétrica
 | `UI/` | Paleta WPF (`CabinaPalette.xaml`) + `ViewModels/CabinaViewModel.cs` |
 | `Commands/CabinaElectricaCommand.cs` | Registra el comando `CABINA` y el `IExtensionApplication` |
 
+## Base de normas (`normas/`)
+Base SQLite con normas INECEL, del Ministerio y de la EEQ: estructuras, equipos, dimensionamiento y despiece 3D. Independiente del plugin (Python puro; el `.csproj` no la compila) y **sí se puede ejecutar y probar en la nube**.
+- Para cualquier pregunta de normas o dimensionamiento usa la skill `/normas`; el detalle está en `normas/README.md`.
+- La fuente son los CSV de `normas/datos/`; `normas/inecel.db` se genera con `python3 normas/construir.py`; `normas/api/` y `normas/explorador.html`, con `python3 normas/exportar.py`. Otros repositorios leen esos archivos: no cambies nombres ni campos de `api/v1`. Pruebas: `python3 normas/probar.py`.
+- Cada dato lleva documento y página. No añadas valores sin fuente.
+
 ## Entorno y cómo probar
 - Requiere Visual Studio en Windows con el SDK de **.NET 10**, y AutoCAD 2027 instalado (o las DLL vendored en `Resource/Referencias/2027/inc`, apuntadas por `AcadInstallPath` en el `.csproj`).
 - Perfil de depuración **"Perfil 1"**: F5 abre AutoCAD 2027 y corre `test.SCR` (hace `NETLOAD` del plugin y abre `SG0.dwg`).

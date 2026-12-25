@@ -1,0 +1,8 @@
+clave,calibre,tipo,seccion_al_mm2,seccion_total_mm2,diametro_mm,peso_kg_km,rotura_kg,resistencia_20c_ohm_km,corriente_a,documento,pagina
+Turkey,6,ACSR 6/1,13.3,15.46,5.04,53.61,530,2.154,105,ucuenca-668,70
+Swan,4,ACSR 6/1,21.15,24.71,6.36,85.31,830,1.353,140,ucuenca-668,70
+Sparrow,2,ACSR 6/1,33.62,39.22,8.01,135.65,1265,0.8507,184,ucuenca-668,70
+Raven,1/0,ACSR 6/1,53.49,62.38,10.11,215.9,1940,0.5351,242,ucuenca-668,70
+Quail,2/0,ACSR 6/1,67.43,78.64,11.34,272.1,2425,0.4245,276,ucuenca-668,70
+Pigeon,3/0,ACSR 6/1,85.01,99.23,12.75,342.9,3030,0.3367,315,ucuenca-668,70
+Penguin,4/0,ACSR 6/1,107.2,125.1,14.31,432.5,3820,0.2671,357,ucuenca-668,70

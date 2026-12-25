@@ -1,0 +1,9 @@
+codigo,nombre,uso,cable_3_8
+0TS,"A tierra, simple",Tensor común en ángulos y terminales,TAD 11 m · TAV 14 m
+0TD,"A tierra, doble",Medio y bajo voltaje en el mismo poste,TAV 25 m
+0FS,"Farol, simple","Con brazo de 1,50 m cuando hay poco espacio",TAD 11 m · TAV 14 m
+0FD,"Farol, doble","Con brazo, para medio y bajo voltaje",TAV 27 m
+0PS,"Poste a poste, simple",Cruza la vía hasta otro poste,TAD 31–40 m
+0PD,"Poste a poste, doble","Igual, con dos cables",
+0VS,En «V» a tierra,Dos ramales a un anclaje,TAV 17 m
+0SS,Poste a poste en «V»,Dos ramales hasta otro poste,

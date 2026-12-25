@@ -1,0 +1,111 @@
+fases,kva,kv,lado,capacetas,corriente_nominal_a,fusible_a,tipo,documento,pagina
+1,10,22.8,primario,,0.76,0.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,10,13.2,primario,,1.31,0.7,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,10,6.3,primario,,1.59,0.7,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,10,0.24,secundario,1,41.67,35,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,10,0.24,secundario,2,20.84,12,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,15,22.8,primario,,1.14,0.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,15,13.2,primario,,1.97,1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,15,6.3,primario,,2.38,1.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,15,0.24,secundario,1,62.5,40,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,15,0.24,secundario,2,31.25,16,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,25,22.8,primario,,1.89,1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,25,13.2,primario,,3.28,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,25,6.3,primario,,3.97,2.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,25,0.24,secundario,1,104.17,80,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,25,0.24,secundario,2,52.09,35,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,37.5,22.8,primario,,2.84,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,37.5,13.2,primario,,4.92,3.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,37.5,6.3,primario,,5.95,3.5,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,37.5,0.24,secundario,1,156.25,100,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,37.5,0.24,secundario,2,78.13,50,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,50,22.8,primario,,3.79,2.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,50,13.2,primario,,6.56,4.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,50,6.3,primario,,7.94,5.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,50,0.24,secundario,1,208.33,160,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,50,0.24,secundario,2,104.17,63,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,75,22.8,primario,,5.68,4.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,75,13.2,primario,,9.84,6.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,75,6.3,primario,,11.9,7.8,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,75,0.24,secundario,1,312.5,200,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+1,75,0.24,secundario,2,156.25,100,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,30,22.8,primario,,0.76,0.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,30,13.2,primario,,1.31,0.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,30,6.3,primario,,2.75,1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,30,0.22,secundario,1,78.73,50,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,30,0.22,secundario,2,39.37,25,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,50,22.8,primario,,1.26,0.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,50,13.2,primario,,2.19,0.7,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,50,6.3,primario,,4.58,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,50,0.22,secundario,1,131.22,80,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,50,0.22,secundario,2,65.61,40,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,75,22.8,primario,,1.89,0.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,75,13.2,primario,,3.28,1.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,75,6.3,primario,,6.87,3.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,75,0.22,secundario,1,196.82,125,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,75,0.22,secundario,2,98.41,63,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,100,22.8,primario,,2.53,1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,100,13.2,primario,,4.37,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,100,6.3,primario,,9.16,4.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,100,0.22,secundario,1,262.43,160,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,100,0.22,secundario,2,131.22,80,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,112.5,22.8,primario,,2.84,1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,112.5,13.2,primario,,4.92,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,112.5,6.3,primario,,10.31,5.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,112.5,0.22,secundario,1,295.24,200,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,112.5,0.22,secundario,2,147.62,100,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,125,22.8,primario,,3.16,1.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,125,13.2,primario,,5.47,2.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,125,6.3,primario,,11.46,5.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,125,0.22,secundario,1,328.04,200,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,125,0.22,secundario,2,164.02,100,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,150,22.8,primario,,3.79,1.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,150,13.2,primario,,6.56,2.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,150,6.3,primario,,13.75,7,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,150,0.22,secundario,1,393.65,250,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,150,0.22,secundario,2,196.83,125,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,200,22.8,primario,,5.05,1.6,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,200,13.2,primario,,8.75,3.5,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,200,6.3,primario,,18.33,7.8,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,200,0.22,secundario,1,524.86,315,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,200,0.22,secundario,2,262.43,160,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,250,22.8,primario,,6.31,2.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,250,13.2,primario,,10.93,5.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,250,6.3,primario,,22.91,10.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,250,0.22,secundario,1,656.08,400,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,250,0.22,secundario,2,328.04,224,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,300,22.8,primario,,7.58,3.1,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,300,13.2,primario,,13.12,6.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,300,6.3,primario,,27.49,14,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,300,0.22,secundario,1,787.3,500,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,300,0.22,secundario,2,393.65,250,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,400,22.8,primario,,10.1,4.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,400,13.2,primario,,17.5,7.8,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,400,6.3,primario,,36.66,14,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,400,0.22,secundario,1,1049.73,630,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,400,0.22,secundario,2,524.87,355,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,500,22.8,primario,,12.63,5.2,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,500,13.2,primario,,21.87,10.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,500,6.3,primario,,45.82,21,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,500,0.22,secundario,1,1312.16,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,500,0.22,secundario,2,656.08,400,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,630,22.8,primario,,15.91,6.3,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,630,13.2,primario,,27.56,10.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,630,6.3,primario,,57.74,32,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,630,0.22,secundario,1,1653.32,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,630,0.22,secundario,2,826.66,500,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,750,22.8,primario,,18.94,7.8,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,750,13.2,primario,,32.8,14,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,750,6.3,primario,,68.73,32,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,750,0.22,secundario,1,1968.24,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,750,0.22,secundario,2,984.12,630,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,800,22.8,primario,,20.2,7.8,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,800,13.2,primario,,34.99,14,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,800,6.3,primario,,73.31,46,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,800,0.22,secundario,1,2099.46,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,800,0.22,secundario,2,1049.73,630,NH,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,1000,22.8,primario,,25.26,10.4,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,1000,13.2,primario,,43.74,14,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,1000,6.3,primario,,91.64,46,dual SLOWFAST,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,1000,0.22,secundario,1,2624.32,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21
+3,1000,0.22,secundario,2,1312.16,,interruptor termomagnético,eeq-parte-a-seccion-a-13-2024-10-18-signed,21

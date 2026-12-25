@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "normas-inecel"
+version = "1.0.0"
+description = "Estructuras y equipos de redes de distribución del Ecuador: consulta y dimensionamiento"
+requires-python = ">=3.9"
+
+[project.scripts]
+normas-inecel = "normas_inecel.consulta:main"
+
+[tool.setuptools]
+packages = ["normas_inecel"]
+package-dir = { normas_inecel = "." }
+
+[tool.setuptools.package-data]
+normas_inecel = ["inecel.db"]

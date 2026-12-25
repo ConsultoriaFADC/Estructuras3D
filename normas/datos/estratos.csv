@@ -1,0 +1,7 @@
+estrato,consumo_min_kwh,consumo_max_kwh,dmu_kw,dmu_kva,carga_instalada_kw,carga_instalada_kva,factor_n,documento,pagina
+E,0,100,1.81,1.91,3.02,3.18,0.6443,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
+D,101,150,2.21,2.33,4.42,4.65,0.785,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
+C,151,250,2.97,3.13,7.43,7.82,1.0573,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
+B,251,350,4.08,4.29,13.6,14.32,1.4496,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
+A,351,500,5.49,5.78,21.96,23.12,1.9525,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
+A1,501,900,6.86,7.22,27.44,28.88,2.4389,eeq-parte-a-seccion-a-11-2024-10-18-signed,17
