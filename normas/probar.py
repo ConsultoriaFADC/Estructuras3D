@@ -31,6 +31,13 @@ class Base(unittest.TestCase):
 
 
 class Datos(Base):
+    def test_la_cota_de_la_cruceta_va_a_la_linea_de_pernos(self):
+        """Láminas EST-3S* y 3V*: 0,20 m de la punta a los pernos, no al tope del ala."""
+        n = self.db.execute("SELECT count(*), min(z_mm), max(z_mm) FROM despiece WHERE pieza IN ('perno_u', 'perno_ojo') "
+                            "AND (estructura_id LIKE 'MIN-3S%' OR estructura_id LIKE 'MIN-3V%')").fetchone()
+        self.assertGreater(n[0], 5)
+        self.assertEqual((n[1], n[2]), (-200, -200))
+
     def test_la_base_corresponde_a_los_csv(self):
         with tempfile.TemporaryDirectory() as d:
             n = construir.construir(Path(d) / 'x.db')
