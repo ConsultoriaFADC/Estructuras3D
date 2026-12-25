@@ -1,0 +1,13 @@
+fases,kva,corriente_nominal_a,cobre_ttu,ampacidad_a,documento,pagina
+1,10,41.7,2,115,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+1,15,62.5,2,115,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+1,25,104.2,2,115,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+1,37.5,156.3,2/0,175,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+1,50,208.3,4/0,230,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+1,75,312.5,2X2/0,350,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,30,78.7,2,115,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,50,131.2,1/0,150,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,75,196.8,3/0,200,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,100,262.4,2X1/0,300,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,112.5,295.2,2X1/0,300,eeq-parte-a-seccion-a-13-2024-10-18-signed,23
+3,125,328,2X2/0,350,eeq-parte-a-seccion-a-13-2024-10-18-signed,23

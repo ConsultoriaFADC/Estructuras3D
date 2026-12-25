@@ -1,0 +1,103 @@
+campo,codigo,significado
+grupo,ES,Estructuras
+grupo,TR,Transformadores
+grupo,SP,Seccionamiento y protección
+grupo,EC,Equipos de compensación
+grupo,PO,Postes
+grupo,CO,Conductores
+grupo,ME,Medidores
+grupo,AC,Acometidas
+grupo,TA,Tensores y anclajes
+grupo,PT,Puesta a tierra
+grupo,AP,Alumbrado público vial
+grupo,AO,Alumbrado ornamental
+voltaje,0,No aplica
+voltaje,C,120–127 V
+voltaje,E,0 V (neutro corrido o hilo de guarda)
+voltaje,D,240/120 – 220/127 V
+voltaje,U,440/256 – 480/227 V
+voltaje,S,"6,3 kV"
+voltaje,T,"13,8/7,96 – 13,2/7,62 kV"
+voltaje,V,"22/12,7 – 22,8/13,2 kV"
+voltaje,R,"34,5/19,92 kV"
+disposicion_mt,C,Centrada
+disposicion_mt,S,Semicentrada
+disposicion_mt,V,En volado
+disposicion_mt,L,Line post
+disposicion_mt,H,En dos postes (H)
+disposicion_mt,T,En tres postes
+disposicion_mt,N,Neutro alineado en cruceta centrada
+disposicion_mt,B,Bandera
+disposicion_mt,M,Semiaislada (uso de la EEQ)
+disposicion_bt,P,Preensamblada
+disposicion_bt,E,Vertical
+disposicion_bt,O,Vertical en volado
+funcion,P,Pasante o tangente
+funcion,A,Angular
+funcion,R,Retención o terminal
+funcion,D,Doble retención o doble terminal
+transformador,C,Convencional en poste
+transformador,O,Convencional en cabina
+transformador,A,Autoprotegido en poste
+transformador,U,Autoprotegido en cabina
+transformador,B,Banco de 2 en poste (Y abierta – Δ)
+transformador,N,Banco de 3 en poste (Δ – Y)
+transformador,V,Banco de 2 en cabina
+transformador,I,Banco de 3 en cabina
+transformador,P,Padmounted convencional
+transformador,E,Padmounted autoprotegido
+transformador,S,Sumergible
+seccionamiento,S,Seccionador fusible unipolar abierto
+seccionamiento,E,Seccionador fusible unipolar abierto con rompearco
+seccionamiento,C,Seccionador de cuchilla o barra unipolar
+seccionamiento,O,Seccionador de cuchilla con rompearco
+seccionamiento,A,Seccionador tripolar para operar con carga
+seccionamiento,N,Seccionador tripolar con rompearco
+seccionamiento,D,Seccionador fusible cerrado
+seccionamiento,G,Grapa de derivación para línea en caliente
+seccionamiento,U,Conector para red desnuda
+seccionamiento,L,Conector para red aislada
+seccionamiento,F,Fusibles
+seccionamiento,P,Descargador o pararrayos
+seccionamiento,I,Interruptor para apertura con carga
+seccionamiento,R,Reconectador
+poste_material,H,Hormigón armado
+poste_material,P,Plástico reforzado con fibra de vidrio
+poste_material,M,Madera
+poste_material,E,Metálico
+poste_forma,C,circular
+poste_forma,R,rectangular
+poste_forma,H,forma de H
+poste_forma,T,torre
+poste_forma,O,ornamental
+tensor,TS,"A tierra, simple"
+tensor,TD,"A tierra, doble"
+tensor,FS,"Farol, simple"
+tensor,FD,"Farol, doble"
+tensor,PS,"Poste a poste, simple"
+tensor,PD,"Poste a poste, doble"
+tensor,VS,"En «V» a tierra, simple"
+tensor,SS,"Poste a poste en «V», simple"
+conductor,A,aluminio (AAC)
+conductor,B,ACSR
+conductor,C,aleación de Al 5005 (AAAC)
+conductor,D,aleación de Al 6201 (AAAC)
+conductor,G,cobre desnudo
+conductor,I,aluminio TW
+conductor,J,múltiplex de aluminio
+conductor,N,multiconductor
+conductor,O,cobre TW
+conductor,P,cobre TTU
+conductor,Q,cobre THHN
+conductor,T,preensamblado con portante AAAC
+conductor,U,preensamblado con portante ACSR
+conductor,V,cobre 15 kV
+conductor,W,concéntrico de cobre
+conductor,Y,cobre 25 kV
+conductor,Z,aluminio 15 kV
+conductor,E,aluminio 25 kV
+conductor,X,concéntrico de aluminio
+compensacion,C,Capacitor fijo
+compensacion,A,Capacitor automático
+compensacion,R,Regulador de bobina fija
+compensacion,E,Regulador de bobina múltiple

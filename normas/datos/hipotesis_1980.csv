@@ -1,0 +1,5 @@
+estado,sierra_c,costa_c,viento_kg_m2,tension_max_pct_rotura,documento,pagina
+Temperatura mínima,-5,5,0,33,epn-6139,31
+Viento máximo,5,15,44,33,epn-6139,31
+Temperatura promedio,15,25,0,20,epn-6139,31
+Temperatura máxima,45,55,0,,epn-6139,31

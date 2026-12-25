@@ -1,0 +1,379 @@
+red,instalacion,material,calibre,seccion_mm2,kv,fases,kva_longitud,documento,pagina
+secundaria,aérea desnuda,AAC,1/0,53.5,0.22,3,664,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,1/0,53.5,0.24,1,394,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,2/0,67.4,0.22,3,801,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,2/0,67.4,0.24,1,473,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,3/0,85,0.22,3,948,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,3/0,85,0.24,1,563,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,4/0,107.2,0.22,3,1121,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,aérea desnuda,AAC,4/0,107.2,0.24,1,666,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,6,13.3,0.22,3,332,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,6,13.3,0.24,1,197,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,6,13.3,0.22,3,325,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,6,13.3,0.24,1,192,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,6,13.3,0.22,3,205,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,6,13.3,0.24,1,122,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,6,13.3,0.22,3,202,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,6,13.3,0.24,1,120,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,4,21.2,0.22,3,518,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,4,21.2,0.24,1,307,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,4,21.2,0.22,3,501,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,4,21.2,0.24,1,296,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,4,21.2,0.22,3,323,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,4,21.2,0.24,1,192,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,4,21.2,0.22,3,316,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,4,21.2,0.24,1,187,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,2,33.6,0.22,3,801,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,2,33.6,0.24,1,475,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,2,33.6,0.22,3,763,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,2,33.6,0.24,1,449,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,2,33.6,0.22,3,505,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,2,33.6,0.24,1,300,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,2,33.6,0.22,3,489,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,2,33.6,0.24,1,289,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,1/0,53.5,0.22,3,1214,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,1/0,53.5,0.24,1,719,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,1/0,53.5,0.22,3,1145,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,1/0,53.5,0.24,1,669,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,1/0,53.5,0.22,3,780,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,1/0,53.5,0.24,1,463,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,1/0,53.5,0.22,3,749,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,1/0,53.5,0.24,1,441,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,2/0,67.4,0.22,3,1484,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,2/0,67.4,0.24,1,877,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,2/0,67.4,0.22,3,1385,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,2/0,67.4,0.24,1,807,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,2/0,67.4,0.22,3,966,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,2/0,67.4,0.24,1,573,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,2/0,67.4,0.22,3,921,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,2/0,67.4,0.24,1,540,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,3/0,85,0.22,3,1807,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,3/0,85,0.24,1,1068,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,3/0,85,0.22,3,1668,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,3/0,85,0.24,1,968,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,3/0,85,0.22,3,1192,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,3/0,85,0.24,1,706,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,3/0,85,0.22,3,1127,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,3/0,85,0.24,1,660,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,4/0,107.2,0.22,3,2189,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,4/0,107.2,0.24,1,1292,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,4/0,107.2,0.22,3,1996,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,4/0,107.2,0.24,1,1154,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,4/0,107.2,0.22,3,1463,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,4/0,107.2,0.24,1,867,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,4/0,107.2,0.22,3,1370,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,4/0,107.2,0.24,1,799,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,250,126.4,0.22,3,2487,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,250,126.4,0.24,1,1467,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,250,126.4,0.22,3,2273,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,250,126.4,0.24,1,1309,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,250,126.4,0.22,3,1679,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,250,126.4,0.24,1,993,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,250,126.4,0.22,3,1578,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,250,126.4,0.24,1,918,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,350,177,0.22,3,3210,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Cu TTU,350,177,0.24,1,1891,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,350,177,0.22,3,2890,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Cu TTU,350,177,0.24,1,1652,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,350,177,0.22,3,2226,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,350,177,0.24,1,1316,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,350,177,0.22,3,2067,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,350,177,0.24,1,1194,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,500,253,0.22,3,2235,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,1 ducto,Al TTU,500,253,0.24,1,1090,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,500,253,0.22,3,2235,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,banco de ductos,Al TTU,500,253,0.24,1,1090,eeq-parte-a-seccion-a-12-2024-10-18-signed,25
+secundaria,preensamblada,AAC,1/0,50,0.22,3,785,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,1/0,50,0.24,1,466,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,2/0,70,0.22,3,974,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,2/0,70,0.24,1,578,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,3/0,95,0.22,3,1201,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,3/0,95,0.24,1,712,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,4/0,120,0.22,3,1479,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+secundaria,preensamblada,AAC,4/0,120,0.24,1,877,eeq-parte-a-seccion-a-12-2024-10-18-signed,27
+primaria,aérea desnuda,ACSR,4,21.1,22.8,3,3143,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4,21.1,22.8,1,1559,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4,21.1,13.2,3,1048,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4,21.1,13.2,1,520,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4,21.1,6.3,3,239,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4,21.1,6.3,1,118,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,22.8,3,4663,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,22.8,1,2304,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,13.2,3,1555,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,13.2,1,768,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,6.3,3,354,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2,33.6,6.3,1,175,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,22.8,3,6827,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,22.8,1,3355,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,13.2,3,2276,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,13.2,1,1119,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,6.3,3,519,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,1/0,53.5,6.3,1,255,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,22.8,3,8011,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,22.8,1,3925,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,13.2,3,2671,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,13.2,1,1309,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,6.3,3,608,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,2/0,67.4,6.3,1,298,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,22.8,3,10012,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,22.8,1,4880,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,13.2,3,3338,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,13.2,1,1627,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,6.3,3,760,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,3/0,85,6.3,1,371,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,22.8,3,11024,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,22.8,1,5360,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,13.2,3,3676,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,13.2,1,1787,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,6.3,3,837,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,4/0,107.2,6.3,1,407,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,22.8,3,14824,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,22.8,1,7139,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,13.2,3,4943,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,13.2,1,2380,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,6.3,3,1126,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,aérea desnuda,ACSR,266.8,135.2,6.3,1,542,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,22.8,3,3514,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,22.8,1,1749,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,13.2,3,1172,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,13.2,1,583,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,6.3,3,267,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,6,13,6.3,1,133,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,22.8,3,5437,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,22.8,1,2702,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,13.2,3,1813,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,13.2,1,901,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,6.3,3,413,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4,21.1,6.3,1,205,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,22.8,3,8333,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,22.8,1,4133,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,13.2,3,2778,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,13.2,1,1378,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,6.3,3,633,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2,33.6,6.3,1,314,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,22.8,3,12549,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,22.8,1,6208,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,13.2,3,4184,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,13.2,1,2070,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,6.3,3,953,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,1/0,53.5,6.3,1,472,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,22.8,3,15234,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,22.8,1,7526,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,13.2,3,5079,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,13.2,1,2509,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,6.3,3,1157,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,2/0,67.4,6.3,1,572,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,22.8,3,18423,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,22.8,1,9088,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,13.2,3,6143,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,13.2,1,3030,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,6.3,3,1399,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,3/0,85,6.3,1,690,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,22.8,3,22141,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,22.8,1,10904,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,13.2,3,7382,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,13.2,1,3636,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,6.3,3,1682,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,4/0,107.2,6.3,1,828,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,22.8,3,25289,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,22.8,1,12450,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,13.2,3,8432,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,13.2,1,4151,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,6.3,3,1921,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,250,135.2,6.3,1,946,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,22.8,3,32325,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,22.8,1,15878,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,13.2,3,10778,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,13.2,1,5294,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,6.3,3,2455,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Cu aislado,350,177,6.3,1,1206,eeq-parte-a-seccion-a-12-2024-10-18-signed,31
+primaria,1 ducto,Al aislado,6,13,22.8,3,2191,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,6,13,22.8,1,1093,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,6,13,13.2,3,731,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,6,13,13.2,1,364,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,6,13,6.3,3,166,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,6,13,6.3,1,83,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,22.8,3,3428,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,22.8,1,1708,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,13.2,3,1143,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,13.2,1,569,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,6.3,3,260,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4,21.1,6.3,1,130,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,22.8,3,5323,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,22.8,1,2648,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,13.2,3,1775,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,13.2,1,883,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,6.3,3,404,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2,33.6,6.3,1,201,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,22.8,3,8186,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,22.8,1,4066,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,13.2,3,2729,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,13.2,1,1356,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,6.3,3,622,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,1/0,53.5,6.3,1,309,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,22.8,3,10087,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,22.8,1,5006,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,13.2,3,3363,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,13.2,1,1669,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,6.3,3,766,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,2/0,67.4,6.3,1,380,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,22.8,3,12387,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,22.8,1,6140,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,13.2,3,4130,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,13.2,1,2047,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,6.3,3,941,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,3/0,85,6.3,1,466,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,22.8,3,15120,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,22.8,1,7487,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,13.2,3,5041,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,13.2,1,2496,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,6.3,3,1148,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,4/0,107.2,6.3,1,569,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,22.8,3,17400,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,22.8,1,8608,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,13.2,3,5802,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,13.2,1,2870,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,6.3,3,1322,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,250,135.2,6.3,1,654,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,22.8,3,22891,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,22.8,1,11303,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,13.2,3,7632,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,13.2,1,3769,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,6.3,3,1739,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,1 ducto,Al aislado,350,177,6.3,1,858,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,22.8,3,3545,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,22.8,1,1758,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,13.2,3,1182,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,13.2,1,586,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,6.3,3,269,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,6,13,6.3,1,134,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,22.8,3,5494,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,22.8,1,2715,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,13.2,3,1832,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,13.2,1,905,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,6.3,3,417,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4,21.1,6.3,1,206,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,22.8,3,8416,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,22.8,1,4139,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,13.2,3,2806,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,13.2,1,1380,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,6.3,3,639,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2,33.6,6.3,1,314,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,22.8,3,12687,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,22.8,1,6196,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,13.2,3,4230,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,13.2,1,2066,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,6.3,3,964,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,1/0,53.5,6.3,1,471,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,22.8,3,15402,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,22.8,1,7491,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,13.2,3,5136,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,13.2,1,2498,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,6.3,3,1170,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,2/0,67.4,6.3,1,569,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,22.8,3,18633,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,22.8,1,9019,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,13.2,3,6213,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,13.2,1,3007,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,6.3,3,1415,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,3/0,85,6.3,1,685,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,22.8,3,22408,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,22.8,1,10787,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,13.2,3,7471,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,13.2,1,3597,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,6.3,3,1702,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,4/0,107.2,6.3,1,819,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,22.8,3,25478,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,22.8,1,12225,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,13.2,3,8495,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,13.2,1,4076,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,6.3,3,1935,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,250,135.2,6.3,1,928,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,22.8,3,32618,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,22.8,1,15506,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,13.2,3,10876,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,13.2,1,5170,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,6.3,3,2477,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,350,177,6.3,1,1178,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,22.8,3,29191,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,22.8,1,11437,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,13.2,3,9733,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,13.2,1,3813,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,6.3,3,2217,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,500,253,6.3,1,869,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,22.8,3,35188,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,22.8,1,13416,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,13.2,3,11732,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,13.2,1,4473,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,6.3,3,2673,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Cu aislado,750,380,6.3,1,1019,eeq-parte-a-seccion-a-12-2024-10-18-signed,32
+primaria,banco de ductos,Al aislado,6,13,22.8,3,2201,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,6,13,22.8,1,1095,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,6,13,13.2,3,734,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,6,13,13.2,1,365,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,6,13,6.3,3,167,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,6,13,6.3,1,83,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,22.8,3,3445,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,22.8,1,1710,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,13.2,3,1149,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,13.2,1,570,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,6.3,3,262,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4,21.1,6.3,1,130,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,22.8,3,5351,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,22.8,1,2648,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,13.2,3,1784,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,13.2,1,883,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,6.3,3,406,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2,33.6,6.3,1,201,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,22.8,3,8227,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,22.8,1,4052,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,13.2,3,2743,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,13.2,1,1351,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,6.3,3,625,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,1/0,53.5,6.3,1,308,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,22.8,3,10137,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,22.8,1,4978,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,13.2,3,3380,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,13.2,1,1660,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,6.3,3,770,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,2/0,67.4,6.3,1,378,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,22.8,3,12445,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,22.8,1,6091,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,13.2,3,4150,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,13.2,1,2031,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,6.3,3,945,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,3/0,85,6.3,1,463,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,22.8,3,15188,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,22.8,1,7405,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,13.2,3,5064,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,13.2,1,2469,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,6.3,3,1154,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,4/0,107.2,6.3,1,562,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,22.8,3,17487,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,22.8,1,8498,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,13.2,3,5831,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,13.2,1,2834,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,6.3,3,1328,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,250,135.2,6.3,1,645,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,22.8,3,23025,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,22.8,1,11107,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,13.2,3,7677,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,13.2,1,3703,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,6.3,3,1749,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,350,177,6.3,1,844,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,22.8,3,24338,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,22.8,1,9886,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,13.2,3,8115,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,13.2,1,3296,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,6.3,3,1848,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,banco de ductos,Al aislado,500,253,6.3,1,751,eeq-parte-a-seccion-a-12-2024-10-18-signed,33
+primaria,aérea semiaislada,AAC,1/0,50,22.8,3,7115,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,1/0,50,22.8,1,3271,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,2/0,70,22.8,3,8497,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,2/0,70,22.8,1,3872,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,3/0,95,22.8,3,10034,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,3/0,95,22.8,1,4555,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,4/0,150,22.8,3,11746,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,4/0,150,22.8,1,5271,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,266.8,135,22.8,3,13575,eeq-parte-a-seccion-a-12-2024-10-18-signed,34
+primaria,aérea semiaislada,AAC,266.8,135,22.8,1,6021,eeq-parte-a-seccion-a-12-2024-10-18-signed,34

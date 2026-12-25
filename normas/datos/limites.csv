@@ -1,0 +1,880 @@
+estructura_id,calibre,kv,neutro,vano_min_m,vano_max_m,limitado_por,angulo_min,angulo_max,nota,documento,pagina
+MIN-1CP,2,,,0,80,hoja,0,20,,ESV-1CP,2
+MIN-1CP,2,,,80,150,hoja,0,20,,ESV-1CP,2
+MIN-1CP,1/0,,,0,80,hoja,0,10,,ESV-1CP,2
+MIN-1CP,1/0,,,80,150,hoja,0,5,,ESV-1CP,2
+MIN-1CP,2/0,,,0,80,hoja,0,10,,ESV-1CP,2
+MIN-1CP,2/0,,,80,150,hoja,0,5,,ESV-1CP,2
+MIN-1CP,3/0,,,0,80,hoja,0,10,,ESV-1CP,2
+MIN-1CP,3/0,,,80,150,hoja,0,5,,ESV-1CP,2
+MIN-1CP,4/0,,,0,80,hoja,0,5,,ESV-1CP,2
+MIN-1CP,4/0,,,80,150,hoja,0,2,,ESV-1CP,2
+MIN-1CP,266.8,,,0,80,hoja,0,5,,ESV-1CP,2
+MIN-1CP,266.8,,,80,150,hoja,0,2,,ESV-1CP,2
+MIN-1CP,336.4,,,0,80,hoja,0,5,,ESV-1CP,2
+MIN-1CP,336.4,,,80,150,hoja,0,2,,ESV-1CP,2
+MIN-1CA,2,,,0,80,hoja,20,30,,ESV-1CA,2
+MIN-1CA,1/0,,,0,80,hoja,10,30,,ESV-1CA,2
+MIN-1CA,2/0,,,0,80,hoja,10,30,,ESV-1CA,2
+MIN-1CA,3/0,,,0,80,hoja,10,30,,ESV-1CA,2
+MIN-1CA,4/0,,,0,80,hoja,5,10,,ESV-1CA,2
+MIN-1CA,266.8,,,0,80,hoja,5,10,,ESV-1CA,2
+MIN-1CA,336.4,,,0,80,hoja,5,10,,ESV-1CA,2
+MIN-1CR,4,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CR,2,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CR,1/0,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CR,2/0,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CR,3/0,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CR,4/0,,,0,,hoja,,,La hoja no fija un vano máximo,ESV-1CR,2
+MIN-1CD,2,,,0,80,hoja,20,60,,ESV-1CD,2
+MIN-1CD,2,,,80,,hoja,30,60,,ESV-1CD,2
+MIN-1CD,1/0,,,0,80,hoja,5,60,,ESV-1CD,2
+MIN-1CD,1/0,,,80,,hoja,30,60,,ESV-1CD,2
+MIN-1CD,2/0,,,0,80,hoja,5,60,,ESV-1CD,2
+MIN-1CD,2/0,,,80,,hoja,30,60,,ESV-1CD,2
+MIN-1CD,3/0,,,0,80,hoja,5,60,,ESV-1CD,2
+MIN-1CD,3/0,,,80,,hoja,30,60,,ESV-1CD,2
+MIN-1CD,4/0,,,0,80,hoja,2,60,,ESV-1CD,2
+MIN-1CD,4/0,,,80,,hoja,10,60,,ESV-1CD,2
+MIN-1CD,266.8,,,0,80,hoja,2,60,,ESV-1CD,2
+MIN-1CD,266.8,,,80,,hoja,10,60,,ESV-1CD,2
+MIN-1CD,336.4,,,0,80,hoja,2,60,,ESV-1CD,2
+MIN-1CD,336.4,,,80,,hoja,10,60,,ESV-1CD,2
+MIN-1VP,2,,,0,40,hoja,0,20,,ESV-1VP,2
+MIN-1VP,1/0,,,0,40,hoja,0,10,,ESV-1VP,2
+MIN-1VP,2/0,,,0,40,hoja,0,10,,ESV-1VP,2
+MIN-1VP,3/0,,,0,40,hoja,0,10,,ESV-1VP,2
+MIN-1VP,4/0,,,0,40,hoja,0,5,,ESV-1VP,2
+MIN-1VP,266.8,,,0,40,hoja,0,5,,ESV-1VP,2
+MIN-1VP,336.4,,,0,40,hoja,0,5,,ESV-1VP,2
+MIN-1VA,2,,,0,40,hoja,20,30,,ESV-1VA,2
+MIN-1VA,1/0,,,0,40,hoja,10,30,,ESV-1VA,2
+MIN-1VA,2/0,,,0,40,hoja,10,30,,ESV-1VA,2
+MIN-1VA,3/0,,,0,40,hoja,10,30,,ESV-1VA,2
+MIN-1VA,4/0,,,0,40,hoja,5,10,,ESV-1VA,2
+MIN-1VA,266.8,,,0,40,hoja,5,10,,ESV-1VA,2
+MIN-1VA,336.4,,,0,40,hoja,5,10,,ESV-1VA,2
+MIN-1VR,4,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VR,2,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VR,1/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VR,2/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VR,3/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VR,4/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-1VR,2
+MIN-1VD,2,,,0,40,hoja,30,60,,ESV-1VD,2
+MIN-1VD,1/0,,,0,40,hoja,30,60,,ESV-1VD,2
+MIN-1VD,2/0,,,0,40,hoja,30,60,,ESV-1VD,2
+MIN-1VD,3/0,,,0,40,hoja,30,60,,ESV-1VD,2
+MIN-1VD,4/0,,,0,40,hoja,10,60,,ESV-1VD,2
+MIN-1VD,266.8,,,0,40,hoja,10,60,,ESV-1VD,2
+MIN-1VD,336.4,,,0,40,hoja,10,60,,ESV-1VD,2
+MIN-1BA,2,,,0,150,hoja,30,60,,ESV-1BA,2
+MIN-1BA,1/0,,,0,150,hoja,30,60,,ESV-1BA,2
+MIN-1BA,2/0,,,0,150,hoja,30,60,,ESV-1BA,2
+MIN-1BA,3/0,,,0,150,hoja,30,60,,ESV-1BA,2
+MIN-1BA,4/0,,,0,150,hoja,30,60,,ESV-1BA,2
+MIN-1BD,2,,,0,150,hoja,60,90,,ESV-1BD,2
+MIN-1BD,1/0,,,0,150,hoja,60,90,,ESV-1BD,2
+MIN-1BD,2/0,,,0,150,hoja,60,90,,ESV-1BD,2
+MIN-1BD,3/0,,,0,150,hoja,60,90,,ESV-1BD,2
+MIN-1BD,4/0,,,0,150,hoja,60,90,,ESV-1BD,2
+MIN-3CP,2,,,0,80,hoja,0,20,,ESV-3CP,2
+MIN-3CP,2,,,80,150,hoja,0,20,,ESV-3CP,2
+MIN-3CP,1/0,,,0,80,hoja,0,10,,ESV-3CP,2
+MIN-3CP,1/0,,,80,150,hoja,0,5,,ESV-3CP,2
+MIN-3CP,2/0,,,0,80,hoja,0,10,,ESV-3CP,2
+MIN-3CP,2/0,,,80,150,hoja,0,5,,ESV-3CP,2
+MIN-3CP,3/0,,,0,80,hoja,0,10,,ESV-3CP,2
+MIN-3CP,3/0,,,80,150,hoja,0,5,,ESV-3CP,2
+MIN-3CP,4/0,,,0,80,hoja,0,5,,ESV-3CP,2
+MIN-3CP,4/0,,,80,150,hoja,0,2,,ESV-3CP,2
+MIN-3CP,266.8,,,0,80,hoja,0,5,,ESV-3CP,2
+MIN-3CP,266.8,,,80,150,hoja,0,2,,ESV-3CP,2
+MIN-3CP,336.4,,,0,80,hoja,0,5,,ESV-3CP,2
+MIN-3CP,336.4,,,80,150,hoja,0,2,,ESV-3CP,2
+MIN-3CA,2,,,0,80,hoja,20,30,,ESV-3CA,2
+MIN-3CA,1/0,,,0,80,hoja,10,30,,ESV-3CA,2
+MIN-3CA,2/0,,,0,80,hoja,10,30,,ESV-3CA,2
+MIN-3CA,3/0,,,0,80,hoja,10,30,,ESV-3CA,2
+MIN-3CA,4/0,,,0,80,hoja,5,10,,ESV-3CA,2
+MIN-3CA,266.8,,,0,80,hoja,5,10,,ESV-3CA,2
+MIN-3CA,336.4,,,0,80,hoja,5,10,,ESV-3CA,2
+MIN-3CR,4,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CR,2,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CR,1/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CR,2/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CR,3/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CR,4/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3CR,2
+MIN-3CD,2,,,0,80,hoja,20,30,,ESV-3CD,2
+MIN-3CD,2,,,80,150,hoja,30,60,,ESV-3CD,2
+MIN-3CD,1/0,,,0,80,hoja,10,30,,ESV-3CD,2
+MIN-3CD,1/0,,,80,150,hoja,30,60,,ESV-3CD,2
+MIN-3CD,2/0,,,0,80,hoja,10,30,,ESV-3CD,2
+MIN-3CD,2/0,,,80,150,hoja,30,60,,ESV-3CD,2
+MIN-3CD,3/0,,,0,80,hoja,10,30,,ESV-3CD,2
+MIN-3CD,3/0,,,80,150,hoja,30,60,,ESV-3CD,2
+MIN-3CD,4/0,,,0,80,hoja,5,10,,ESV-3CD,2
+MIN-3CD,4/0,,,80,150,hoja,10,60,,ESV-3CD,2
+MIN-3CD,266.8,,,0,80,hoja,5,10,,ESV-3CD,2
+MIN-3CD,266.8,,,80,150,hoja,10,60,,ESV-3CD,2
+MIN-3CD,336.4,,,0,80,hoja,5,10,,ESV-3CD,2
+MIN-3CD,336.4,,,80,150,hoja,10,60,,ESV-3CD,2
+MIN-3SP,2,,,0,80,hoja,0,20,,ESV-3SP,2
+MIN-3SP,2,,,80,150,hoja,0,20,,ESV-3SP,2
+MIN-3SP,1/0,,,0,80,hoja,0,10,,ESV-3SP,2
+MIN-3SP,1/0,,,80,150,hoja,0,5,,ESV-3SP,2
+MIN-3SP,2/0,,,0,80,hoja,0,10,,ESV-3SP,2
+MIN-3SP,2/0,,,80,150,hoja,0,5,,ESV-3SP,2
+MIN-3SP,3/0,,,0,80,hoja,0,10,,ESV-3SP,2
+MIN-3SP,3/0,,,80,150,hoja,0,5,,ESV-3SP,2
+MIN-3SP,4/0,,,0,80,hoja,0,5,,ESV-3SP,2
+MIN-3SP,4/0,,,80,150,hoja,0,2,,ESV-3SP,2
+MIN-3SP,266.8,,,0,80,hoja,0,5,,ESV-3SP,2
+MIN-3SP,266.8,,,80,150,hoja,0,2,,ESV-3SP,2
+MIN-3SP,336.4,,,0,80,hoja,0,5,,ESV-3SP,2
+MIN-3SP,336.4,,,80,150,hoja,0,2,,ESV-3SP,2
+MIN-3SA,2,,,0,80,hoja,20,30,,ESV-3SA,2
+MIN-3SA,1/0,,,0,80,hoja,10,30,,ESV-3SA,2
+MIN-3SA,2/0,,,0,80,hoja,10,30,,ESV-3SA,2
+MIN-3SA,3/0,,,0,80,hoja,10,30,,ESV-3SA,2
+MIN-3SA,4/0,,,0,80,hoja,5,10,,ESV-3SA,2
+MIN-3SA,266.8,,,0,80,hoja,5,10,,ESV-3SA,2
+MIN-3SA,336.4,,,0,80,hoja,5,10,,ESV-3SA,2
+MIN-3SR,4,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,2,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,1/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,2/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,3/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,4/0,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,266.8,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SR,336.4,,,0,150,hoja,,,La hoja no trae tabla por calibre,ESV-3SR,2
+MIN-3SD,2,,,0,80,hoja,20,30,,ESV-3SD,2
+MIN-3SD,2,,,80,150,hoja,30,60,,ESV-3SD,2
+MIN-3SD,1/0,,,0,80,hoja,10,30,,ESV-3SD,2
+MIN-3SD,1/0,,,80,150,hoja,30,60,,ESV-3SD,2
+MIN-3SD,2/0,,,0,80,hoja,10,30,,ESV-3SD,2
+MIN-3SD,2/0,,,80,150,hoja,30,60,,ESV-3SD,2
+MIN-3SD,3/0,,,0,80,hoja,10,30,,ESV-3SD,2
+MIN-3SD,3/0,,,80,150,hoja,30,60,,ESV-3SD,2
+MIN-3SD,4/0,,,0,80,hoja,5,10,,ESV-3SD,2
+MIN-3SD,4/0,,,80,150,hoja,10,60,,ESV-3SD,2
+MIN-3SD,266.8,,,0,80,hoja,5,10,,ESV-3SD,2
+MIN-3SD,266.8,,,80,150,hoja,10,60,,ESV-3SD,2
+MIN-3SD,336.4,,,0,80,hoja,5,10,,ESV-3SD,2
+MIN-3SD,336.4,,,80,150,hoja,10,60,,ESV-3SD,2
+MIN-3VP,2,,,0,40,hoja,0,20,,ESV-3VP,2
+MIN-3VP,1/0,,,0,40,hoja,0,10,,ESV-3VP,2
+MIN-3VP,2/0,,,0,40,hoja,0,10,,ESV-3VP,2
+MIN-3VP,3/0,,,0,40,hoja,0,10,,ESV-3VP,2
+MIN-3VP,4/0,,,0,40,hoja,0,5,,ESV-3VP,2
+MIN-3VP,266.8,,,0,40,hoja,0,5,,ESV-3VP,2
+MIN-3VP,336.4,,,0,40,hoja,0,5,,ESV-3VP,2
+MIN-3VA,2,,,0,40,hoja,20,30,,ESV-3VA,2
+MIN-3VA,1/0,,,0,40,hoja,10,30,,ESV-3VA,2
+MIN-3VA,2/0,,,0,40,hoja,10,30,,ESV-3VA,2
+MIN-3VA,3/0,,,0,40,hoja,10,30,,ESV-3VA,2
+MIN-3VA,4/0,,,0,40,hoja,5,10,,ESV-3VA,2
+MIN-3VA,266.8,,,0,40,hoja,5,10,,ESV-3VA,2
+MIN-3VA,336.4,,,0,40,hoja,5,10,,ESV-3VA,2
+MIN-3VR,4,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,2,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,1/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,2/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,3/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,4/0,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,266.8,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VR,336.4,,,0,40,hoja,,,La hoja no trae tabla por calibre,ESV-3VR,2
+MIN-3VD,2,,,0,40,hoja,30,60,,ESV-3VD,2
+MIN-3VD,1/0,,,0,40,hoja,30,60,,ESV-3VD,2
+MIN-3VD,2/0,,,0,40,hoja,30,60,,ESV-3VD,2
+MIN-3VD,3/0,,,0,40,hoja,30,60,,ESV-3VD,2
+MIN-3VD,4/0,,,0,40,hoja,10,60,,ESV-3VD,2
+MIN-3VD,266.8,,,0,40,hoja,10,60,,ESV-3VD,2
+MIN-3VD,336.4,,,0,40,hoja,10,60,,ESV-3VD,2
+MIN-1EP,4,,,0,,,0,60,,ESE-1EP,1
+MIN-1EP,2,,,0,,,0,60,,ESE-1EP,1
+MIN-1EP,1/0,,,0,,,0,60,,ESE-1EP,1
+MIN-1EP,2/0,,,0,,,0,60,,ESE-1EP,1
+MIN-1EP,3/0,,,0,,,0,60,,ESE-1EP,1
+MIN-1EP,4/0,,,0,,,0,60,,ESE-1EP,1
+MIN-1ER,4,,,0,,,0,60,,ESE-1ER,1
+MIN-1ER,2,,,0,,,0,60,,ESE-1ER,1
+MIN-1ER,1/0,,,0,,,0,60,,ESE-1ER,1
+MIN-1ER,2/0,,,0,,,0,60,,ESE-1ER,1
+MIN-1ER,3/0,,,0,,,0,60,,ESE-1ER,1
+MIN-1ER,4/0,,,0,,,0,60,,ESE-1ER,1
+MIN-1ED,4,,,0,,,0,60,,ESE-1ED,1
+MIN-1ED,2,,,0,,,0,60,,ESE-1ED,1
+MIN-1ED,1/0,,,0,,,0,60,,ESE-1ED,1
+MIN-1ED,2/0,,,0,,,0,60,,ESE-1ED,1
+MIN-1ED,3/0,,,0,,,0,60,,ESE-1ED,1
+MIN-1ED,4/0,,,0,,,0,60,,ESE-1ED,1
+MIN-2EP,4,,,0,,,0,60,,ESD-2EP,1
+MIN-2EP,2,,,0,,,0,60,,ESD-2EP,1
+MIN-2EP,1/0,,,0,,,0,60,,ESD-2EP,1
+MIN-2EP,2/0,,,0,,,0,60,,ESD-2EP,1
+MIN-2EP,3/0,,,0,,,0,60,,ESD-2EP,1
+MIN-2EP,4/0,,,0,,,0,60,,ESD-2EP,1
+MIN-2ER,4,,,0,,,0,60,,ESD-2ER,1
+MIN-2ER,2,,,0,,,0,60,,ESD-2ER,1
+MIN-2ER,1/0,,,0,,,0,60,,ESD-2ER,1
+MIN-2ER,2/0,,,0,,,0,60,,ESD-2ER,1
+MIN-2ER,3/0,,,0,,,0,60,,ESD-2ER,1
+MIN-2ER,4/0,,,0,,,0,60,,ESD-2ER,1
+MIN-2ED,4,,,0,,,0,60,,ESD-2ED,1
+MIN-2ED,2,,,0,,,0,60,,ESD-2ED,1
+MIN-2ED,1/0,,,0,,,0,60,,ESD-2ED,1
+MIN-2ED,2/0,,,0,,,0,60,,ESD-2ED,1
+MIN-2ED,3/0,,,0,,,0,60,,ESD-2ED,1
+MIN-2ED,4/0,,,0,,,0,60,,ESD-2ED,1
+MIN-3EP,4,,,0,,,0,60,,ESD-3EP,1
+MIN-3EP,2,,,0,,,0,60,,ESD-3EP,1
+MIN-3EP,1/0,,,0,,,0,60,,ESD-3EP,1
+MIN-3EP,2/0,,,0,,,0,60,,ESD-3EP,1
+MIN-3EP,3/0,,,0,,,0,60,,ESD-3EP,1
+MIN-3EP,4/0,,,0,,,0,60,,ESD-3EP,1
+MIN-3ER,4,,,0,,,0,60,,ESD-3ER,1
+MIN-3ER,2,,,0,,,0,60,,ESD-3ER,1
+MIN-3ER,1/0,,,0,,,0,60,,ESD-3ER,1
+MIN-3ER,2/0,,,0,,,0,60,,ESD-3ER,1
+MIN-3ER,3/0,,,0,,,0,60,,ESD-3ER,1
+MIN-3ER,4/0,,,0,,,0,60,,ESD-3ER,1
+MIN-3ED,4,,,0,,,0,60,,ESD-3ED,1
+MIN-3ED,2,,,0,,,0,60,,ESD-3ED,1
+MIN-3ED,1/0,,,0,,,0,60,,ESD-3ED,1
+MIN-3ED,2/0,,,0,,,0,60,,ESD-3ED,1
+MIN-3ED,3/0,,,0,,,0,60,,ESD-3ED,1
+MIN-3ED,4/0,,,0,,,0,60,,ESD-3ED,1
+MIN-4EP,4,,,0,,,0,60,,ESD-4EP,1
+MIN-4EP,2,,,0,,,0,60,,ESD-4EP,1
+MIN-4EP,1/0,,,0,,,0,60,,ESD-4EP,1
+MIN-4EP,2/0,,,0,,,0,60,,ESD-4EP,1
+MIN-4EP,3/0,,,0,,,0,60,,ESD-4EP,1
+MIN-4EP,4/0,,,0,,,0,60,,ESD-4EP,1
+MIN-4ER,4,,,0,,,0,60,,ESD-4ER,1
+MIN-4ER,2,,,0,,,0,60,,ESD-4ER,1
+MIN-4ER,1/0,,,0,,,0,60,,ESD-4ER,1
+MIN-4ER,2/0,,,0,,,0,60,,ESD-4ER,1
+MIN-4ER,3/0,,,0,,,0,60,,ESD-4ER,1
+MIN-4ER,4/0,,,0,,,0,60,,ESD-4ER,1
+MIN-4ED,4,,,0,,,0,60,,ESD-4ED,1
+MIN-4ED,2,,,0,,,0,60,,ESD-4ED,1
+MIN-4ED,1/0,,,0,,,0,60,,ESD-4ED,1
+MIN-4ED,2/0,,,0,,,0,60,,ESD-4ED,1
+MIN-4ED,3/0,,,0,,,0,60,,ESD-4ED,1
+MIN-4ED,4/0,,,0,,,0,60,,ESD-4ED,1
+MIN-5EP,4,,,0,,,0,60,,ESD-5EP,1
+MIN-5EP,2,,,0,,,0,60,,ESD-5EP,1
+MIN-5EP,1/0,,,0,,,0,60,,ESD-5EP,1
+MIN-5EP,2/0,,,0,,,0,60,,ESD-5EP,1
+MIN-5EP,3/0,,,0,,,0,60,,ESD-5EP,1
+MIN-5EP,4/0,,,0,,,0,60,,ESD-5EP,1
+MIN-5ER,4,,,0,,,0,60,,ESD-5ER,1
+MIN-5ER,2,,,0,,,0,60,,ESD-5ER,1
+MIN-5ER,1/0,,,0,,,0,60,,ESD-5ER,1
+MIN-5ER,2/0,,,0,,,0,60,,ESD-5ER,1
+MIN-5ER,3/0,,,0,,,0,60,,ESD-5ER,1
+MIN-5ER,4/0,,,0,,,0,60,,ESD-5ER,1
+MIN-5ED,4,,,0,,,0,60,,ESD-5ED,1
+MIN-5ED,2,,,0,,,0,60,,ESD-5ED,1
+MIN-5ED,1/0,,,0,,,0,60,,ESD-5ED,1
+MIN-5ED,2/0,,,0,,,0,60,,ESD-5ED,1
+MIN-5ED,3/0,,,0,,,0,60,,ESD-5ED,1
+MIN-5ED,4/0,,,0,,,0,60,,ESD-5ED,1
+MIN-4OP,4,,,0,,,0,60,,ESD-4OP,1
+MIN-4OP,2,,,0,,,0,60,,ESD-4OP,1
+MIN-4OP,1/0,,,0,,,0,60,,ESD-4OP,1
+MIN-4OP,2/0,,,0,,,0,60,,ESD-4OP,1
+MIN-4OP,3/0,,,0,,,0,60,,ESD-4OP,1
+MIN-4OP,4/0,,,0,,,0,60,,ESD-4OP,1
+MIN-5OP,4,,,0,,,0,60,,ESD-5OP,1
+MIN-5OP,2,,,0,,,0,60,,ESD-5OP,1
+MIN-5OP,1/0,,,0,,,0,60,,ESD-5OP,1
+MIN-5OP,2/0,,,0,,,0,60,,ESD-5OP,1
+MIN-5OP,3/0,,,0,,,0,60,,ESD-5OP,1
+MIN-5OP,4/0,,,0,,,0,60,,ESD-5OP,1
+MIN-1PP3,,,,0,40,hoja,0,5,,ESD-1PP3,1
+MIN-1PA3,,,,0,40,hoja,5,60,,ESD-1PA3,1
+MIN-1PD3,,,,0,40,hoja,0,60,,ESD-1PD3,1
+MIN-1PP4,,,,0,40,hoja,0,5,,ESD-1PP4,1
+MIN-1PA4,,,,0,40,hoja,5,60,,ESD-1PA4,1
+MIN-1PD4,,,,0,40,hoja,0,60,,ESD-1PD4,1
+EEQ-1CP,1/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CP,2/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CP,3/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CP,4/0,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CP,266.8,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CP,336.4,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,17
+EEQ-1CA,1/0,22,,0,,hoja,10,30,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CA,2/0,22,,0,,hoja,10,30,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CA,3/0,22,,0,,hoja,10,30,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CA,4/0,22,,0,,hoja,5,10,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CA,266.8,22,,0,,hoja,5,10,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CA,336.4,22,,0,,hoja,5,10,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,19
+EEQ-1CR,4,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,2,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,1/0,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,2/0,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,3/0,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,4/0,22,,0,,hoja,,,La hoja no fija un vano máximo,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CD,1/0,22,,0,300,hoja,5,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,1/0,22,,300,800,hoja,30,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,2/0,22,,0,300,hoja,5,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,2/0,22,,300,800,hoja,30,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,3/0,22,,0,300,hoja,5,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,3/0,22,,300,800,hoja,30,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,4/0,22,,0,300,hoja,2,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,4/0,22,,300,800,hoja,10,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,266.8,22,,0,300,hoja,2,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,266.8,22,,300,800,hoja,10,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,336.4,22,,0,300,hoja,2,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,336.4,22,,300,800,hoja,10,60,,eeq-6-parte-b-seccion-b-11,21
+EEQ-1VP,1/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VP,2/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VP,3/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VP,4/0,22,,0,40,hoja,0,5,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VP,266.8,22,,0,40,hoja,0,5,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VP,336.4,22,,0,40,hoja,0,5,,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VA,1/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VA,2/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VA,3/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VA,4/0,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VA,266.8,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VA,336.4,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,27
+EEQ-1VR,4,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VR,2,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VR,1/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VR,2/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VR,3/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VR,4/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,31
+EEQ-1VD,1/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1VD,2/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1VD,3/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1VD,4/0,22,,0,40,hoja,10,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1VD,266.8,22,,0,40,hoja,10,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1VD,336.4,22,,0,40,hoja,10,60,,eeq-6-parte-b-seccion-b-11,29
+EEQ-1BA,1/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,33
+EEQ-1BA,2/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,33
+EEQ-1BA,3/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,33
+EEQ-1BA,4/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,33
+EEQ-1BD,1/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,35
+EEQ-1BD,2/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,35
+EEQ-1BD,3/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,35
+EEQ-1BD,4/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,35
+EEQ-3CP,1/0,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CP,2/0,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CP,3/0,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CP,4/0,22,,0,80,hoja,0,2,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CP,266.8,22,,0,80,hoja,0,2,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CP,336.4,22,,0,80,hoja,0,2,,eeq-6-parte-b-seccion-b-11,37
+EEQ-3CA,1/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,2/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,3/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,4/0,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,266.8,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,336.4,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CR,4,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,2,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,1/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,2/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,3/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,4/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CR,266.8,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,44
+EEQ-3CD,1/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,42
+EEQ-3CD,2/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,42
+EEQ-3CD,3/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,42
+EEQ-3CD,4/0,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,42
+EEQ-3CD,266.8,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,42
+EEQ-3SP,1/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SP,2/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SP,3/0,22,,0,80,hoja,0,10,,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SP,4/0,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SP,266.8,22,,0,80,hoja,0,5,,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SA,1/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SA,2/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SA,3/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SA,4/0,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SA,266.8,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SR,4,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,2,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,1/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,2/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,3/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,4/0,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,266.8,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SR,336.4,22,,0,80,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,53
+EEQ-3SD,1/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,51
+EEQ-3SD,2/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,51
+EEQ-3SD,3/0,22,,0,80,hoja,10,30,,eeq-6-parte-b-seccion-b-11,51
+EEQ-3SD,4/0,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,51
+EEQ-3SD,266.8,22,,0,80,hoja,5,10,,eeq-6-parte-b-seccion-b-11,51
+EEQ-3VP,1/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VP,2/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VP,3/0,22,,0,40,hoja,0,10,,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VP,4/0,22,,0,40,hoja,0,5,,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VP,266.8,22,,0,40,hoja,0,5,,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VA,1/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VA,2/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VA,3/0,22,,0,40,hoja,10,30,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VA,4/0,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VA,266.8,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VA,336.4,22,,0,40,hoja,5,10,,eeq-6-parte-b-seccion-b-11,57
+EEQ-3VR,4,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,2,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,1/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,2/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,3/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,4/0,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,266.8,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VR,336.4,22,,0,40,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,63
+EEQ-3VD,1/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,60
+EEQ-3VD,2/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,60
+EEQ-3VD,3/0,22,,0,40,hoja,30,60,,eeq-6-parte-b-seccion-b-11,60
+EEQ-3VD,4/0,22,,0,40,hoja,10,60,,eeq-6-parte-b-seccion-b-11,60
+EEQ-3VD,266.8,22,,0,40,hoja,10,60,,eeq-6-parte-b-seccion-b-11,60
+EEQ-3BA,1/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,65
+EEQ-3BA,2/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,65
+EEQ-3BA,3/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,65
+EEQ-3BA,4/0,22,,0,150,hoja,30,60,,eeq-6-parte-b-seccion-b-11,65
+EEQ-3BD,1/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,67
+EEQ-3BD,2/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,67
+EEQ-3BD,3/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,67
+EEQ-3BD,4/0,22,,0,150,hoja,60,90,,eeq-6-parte-b-seccion-b-11,67
+EEQ-3HP,1/0,22,,150,300,hoja,0,0,,eeq-6-parte-b-seccion-b-11,69
+EEQ-3HP,2/0,22,,150,300,hoja,0,0,,eeq-6-parte-b-seccion-b-11,69
+EEQ-3HP,3/0,22,,150,300,hoja,0,0,,eeq-6-parte-b-seccion-b-11,69
+EEQ-3HP,4/0,22,,150,300,hoja,0,0,,eeq-6-parte-b-seccion-b-11,69
+EEQ-3HP,266.8,22,,150,300,hoja,0,0,,eeq-6-parte-b-seccion-b-11,69
+EEQ-3HD,1/0,22,,0,150,hoja,0,60,,eeq-6-parte-b-seccion-b-11,71
+EEQ-3HD,2/0,22,,0,150,hoja,0,60,,eeq-6-parte-b-seccion-b-11,71
+EEQ-3HD,3/0,22,,0,150,hoja,0,60,,eeq-6-parte-b-seccion-b-11,71
+EEQ-3HD,4/0,22,,0,150,hoja,0,60,,eeq-6-parte-b-seccion-b-11,71
+EEQ-3HD,266.8,22,,0,150,hoja,0,60,,eeq-6-parte-b-seccion-b-11,71
+EEQ-3HR,4,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,2,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,1/0,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,2/0,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,3/0,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,4/0,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3HR,266.8,22,,150,300,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,73
+EEQ-3TD,1/0,22,,300,,hoja,30,60,,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TD,2/0,22,,300,,hoja,30,60,,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TD,3/0,22,,300,,hoja,30,60,,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TD,4/0,22,,300,,hoja,10,60,,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TD,266.8,22,,300,,hoja,10,60,,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TR,4,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,2,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,1/0,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,2/0,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,3/0,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,4/0,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,266.8,22,,300,,hoja,,,La hoja no trae tabla por calibre,eeq-6-parte-b-seccion-b-11,77
+I80-UP,4,,,0,180,límite de la unidad,0,5,,epn-6139,19
+I80-UP,2,,,0,220,límite de la unidad,0,5,,epn-6139,19
+I80-UP,1/0,,,0,220,límite de la unidad,0,5,,epn-6139,19
+I80-UP2,4,,,0,180,límite de la unidad,0,30,,epn-6139,17
+I80-UP2,2,,,0,220,límite de la unidad,0,30,,epn-6139,17
+I80-UP2,1/0,,,0,220,límite de la unidad,0,30,,epn-6139,17
+I80-UR,4,,,0,180,límite de la unidad,,,,epn-6139,15
+I80-UR,2,,,0,220,límite de la unidad,,,,epn-6139,15
+I80-UR,1/0,,,0,220,límite de la unidad,,,,epn-6139,15
+I80-UR2,4,,,0,180,límite de la unidad,0,15,,epn-6139,13
+I80-UR2,2,,,0,220,límite de la unidad,0,15,,epn-6139,13
+I80-UR2,1/0,,,0,220,límite de la unidad,0,15,,epn-6139,13
+I80-UA,4,,,0,180,límite de la unidad,30,60,,epn-6139,11
+I80-UA,2,,,0,220,límite de la unidad,30,60,,epn-6139,11
+I80-UA,1/0,,,0,220,límite de la unidad,30,60,,epn-6139,11
+I80-UA2,4,,,0,180,límite de la unidad,60,90,,epn-6139,9
+I80-UA2,2,,,0,220,límite de la unidad,60,90,,epn-6139,9
+I80-UA2,1/0,,,0,220,límite de la unidad,60,90,,epn-6139,9
+I80-CP,4,,,0,180,límite de la unidad,0,5,,epn-6139,35
+I80-CP,2,,,0,220,límite de la unidad,0,5,,epn-6139,35
+I80-CP,1/0,,,0,220,límite de la unidad,0,5,,epn-6139,35
+I80-CP2,4,,,0,180,límite de la unidad,0,30,,epn-6139,37
+I80-CP2,2,,,0,220,límite de la unidad,0,30,,epn-6139,37
+I80-CP2,1/0,,,0,220,límite de la unidad,0,30,,epn-6139,37
+I80-CPE,2/0,,,0,220,límite de la unidad,0,2,,epn-6139,39
+I80-CPE,4/0,,,0,220,límite de la unidad,0,2,,epn-6139,39
+I80-CP2E,2/0,,,0,160,límite de la unidad,0,30,,epn-6139,41
+I80-CP2E,4/0,,,0,160,límite de la unidad,0,30,,epn-6139,41
+I80-CR,4,,,0,180,límite de la unidad,,,,epn-6139,43
+I80-CR,2,,,0,220,límite de la unidad,,,,epn-6139,43
+I80-CR2,4,,,0,180,límite de la unidad,0,15,,epn-6139,45
+I80-CR2,2,,,0,220,límite de la unidad,0,15,,epn-6139,45
+I80-CR2,1/0,,,0,220,límite de la unidad,0,15,,epn-6139,45
+I80-CR2,2/0,,,0,220,límite de la unidad,0,15,,epn-6139,45
+I80-CR2,4/0,,,0,220,límite de la unidad,0,15,,epn-6139,45
+I80-CR2E,4,,,0,300,límite de la unidad,0,15,,epn-6139,47
+I80-CR2E,2,,,0,300,límite de la unidad,0,15,,epn-6139,47
+I80-CR2E,1/0,,,0,300,límite de la unidad,0,15,,epn-6139,47
+I80-CR2E,2/0,,,0,300,límite de la unidad,0,15,,epn-6139,47
+I80-CR2E,4/0,,,0,300,límite de la unidad,0,15,,epn-6139,47
+I80-VP2,4,,,0,100,límite de la unidad,0,30,,epn-6139,49
+I80-VP2,2,,,0,100,límite de la unidad,0,30,,epn-6139,49
+I80-VP2,1/0,,,0,100,límite de la unidad,0,30,,epn-6139,49
+I80-VR2,4,,,0,100,límite de la unidad,0,15,,epn-6139,51
+I80-VR2,2,,,0,100,límite de la unidad,0,15,,epn-6139,51
+I80-VR2,1/0,,,0,100,límite de la unidad,0,15,,epn-6139,51
+I80-BA,4,,,0,180,límite de la unidad,30,60,,epn-6139,53
+I80-BA,2,,,0,220,límite de la unidad,30,60,,epn-6139,53
+I80-BA,1/0,,,0,220,límite de la unidad,30,60,,epn-6139,53
+I80-BA,2/0,,,0,220,límite de la unidad,30,60,,epn-6139,53
+I80-BA,4/0,,,0,220,límite de la unidad,30,60,,epn-6139,53
+I80-BA2,4,,,0,180,límite de la unidad,60,90,,epn-6139,55
+I80-BA2,2,,,0,220,límite de la unidad,60,90,,epn-6139,55
+I80-BA2,1/0,,,0,220,límite de la unidad,60,90,,epn-6139,55
+I80-BA2,2/0,,,0,220,límite de la unidad,60,90,,epn-6139,55
+I80-BA2,4/0,,,0,220,límite de la unidad,60,90,,epn-6139,55
+I80-HS,4,,,0,330,límite de la unidad,0,0,,epn-6139,57
+I80-HS,2,,,0,330,límite de la unidad,0,0,,epn-6139,57
+I80-HS,1/0,,,0,330,límite de la unidad,0,0,,epn-6139,57
+I80-HS,2/0,,,0,330,límite de la unidad,0,0,,epn-6139,57
+I80-HS,4/0,,,0,330,límite de la unidad,0,0,,epn-6139,57
+I80-HR2,4,,,0,330,límite de la unidad,0,15,,epn-6139,59
+I80-HR2,2,,,0,330,límite de la unidad,0,15,,epn-6139,59
+I80-HR2,1/0,,,0,330,límite de la unidad,0,15,,epn-6139,59
+I80-HR2,2/0,,,0,330,límite de la unidad,0,15,,epn-6139,59
+I80-HR2,4/0,,,0,330,límite de la unidad,0,15,,epn-6139,59
+L74-P,4,13,0,0,215,altura con poste de 12 m,0,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-P,4,13,1,0,200,altura con poste de 12 m,0,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-P,4,22,0,0,215,altura con poste de 12 m,0,20,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,4,22,1,0,200,altura con poste de 12 m,0,20,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,4,34,0,0,215,altura con poste de 12 m,0,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-P,4,34,1,0,200,altura con poste de 12 m,0,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-P,2,13,0,0,215,altura con poste de 12 m,0,15,,epn-6088,149
+L74-P,2,13,1,0,200,altura con poste de 12 m,0,15,,epn-6088,149
+L74-P,2,22,0,0,215,altura con poste de 12 m,0,15,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,2,22,1,0,200,altura con poste de 12 m,0,15,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,2,34,0,0,215,altura con poste de 12 m,0,15,,epn-6088,149
+L74-P,2,34,1,0,200,altura con poste de 12 m,0,15,,epn-6088,149
+L74-P,1/0,13,0,0,215,altura con poste de 12 m,0,10,,epn-6088,149
+L74-P,1/0,13,1,0,175,viento,0,10,,epn-6088,149
+L74-P,1/0,22,0,0,215,altura con poste de 12 m,0,10,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,1/0,22,1,0,175,viento,0,10,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,1/0,34,0,0,215,altura con poste de 12 m,0,10,,epn-6088,149
+L74-P,1/0,34,1,0,175,viento,0,10,,epn-6088,149
+L74-P,2/0,13,0,0,170,viento,0,5,Se usan los valores de 3/0,epn-6088,149
+L74-P,2/0,13,1,0,140,viento,0,5,Se usan los valores de 3/0,epn-6088,149
+L74-P,2/0,22,0,0,170,viento,0,5,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,2/0,22,1,0,140,viento,0,5,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,2/0,34,0,0,170,viento,0,5,Se usan los valores de 3/0,epn-6088,149
+L74-P,2/0,34,1,0,140,viento,0,5,Se usan los valores de 3/0,epn-6088,149
+L74-P,3/0,13,0,0,170,viento,0,5,,epn-6088,149
+L74-P,3/0,13,1,0,140,viento,0,5,,epn-6088,149
+L74-P,3/0,22,0,0,170,viento,0,5,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,3/0,22,1,0,140,viento,0,5,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-P,3/0,34,0,0,170,viento,0,5,,epn-6088,149
+L74-P,3/0,34,1,0,140,viento,0,5,,epn-6088,149
+L74-PP,4,13,0,0,215,altura con poste de 12 m,0,40,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-PP,4,13,1,0,200,altura con poste de 12 m,0,40,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-PP,2,13,0,0,215,altura con poste de 12 m,0,30,,epn-6088,149
+L74-PP,2,13,1,0,200,altura con poste de 12 m,0,30,,epn-6088,149
+L74-PP,1/0,13,0,0,215,altura con poste de 12 m,0,20,,epn-6088,149
+L74-PP,1/0,13,1,0,175,viento,0,20,,epn-6088,149
+L74-PP,2/0,13,0,0,170,viento,0,10,Se usan los valores de 3/0,epn-6088,149
+L74-PP,2/0,13,1,0,140,viento,0,10,Se usan los valores de 3/0,epn-6088,149
+L74-PP,3/0,13,0,0,170,viento,0,10,,epn-6088,149
+L74-PP,3/0,13,1,0,140,viento,0,10,,epn-6088,149
+L74-AR,4,13,0,0,160,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-AR,4,13,1,0,140,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-AR,4,22,0,0,150,separación entre conductores,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,4,22,1,0,140,altura con poste de 12 m,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,4,34,0,0,150,separación entre conductores,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-AR,4,34,1,0,140,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-AR,2,13,0,0,160,altura con poste de 12 m,10,60,,epn-6088,149
+L74-AR,2,13,1,0,140,altura con poste de 12 m,10,60,,epn-6088,149
+L74-AR,2,22,0,0,150,separación entre conductores,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,2,22,1,0,140,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,2,34,0,0,150,separación entre conductores,10,60,,epn-6088,149
+L74-AR,2,34,1,0,140,altura con poste de 12 m,10,60,,epn-6088,149
+L74-AR,1/0,13,0,0,160,altura con poste de 12 m,10,45,,epn-6088,149
+L74-AR,1/0,13,1,0,140,altura con poste de 12 m,10,45,,epn-6088,149
+L74-AR,1/0,22,0,0,150,separación entre conductores,10,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,1/0,22,1,0,140,altura con poste de 12 m,10,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,1/0,34,0,0,150,separación entre conductores,10,45,,epn-6088,149
+L74-AR,1/0,34,1,0,140,altura con poste de 12 m,10,45,,epn-6088,149
+L74-AR,2/0,13,0,0,160,altura con poste de 12 m,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-AR,2/0,13,1,0,140,altura con poste de 12 m,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-AR,2/0,22,0,0,150,separación entre conductores,10,30,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,2/0,22,1,0,140,altura con poste de 12 m,10,30,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,2/0,34,0,0,150,separación entre conductores,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-AR,2/0,34,1,0,140,altura con poste de 12 m,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-AR,3/0,13,0,0,160,altura con poste de 12 m,10,30,,epn-6088,149
+L74-AR,3/0,13,1,0,140,altura con poste de 12 m,10,30,,epn-6088,149
+L74-AR,3/0,22,0,0,150,separación entre conductores,10,30,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,3/0,22,1,0,140,altura con poste de 12 m,10,30,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-AR,3/0,34,0,0,150,separación entre conductores,10,30,,epn-6088,149
+L74-AR,3/0,34,1,0,140,altura con poste de 12 m,10,30,,epn-6088,149
+L74-ARR,4,13,0,0,160,altura con poste de 12 m,45,90,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-ARR,4,13,1,0,140,altura con poste de 12 m,45,90,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-ARR,4,22,0,0,150,separación entre conductores,45,90,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,4,22,1,0,140,altura con poste de 12 m,45,90,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,4,34,0,0,150,separación entre conductores,45,90,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-ARR,4,34,1,0,140,altura con poste de 12 m,45,90,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-ARR,2,13,0,0,160,altura con poste de 12 m,45,90,,epn-6088,149
+L74-ARR,2,13,1,0,140,altura con poste de 12 m,45,90,,epn-6088,149
+L74-ARR,2,22,0,0,150,separación entre conductores,45,90,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,2,22,1,0,140,altura con poste de 12 m,45,90,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,2,34,0,0,150,separación entre conductores,45,90,,epn-6088,149
+L74-ARR,2,34,1,0,140,altura con poste de 12 m,45,90,,epn-6088,149
+L74-ARR,1/0,13,0,0,160,altura con poste de 12 m,45,45,,epn-6088,149
+L74-ARR,1/0,13,1,0,140,altura con poste de 12 m,45,45,,epn-6088,149
+L74-ARR,1/0,22,0,0,150,separación entre conductores,45,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,1/0,22,1,0,140,altura con poste de 12 m,45,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-ARR,1/0,34,0,0,150,separación entre conductores,45,45,,epn-6088,149
+L74-ARR,1/0,34,1,0,140,altura con poste de 12 m,45,45,,epn-6088,149
+L74-RR,4,13,0,0,200,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-RR,4,13,1,0,180,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-RR,4,22,0,0,200,altura con poste de 12 m,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,4,22,1,0,180,altura con poste de 12 m,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,4,34,0,0,200,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-RR,4,34,1,0,180,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-RR,2,13,0,0,200,altura con poste de 12 m,10,60,,epn-6088,149
+L74-RR,2,13,1,0,180,altura con poste de 12 m,10,60,,epn-6088,149
+L74-RR,2,22,0,0,200,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,2,22,1,0,180,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,2,34,0,0,200,altura con poste de 12 m,10,60,,epn-6088,149
+L74-RR,2,34,1,0,180,altura con poste de 12 m,10,60,,epn-6088,149
+L74-RR,1/0,13,0,0,200,altura con poste de 12 m,10,45,,epn-6088,149
+L74-RR,1/0,13,1,0,180,altura con poste de 12 m,10,45,,epn-6088,149
+L74-RR,1/0,22,0,0,200,altura con poste de 12 m,10,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,1/0,22,1,0,180,altura con poste de 12 m,10,45,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,1/0,34,0,0,200,altura con poste de 12 m,10,45,,epn-6088,149
+L74-RR,1/0,34,1,0,180,altura con poste de 12 m,10,45,,epn-6088,149
+L74-RR,2/0,13,0,0,180,viento,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-RR,2/0,13,1,0,145,viento,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-RR,2/0,22,0,0,180,viento,10,30,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,2/0,22,1,0,145,viento,10,30,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,2/0,34,0,0,180,viento,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-RR,2/0,34,1,0,145,viento,10,30,Se usan los valores de 3/0,epn-6088,149
+L74-RR,3/0,13,0,0,180,viento,10,30,,epn-6088,149
+L74-RR,3/0,13,1,0,145,viento,10,30,,epn-6088,149
+L74-RR,3/0,22,0,0,180,viento,10,30,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,3/0,22,1,0,145,viento,10,30,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-RR,3/0,34,0,0,180,viento,10,30,,epn-6088,149
+L74-RR,3/0,34,1,0,145,viento,10,30,,epn-6088,149
+L74-R,4,13,0,0,200,altura con poste de 12 m,,,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-R,4,13,1,0,180,altura con poste de 12 m,,,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-R,4,22,0,0,200,altura con poste de 12 m,,,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-R,4,22,1,0,180,altura con poste de 12 m,,,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-R,4,34,0,0,200,altura con poste de 12 m,,,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-R,4,34,1,0,180,altura con poste de 12 m,,,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-R,2,13,0,0,200,altura con poste de 12 m,,,,epn-6088,149
+L74-R,2,13,1,0,180,altura con poste de 12 m,,,,epn-6088,149
+L74-R,2,22,0,0,200,altura con poste de 12 m,,,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-R,2,22,1,0,180,altura con poste de 12 m,,,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-R,2,34,0,0,200,altura con poste de 12 m,,,,epn-6088,149
+L74-R,2,34,1,0,180,altura con poste de 12 m,,,,epn-6088,149
+L74-HS,4,13,0,0,215,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS,4,13,1,0,185,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS,4,22,0,0,215,altura con poste de 12 m,0,0,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,4,22,1,0,185,altura con poste de 12 m,0,0,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,4,34,0,0,215,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS,4,34,1,0,185,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS,2,13,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,2,13,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,2,22,0,0,215,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,2,22,1,0,185,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,2,34,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,2,34,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,1/0,13,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,1/0,13,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,1/0,22,0,0,215,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,1/0,22,1,0,185,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,1/0,34,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,1/0,34,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,2/0,13,0,0,215,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS,2/0,13,1,0,185,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS,2/0,22,0,0,215,altura con poste de 12 m,0,0,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,2/0,22,1,0,185,altura con poste de 12 m,0,0,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,2/0,34,0,0,215,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS,2/0,34,1,0,185,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS,3/0,13,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,3/0,13,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,3/0,22,0,0,215,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,3/0,22,1,0,185,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS,3/0,34,0,0,215,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS,3/0,34,1,0,185,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HRR,4,13,0,0,220,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR,4,13,1,0,205,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR,4,22,0,0,220,altura con poste de 12 m,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,4,22,1,0,205,altura con poste de 12 m,10,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,4,34,0,0,220,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR,4,34,1,0,205,altura con poste de 12 m,10,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR,2,13,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,2,13,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,2,22,0,0,220,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,2,22,1,0,205,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,2,34,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,2,34,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,1/0,13,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,1/0,13,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,1/0,22,0,0,220,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,1/0,22,1,0,205,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,1/0,34,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,1/0,34,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,2/0,13,0,0,220,altura con poste de 12 m,10,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRR,2/0,13,1,0,205,altura con poste de 12 m,10,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRR,2/0,22,0,0,220,altura con poste de 12 m,10,60,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,2/0,22,1,0,205,altura con poste de 12 m,10,60,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,2/0,34,0,0,220,altura con poste de 12 m,10,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRR,2/0,34,1,0,205,altura con poste de 12 m,10,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRR,3/0,13,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,3/0,13,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,3/0,22,0,0,220,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,3/0,22,1,0,205,altura con poste de 12 m,10,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR,3/0,34,0,0,220,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HRR,3/0,34,1,0,205,altura con poste de 12 m,10,60,,epn-6088,149
+L74-HS2,4,13,0,0,165,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS2,4,13,1,0,150,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS2,4,22,0,0,165,altura con poste de 12 m,0,0,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,4,22,1,0,150,altura con poste de 12 m,0,0,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,4,34,0,0,165,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS2,4,34,1,0,150,altura con poste de 12 m,0,0,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HS2,2,13,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,2,13,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,2,22,0,0,165,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,2,22,1,0,150,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,2,34,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,2,34,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,1/0,13,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,1/0,13,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,1/0,22,0,0,165,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,1/0,22,1,0,150,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,1/0,34,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,1/0,34,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,2/0,13,0,0,165,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS2,2/0,13,1,0,150,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS2,2/0,22,0,0,165,altura con poste de 12 m,0,0,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,2/0,22,1,0,150,altura con poste de 12 m,0,0,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,2/0,34,0,0,165,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS2,2/0,34,1,0,150,altura con poste de 12 m,0,0,Se usan los valores de 3/0,epn-6088,149
+L74-HS2,3/0,13,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,3/0,13,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,3/0,22,0,0,165,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,3/0,22,1,0,150,altura con poste de 12 m,0,0,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HS2,3/0,34,0,0,165,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HS2,3/0,34,1,0,150,altura con poste de 12 m,0,0,,epn-6088,149
+L74-HRR2,4,13,0,0,185,altura con poste de 12 m,5,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR2,4,13,1,0,170,altura con poste de 12 m,5,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR2,4,22,0,0,185,altura con poste de 12 m,5,20,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,4,22,1,0,170,altura con poste de 12 m,5,20,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,4,34,0,0,185,altura con poste de 12 m,5,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR2,4,34,1,0,170,altura con poste de 12 m,5,20,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRR2,2,13,0,0,185,altura con poste de 12 m,5,15,,epn-6088,149
+L74-HRR2,2,13,1,0,170,altura con poste de 12 m,5,15,,epn-6088,149
+L74-HRR2,2,22,0,0,185,altura con poste de 12 m,5,15,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,2,22,1,0,170,altura con poste de 12 m,5,15,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,2,34,0,0,185,altura con poste de 12 m,5,15,,epn-6088,149
+L74-HRR2,2,34,1,0,170,altura con poste de 12 m,5,15,,epn-6088,149
+L74-HRR2,1/0,13,0,0,185,altura con poste de 12 m,5,10,,epn-6088,149
+L74-HRR2,1/0,13,1,0,170,altura con poste de 12 m,5,10,,epn-6088,149
+L74-HRR2,1/0,22,0,0,185,altura con poste de 12 m,5,10,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,1/0,22,1,0,170,altura con poste de 12 m,5,10,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,1/0,34,0,0,185,altura con poste de 12 m,5,10,,epn-6088,149
+L74-HRR2,1/0,34,1,0,170,altura con poste de 12 m,5,10,,epn-6088,149
+L74-HRR2,2/0,13,0,0,185,altura con poste de 12 m,5,5,Se usan los valores de 3/0,epn-6088,149
+L74-HRR2,2/0,13,1,0,170,altura con poste de 12 m,5,5,Se usan los valores de 3/0,epn-6088,149
+L74-HRR2,2/0,22,0,0,185,altura con poste de 12 m,5,5,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,2/0,22,1,0,170,altura con poste de 12 m,5,5,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,2/0,34,0,0,185,altura con poste de 12 m,5,5,Se usan los valores de 3/0,epn-6088,149
+L74-HRR2,2/0,34,1,0,170,altura con poste de 12 m,5,5,Se usan los valores de 3/0,epn-6088,149
+L74-HRR2,3/0,13,0,0,185,altura con poste de 12 m,5,5,,epn-6088,149
+L74-HRR2,3/0,13,1,0,170,altura con poste de 12 m,5,5,,epn-6088,149
+L74-HRR2,3/0,22,0,0,185,altura con poste de 12 m,5,5,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,3/0,22,1,0,170,altura con poste de 12 m,5,5,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRR2,3/0,34,0,0,185,altura con poste de 12 m,5,5,,epn-6088,149
+L74-HRR2,3/0,34,1,0,170,altura con poste de 12 m,5,5,,epn-6088,149
+L74-HRT,4,13,0,0,140,separación entre conductores,0,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRT,4,13,1,0,140,separación entre conductores,0,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRT,4,22,0,0,120,separación entre conductores,0,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,4,22,1,0,120,separación entre conductores,0,60,"La tabla de viento no incluye 4 AWG; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,4,34,0,0,120,separación entre conductores,0,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRT,4,34,1,0,120,separación entre conductores,0,60,La tabla de viento no incluye 4 AWG,epn-6088,149
+L74-HRT,2,13,0,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,2,13,1,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,2,22,0,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,2,22,1,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,2,34,0,0,120,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,2,34,1,0,120,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,1/0,13,0,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,1/0,13,1,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,1/0,22,0,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,1/0,22,1,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,1/0,34,0,0,120,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,1/0,34,1,0,120,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,2/0,13,0,0,140,separación entre conductores,0,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRT,2/0,13,1,0,140,separación entre conductores,0,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRT,2/0,22,0,0,120,separación entre conductores,0,60,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,2/0,22,1,0,120,separación entre conductores,0,60,"Se usan los valores de 3/0; Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,2/0,34,0,0,120,separación entre conductores,0,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRT,2/0,34,1,0,120,separación entre conductores,0,60,Se usan los valores de 3/0,epn-6088,149
+L74-HRT,3/0,13,0,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,3/0,13,1,0,140,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,3/0,22,0,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,3/0,22,1,0,120,separación entre conductores,0,60,"Se usan los valores de 34,5 kV",epn-6088,149
+L74-HRT,3/0,34,0,0,120,separación entre conductores,0,60,,epn-6088,149
+L74-HRT,3/0,34,1,0,120,separación entre conductores,0,60,,epn-6088,149
+R74-SC,4,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SC,2,13,,0,,,0,30,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SC,1/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SC,2/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-SC,3/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AC,4,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AC,2,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AC,1/0,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AC,2/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-AC,3/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRC,1/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRC,2/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RRC,3/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RC,1/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RC,2/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RC,3/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RC-PP,4,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RC-PP,2,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SV,4,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SV,2,13,,0,,,0,30,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SV,1/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SV,2/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-SV,3/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AV,4,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AV,2,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AV,1/0,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AV,2/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-AV,3/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRV,1/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRV,2/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RRV,3/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RV,1/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RV,2/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RV,3/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RV-PP,4,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RV-PP,2,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SCD,4,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SCD,2,13,,0,,,0,30,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SCD,1/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SCD,2/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-SCD,3/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SVD,4,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SVD,2,13,,0,,,0,30,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SVD,1/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SVD,2/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-SVD,3/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SU,4,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SU,2,13,,0,,,0,30,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SU,1/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-SU,2/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-SU,3/0,13,,0,,,0,10,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AU,4,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AU,2,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AU,1/0,13,,0,,,0,40,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-AU,2/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-AU,3/0,13,,0,,,0,20,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRU,1/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RRU,2/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RRU,3/0,13,,0,,,0,60,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RU,1/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RU,2/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m; se usan los valores de 3/0,epn-6088,155
+R74-RU,3/0,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RU-PP,4,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
+R74-RU-PP,2,13,,0,,,,,El documento prevé vanos de red de unos 40 m,epn-6088,155
