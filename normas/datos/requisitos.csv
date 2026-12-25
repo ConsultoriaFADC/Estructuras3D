@@ -1,0 +1,66 @@
+estructura_id,requisito,condicion,texto,documento,pagina
+MIN-1CP,tensor,en ángulo,Utilizar tensor,ESV-1CP,2
+MIN-1CP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,ESV-1CP,2
+MIN-1CA,tensor,siempre,Utilizar tensor,ESV-1CA,2
+MIN-1CR,tensor,siempre,Utilizar tensor,ESV-1CR,2
+MIN-1CR,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,ESV-1CR,2
+MIN-1CD,tensor,siempre,Utilizar tensor,ESV-1CD,2
+MIN-1CD,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,ESV-1CD,2
+MIN-1VP,tensor,en ángulo,Utilizar tensor,ESV-1VP,2
+MIN-1VP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,ESV-1VP,2
+MIN-1VA,tensor,siempre,Utilizar tensor,ESV-1VA,2
+MIN-1VR,tensor,siempre,Utilizar tensor,ESV-1VR,2
+MIN-1VD,tensor,siempre,Utilizar tensor,ESV-1VD,2
+MIN-1BA,tensor,siempre,Utilizar tensor,ESV-1BA,2
+MIN-1BD,tensor,siempre,Utilizar tensor,ESV-1BD,2
+MIN-3CP,tensor,en ángulo,Utilizar tensor,ESV-3CP,2
+MIN-3CP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,ESV-3CP,2
+MIN-3CA,tensor,siempre,Utilizar tensor,ESV-3CA,2
+MIN-3CR,tensor,siempre,Utilizar tensor,ESV-3CR,2
+MIN-3CD,tensor,siempre,Utilizar tensor,ESV-3CD,2
+MIN-3SP,tensor,en ángulo,Utilizar tensor,ESV-3SP,2
+MIN-3SP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,ESV-3SP,2
+MIN-3SA,tensor,siempre,Utilizar tensor,ESV-3SA,2
+MIN-3SR,tensor,siempre,Utilizar tensor,ESV-3SR,2
+MIN-3SD,tensor,siempre,Utilizar tensor,ESV-3SD,2
+MIN-3VP,tensor,en ángulo,Utilizar tensor,ESV-3VP,2
+MIN-3VP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,ESV-3VP,2
+MIN-3VA,tensor,siempre,Utilizar tensor,ESV-3VA,2
+MIN-3VR,tensor,siempre,Utilizar tensor,ESV-3VR,2
+MIN-3VD,tensor,siempre,Utilizar tensor,ESV-3VD,2
+MIN-1PR3,reserva de cable,siempre,Bucle de 1 000 mm como mínimo,ESD-1PR3,2
+MIN-1PR3,dos terminales,ángulo mayor de 60°,Se usan 2 estructuras terminales,ESD-1PR3,2
+MIN-1PR4,reserva de cable,siempre,Bucle de 1 000 mm como mínimo,ESD-1PR4,2
+MIN-1PR4,dos terminales,ángulo mayor de 60°,Se usan 2 estructuras terminales,ESD-1PR4,2
+EEQ-1CA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,19
+EEQ-1CR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,23
+EEQ-1CR,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,eeq-6-parte-b-seccion-b-11,23
+EEQ-1CD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,21
+EEQ-1CD,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,eeq-6-parte-b-seccion-b-11,21
+EEQ-1VP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,eeq-6-parte-b-seccion-b-11,25
+EEQ-1VA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,27
+EEQ-1VR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,31
+EEQ-1VD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,29
+EEQ-1BA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,33
+EEQ-1BD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,35
+EEQ-3CA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,39
+EEQ-3CA,acera,siempre,Aceras de 4 m o más de ancho,eeq-6-parte-b-seccion-b-11,39
+EEQ-3CR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,44
+EEQ-3CD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,42
+EEQ-3SP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,eeq-6-parte-b-seccion-b-11,46
+EEQ-3SA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,48
+EEQ-3SA,acera,siempre,Aceras de 4 m o más de ancho,eeq-6-parte-b-seccion-b-11,48
+EEQ-3SR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,53
+EEQ-3SD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,51
+EEQ-3VP,fijación lateral,en ángulo,El conductor se fija lateralmente al aislador,eeq-6-parte-b-seccion-b-11,55
+EEQ-3VA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,57
+EEQ-3VR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,63
+EEQ-3VD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,60
+EEQ-3BA,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,65
+EEQ-3BD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,67
+EEQ-3HD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,71
+EEQ-3HR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,73
+EEQ-3TD,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,75
+EEQ-3TD,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,eeq-6-parte-b-seccion-b-11,75
+EEQ-3TR,tensor,siempre,"La estructura incluye tensor (sección B-10, Tensores y anclajes)",eeq-6-parte-b-seccion-b-11,77
+EEQ-3TR,amortiguadores,vano de 300 m o más,Vano de 300 m: 2; de 301 a 500 m: 4; de 501 a 800 m: 6,eeq-6-parte-b-seccion-b-11,77

@@ -2,6 +2,7 @@
 """Pruebas de la base y de la herramienta: python3 normas/probar.py"""
 import contextlib
 import io
+import json
 import sqlite3
 import subprocess
 import sys
@@ -15,6 +16,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import construir  # noqa: E402
 import consulta as q  # noqa: E402
+import exportar  # noqa: E402
 
 
 class Base(unittest.TestCase):
@@ -64,6 +66,19 @@ class Datos(Base):
     def test_corriente_nominal_de_los_transformadores(self):
         for f, kva, kv, i in self.db.execute("SELECT fases, kva, kv, corriente_nominal_a FROM fusibles_transformador WHERE lado = 'secundario' AND capacetas = 1"):
             self.assertAlmostEqual(i, kva / (float(kv) * (3 ** 0.5 if f == 3 else 1)), delta=0.01 * i, msg=(f, kva))
+
+
+class Exportacion(Base):
+    def test_api_y_explorador_al_dia(self):
+        a = exportar.archivos()
+        self.assertEqual({k for k, v in a.items() if not (AQUI / k).exists() or (AQUI / k).read_text(encoding='utf-8') != v}, set(), 'ejecute exportar.py')
+        self.assertEqual({str(p.relative_to(AQUI).as_posix()) for p in (AQUI / 'api').rglob('*.json')}, set(a) - {'explorador.html'})
+        self.assertEqual(len(json.loads(a['api/v1/indice.json'])['estructuras']), 132)
+
+    def test_un_dato_no_puede_inyectar_codigo(self):
+        """Los datos van dentro de un <script>: ninguno puede cerrarlo."""
+        self.assertEqual(exportar.archivos()['explorador.html'].count('</script>'), 1)
+        self.assertEqual(self.uno("SELECT count(*) FROM documentos WHERE url NOT LIKE 'https://%'"), 0)
 
 
 class Consultas(Base):
@@ -125,7 +140,21 @@ class Consultas(Base):
             self.assertAlmostEqual(r['fuerza_punta_kg'], f[0], delta=0.015 * f[0], msg=t)
             self.assertAlmostEqual(r['tensor']['tiro_kg'], f[1], delta=0.02 * f[1], msg=t)
 
+    def test_requisitos(self):
+        self.assertEqual([r['requisito'] for r in q.ficha(self.db, '3CD')['requisitos']], ['tensor'])
+        s = lambda a: {x['id']: [r['requisito'] for r in x['requisitos']] for x in q.seleccionar(self.db, 3, '1/0', 60, a)}['MIN-3CP']
+        self.assertEqual(s(0), [])
+        self.assertIn('tensor', s(5))
+        # Toda estructura de ángulo, terminal o doble retención de la EEQ y del Ministerio pide tensor en su lámina.
+        self.assertEqual([r[0] for r in self.db.execute('''SELECT id FROM estructuras e WHERE nivel = 'MT' AND fuente IN ('MINISTERIO', 'EEQ') AND funcion IN ('angulo', 'terminal', 'doble_retencion')
+            AND NOT EXISTS (SELECT 1 FROM requisitos r WHERE r.estructura_id = e.id AND requisito = 'tensor')''')], ['MIN-3BA', 'MIN-3BD'])
+
     def test_solo_lectura(self):
+        with tempfile.TemporaryDirectory() as d:
+            for s in (f"ATTACH '{d}/a.db' AS x", f"VACUUM INTO '{d}/b.db'"):
+                with self.assertRaises(sqlite3.Error):
+                    q.filas(self.db, s)
+            self.assertEqual(list(Path(d).iterdir()), [])
         with self.assertRaises(sqlite3.OperationalError):
             q.filas(self.db, 'DELETE FROM estructuras')
 

@@ -120,7 +120,11 @@ def nota(e):
         a = f'{l["angulo_min"]} a {l["angulo_max"]}°' if l['angulo_max'] else ''
         tr.append(', '.join(x for x in (v, a) if x))
     uso = ('Con 1/0 AWG: ' if ls and ls[0]['calibre'] else 'Uso: ') + '; '.join(tr) + '. ' if any(tr) else ''
-    return f'{e["nombre"]}. {uso}Hoja {e["unidad_construccion"]}.'
+    rq = {r['requisito']: r for r in leer('requisitos.csv') if r['estructura_id'] == e['id']}
+    # Las láminas de 3BA y 3BD no traen notas: se avisa con lo que pide la EEQ.
+    t = rq.get('tensor') or next((r for r in leer('requisitos.csv') if r['estructura_id'] == 'EEQ-' + e['codigo'] and r['requisito'] == 'tensor'), None)
+    av = '' if not t else 'Necesita tensor (no dibujado). ' if t['condicion'] == 'siempre' else 'En ángulo necesita tensor (no dibujado). '
+    return f'{e["nombre"]}. {uso}{av}Hoja {e["unidad_construccion"]}.'
 
 
 def main():

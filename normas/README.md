@@ -3,6 +3,8 @@
 Estructuras y equipos de redes de distribución del Ecuador en una base SQLite, con herramienta de consulta, dimensionamiento y despiece 3D. **Cada límite, tabla y lista guarda el documento y la página de donde salió.**
 
 - **Despiece 3D interactivo:** <https://claude.ai/artifact/KD2E1V1RYrsVtBqR3ARzYp> (privado de su dueño hasta que lo comparta)
+- **Explorador:** descargue [`explorador.html`](explorador.html) y ábralo en el navegador. Filtra por vano, ángulo y calibre, gira cada estructura en 3D y suma los materiales de un proyecto.
+- **Seguridad:** lea [`SEGURIDAD.md`](SEGURIDAD.md) antes de usar los resultados.
 - **Sin instalar nada:** Python 3.9 o posterior, solo biblioteca estándar.
 
 ## Consultar
@@ -27,11 +29,26 @@ python3 normas/consulta.py seleccionar --fases 3 --calibre 1/0 --vano 70 --angul
 
 `--json` devuelve datos en vez de texto. Desde Python: `import consulta; consulta.ficha(consulta.abrir(), '3CP')`. Desde .NET, `inecel.db` se abre con `Microsoft.Data.Sqlite`.
 
+## Desde otro repositorio
+
+| Cómo | Qué hacer |
+|---|---|
+| **Claude Code** | Copie la skill (orden de abajo) y pregunte en español |
+| **Python** | `pip install "git+https://github.com/ConsultoriaFADC/Estructuras3D@main#subdirectory=normas"` y luego `normas-inecel ficha 3CP` o `import normas_inecel` |
+| **Cualquier lenguaje, sin instalar** | Lea `https://raw.githubusercontent.com/ConsultoriaFADC/Estructuras3D/main/normas/api/v1/indice.json`, `…/estructuras/MIN-3CP.json` o `…/tablas/postes.json` |
+| **SQLite** | Descargue `https://raw.githubusercontent.com/ConsultoriaFADC/Estructuras3D/main/normas/inecel.db` |
+
+```bash
+curl -fsSL --create-dirs -o .claude/skills/normas/SKILL.md https://raw.githubusercontent.com/ConsultoriaFADC/Estructuras3D/main/normas/para-otros-repos/SKILL.md
+```
+
+Para que un proyecto no cambie de un día a otro, use un commit en lugar de `main`.
+
 ## Qué contiene
 
 | Grupo | Tablas |
 |---|---|
-| Estructuras | `estructuras` (132), `limites`, `materiales`, `lista_materiales`, `despiece`, `equivalencias`, `codigos` |
+| Estructuras | `estructuras` (132), `limites`, `requisitos` (tensor, amortiguadores…), `materiales`, `lista_materiales`, `despiece`, `equivalencias`, `codigos` |
 | Eléctrico | `estratos`, `demanda_diversificada`, `factor_m`, `transformadores`, `fusibles_transformador`, `conexion_transformador`, `pararrayos`, `capacidad_1pct`, `limite_termico`, `caida_admisible` |
 | Mecánico | `conductores`, `postes`, `cimentacion_autosoportante`, `hipotesis_1980`, `tensores_*`, `aisladores_1980`, `distancias_seguridad` |
 | Fuentes | `documentos` (478 PDF con su enlace), `observaciones` (erratas y contradicciones halladas) |
@@ -55,14 +72,19 @@ Las de INECEL (1974 y 1980) son **históricas**: sirven para redes existentes y 
 
 - `despiece/piezas.py`: forma de cada herraje.
 - `despiece/armado.py`: reglas de armado por disposición y función.
+- `despiece/mallas.json`: malla ligera de cada pieza, la que usa el explorador (`despiece/mallas.py`).
 - `despiece/generar.py --verificar`: comprueba, pieza por pieza, que cada armado coincide con la lista oficial de materiales.
 
 ## Cambiar un dato
 
-Los CSV de `datos/` son la fuente; `inecel.db` se genera.
+Los CSV de `datos/` son la fuente; `inecel.db`, `api/` y `explorador.html` se generan.
 
 ```bash
 python3 normas/construir.py
+```
+
+```bash
+python3 normas/exportar.py
 ```
 
 ```bash

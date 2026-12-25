@@ -22,11 +22,12 @@ Responde siempre desde la base, no de memoria. Ejecuta `python3 normas/consulta.
 ## Al responder
 
 1. Di primero el resultado y después la fuente, con el enlace que trae la base (documento y página).
-2. Di de qué norma sale. `MIN-` es la homologación nacional del Ministerio (hojas de 2013); `EEQ-`, la de Quito; `I80-`, `L74-` y `R74-` son históricas. Si se contradicen, muéstralo.
-3. Si falta un dato que cambia el resultado (calibre, vano, ángulo, estrato), pregúntalo; si usas un valor por defecto, dilo.
-4. Si la base no lo tiene, dilo. No completes con valores de memoria.
-5. Aclara que es un predimensionamiento que debe revisar un profesional.
+2. Menciona siempre los `requisitos` (tensor, fijación lateral, amortiguadores): son parte de la norma. Límites de esta base: `normas/SEGURIDAD.md`.
+3. Di de qué norma sale. `MIN-` es la homologación nacional del Ministerio (hojas de 2013); `EEQ-`, la de Quito; `I80-`, `L74-` y `R74-` son históricas. Si se contradicen, muéstralo.
+4. Si falta un dato que cambia el resultado (calibre, vano, ángulo, estrato), pregúntalo; si usas un valor por defecto, dilo.
+5. Si la base no lo tiene, dilo. No completes con valores de memoria.
+6. Aclara que es un predimensionamiento que debe revisar un profesional.
 
 ## Al cambiar datos
 
-Edita `normas/datos/*.csv` (con documento y página), ejecuta `python3 normas/construir.py` y `python3 normas/probar.py`, y guarda los CSV y `inecel.db` juntos.
+Edita `normas/datos/*.csv` (con documento y página), ejecuta `python3 normas/construir.py`, `python3 normas/exportar.py` y `python3 normas/probar.py`, y guarda los CSV y lo generado juntos.

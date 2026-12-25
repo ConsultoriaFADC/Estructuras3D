@@ -143,7 +143,8 @@ def media_tension(cod, g):
                     a.pon('tuerca_ojo', 'tojo', (0, s * (a.r(zz) + 12), zz), (s, 0, 0), exp=(0, s * 160, 60 * s))
                     a.cadena((0, s * (a.r(zz) + 73), zz), (0, s), 160)
                     ys.append(s * (a.r(zz) + 73 + 564.5))
-                a.puente(0, ys[1], ys[0], z + 66, (230, 0, z + 66), exp=(420, 0, 0))
+                # El puente se abre 370 mm del eje para no acercarse a las abrazaderas, que están a tierra.
+                a.puente(0, ys[1], ys[0], z + 66, (370, 0, z + 66), exp=(420, 0, 0))
         return a
     if disp == 'C' and fase == '1' and fn == 'R':
         a.abrazadera(-300, 3, (0, 1), 36)
@@ -168,7 +169,8 @@ def media_tension(cod, g):
             a.cadena((0, s * (a.r(z) + 73), z), (0, s), 160)
         if fn == 'D':
             f = a.r(z) + 73 + 564.5
-            a.puente(0, -f, f, z + 66, (0, -100, 195), exp=(0, 0, 880))
+            # h=330: el puente pasa recto sobre la punta y baja lejos del poste.
+            a.puente(0, -f, f, z + 66, (0, -100, 195), exp=(0, 0, 880), h=330)
     if fase == '1' and disp == 'C':
         return a
     # Crucetas.

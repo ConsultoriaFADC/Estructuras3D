@@ -22,6 +22,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent / 'inecel.db'
 CALIBRES = ['4', '2', '1/0', '2/0', '3/0', '4/0', '266.8', '336.4']
 FUENTES = ['MINISTERIO', 'EEQ', 'INECEL-1980', 'INECEL-1974-LINEAS', 'INECEL-1974-REDES']
+ATTACH = 24           # SQLITE_ATTACH; el módulo sqlite3 no exporta la constante antes de Python 3.11
 CABLE_KGF = 3155      # cable de acero 3/8", carga mínima de rotura (EEQ, sección A-20, pág. 15)
 
 
@@ -34,6 +35,8 @@ def abrir(ruta=BASE):
         raise Aviso('Falta inecel.db: ejecute «python3 normas/construir.py».')
     db = sqlite3.connect(f'{Path(ruta).resolve().as_uri()}?mode=ro', uri=True)
     db.row_factory = sqlite3.Row
+    # mode=ro protege la base, pero ATTACH y VACUUM INTO podrían crear o leer otros archivos.
+    db.set_authorizer(lambda accion, *_: sqlite3.SQLITE_DENY if accion == ATTACH else sqlite3.SQLITE_OK)
     return db
 
 
@@ -87,6 +90,12 @@ def rangos(db, estructura_id):
     return r
 
 
+def requisitos(db, estructura_id, angulo=None):
+    """Lo que la lámina exige además (tensor, amortiguadores…). Con ángulo 0 omite lo que solo se pide en ángulo."""
+    r = filas(db, 'SELECT requisito, condicion, texto, documento, pagina FROM requisitos WHERE estructura_id = ?', estructura_id)
+    return [dict(x, enlace=enlace(db, x['documento'], x['pagina'])) for x in r if not (angulo == 0 and x['condicion'] == 'en ángulo')]
+
+
 def lista(db, unidad, tipo='principal'):
     return filas(db, """SELECT l.referencia, m.descripcion, m.categoria, l.cantidad, l.unidad, l.nota FROM lista_materiales l
         JOIN materiales m ON m.id = l.material_id WHERE l.unidad_construccion = ? AND l.tipo = ? ORDER BY l.rowid""", unidad, tipo)
@@ -101,6 +110,7 @@ def ficha(db, codigo):
     e['geometria'] = json.loads(e['geometria']) if e['geometria'] else None
     e['enlace'] = enlace(db, e['documento'], e['pagina']) if e['documento'] else None
     e['limites'] = rangos(db, e['id'])
+    e['requisitos'] = requisitos(db, e['id'])
     e['tambien_en'] = filas(db, 'SELECT id, fuente FROM estructuras WHERE codigo = ? AND id <> ?', e['codigo'], e['id'])
     e['equivalencias'] = filas(db, 'SELECT * FROM equivalencias WHERE codigo_historico = ? OR codigo_ministerio = ?', e['codigo'], e['codigo'])
     e['materiales'] = lista(db, uc) if uc else []
@@ -124,6 +134,8 @@ def seleccionar(db, fases, calibre, vano, angulo=0, funcion='linea', kv='22', ne
           AND e.funcion IN ({','.join('?' * len(fn))}) AND (? IS NULL OR e.disposicion = ?) AND (? IS NULL OR e.fuente = ?)""",
         fases, calibre, kv, neutro, vano, vano, vano, angulo, *fn, disposicion, disposicion, fuente, fuente)
     of, od = 'paso angulo doble_retencion terminal'.split(), 'centrada semicentrada volado bandera dos_postes tres_postes doble_circuito'.split()
+    for x in r:
+        x['requisitos'] = [q for q in requisitos(db, x['id'], angulo if funcion == 'linea' else None) if q['requisito'] != 'amortiguadores' or vano >= 300]
     return sorted(r, key=lambda x: (FUENTES.index(x['fuente']), of.index(x['funcion']), od.index(x['disposicion'])))
 
 
@@ -333,6 +345,8 @@ def mostrar(cmd, r):
         for l in r['limites']:
             ex = ' · '.join(x for x in (f'{l["kv"]} kV' if l['kv'] else '', '' if l['neutro'] is None else 'con neutro' if l['neutro'] else 'sin neutro', l['nota'] or '') if x)
             print(f'  {l["calibres"] or "todos los calibres"}: {rango(l)}' + (f' ({ex})' if ex else ''))
+        for q in r['requisitos']:
+            print(f'  Exige {q["requisito"]} ({q["condicion"]}): {q["texto"]}')
         for q in r['equivalencias']:
             print(f'  Equivalencia: {q["codigo_historico"]} = {q["codigo_ministerio"]}')
         if r['tambien_en']:
@@ -343,7 +357,8 @@ def mostrar(cmd, r):
         if not r:
             print('  Ninguna estructura cumple. Pruebe otro vano, calibre o función.')
         for x in r:
-            print(f'  {x["id"]:9} {x["nombre"]}: {rango(x)}' + (f', poste de {x["poste_kg"]} kg' if x['poste_kg'] else '') + (f'. {x["nota"]}' if x['nota'] else '') + f'\n            {x["enlace"]}')
+            print(f'  {x["id"]:9} {x["nombre"]}: {rango(x)}' + (f', poste de {x["poste_kg"]} kg' if x['poste_kg'] else '') + (f'. {x["nota"]}' if x['nota'] else '') +
+                  (f'. Exige: {", ".join(q["requisito"] for q in x["requisitos"])}' if x['requisitos'] else '') + f'\n            {x["enlace"]}')
     elif cmd == 'materiales':
         print('  ' + ', '.join(f'{n(u["cantidad"])} × {u["unidad"]}' for u in r['unidades']))
         tabla(r['materiales'], [('categoria', 'Categoría'), ('cantidad', 'Cant'), ('unidad', 'Un'), ('descripcion', 'Material')])

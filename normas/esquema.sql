@@ -26,6 +26,12 @@ CREATE TABLE limites (
 );
 CREATE INDEX limites_estructura ON limites (estructura_id, calibre);
 
+-- Lo que la lámina exige además de la estructura: tensor, fijación lateral, amortiguadores…
+CREATE TABLE requisitos (
+  estructura_id TEXT NOT NULL REFERENCES estructuras(id), requisito TEXT NOT NULL, condicion TEXT NOT NULL, texto TEXT NOT NULL,
+  documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER NOT NULL, PRIMARY KEY (estructura_id, requisito)
+) WITHOUT ROWID;
+
 CREATE TABLE materiales (id INTEGER PRIMARY KEY, descripcion TEXT NOT NULL, categoria TEXT NOT NULL);
 
 CREATE TABLE lista_materiales (
