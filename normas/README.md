@@ -121,3 +121,7 @@ python3 normas/probar.py
 - **Soterradas:** la corriente admisible de la EEQ vale para tres ductos con carga; con más hace falta un cálculo térmico. El diámetro del cable de 25 kV es la suma de espesores mínimos: confírmelo con el fabricante.
 - **NEC:** su texto oficial no es de acceso abierto. Los valores están resumidos de la edición 2023 y no se cotejaron con el libro: confírmelos antes de citarlos.
 - Los documentos no se copian aquí: se enlazan en su sitio original.
+
+## Derechos
+
+Todos los derechos reservados; vea [`LICENSE`](../LICENSE). Para usar la base en un proyecto ajeno, pida permiso al titular.
