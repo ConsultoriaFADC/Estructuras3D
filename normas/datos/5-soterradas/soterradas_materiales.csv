@@ -1,0 +1,314 @@
+unidad,tipo,referencia,descripcion,cantidad,medida,nota,documento,pagina
+EU0-0B1x2B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,2,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,4,Arena,0.099,m3,Nota 1,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,5,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,6,Ripio,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,7,Hormigón de 140 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.047,m3,Nota 4,up-Manual-de-UP-aa1b,1
+EU0-0B1x2B1,sustitutivo,7,Material de terminado de la acera,0.47,m2,Nota 5,up-Manual-de-UP-aa1b,1
+EU0-0B1x3B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,3,c/u,Nota 1-2,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,2,Separador de tubería PVC 1 Fila x 3 columnas ancho 480 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,4,Arena,0.01313,m3,Nota 1,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,5,Material de relleno,0.189,m3,Nota 1,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,6,Ripio,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,7,Hormigón de 140 Kg/cm2,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.063,m3,Nota 4,up-Manual-de-UP-aa1b,3
+EU0-0B1x3B1,sustitutivo,7,Material de terminado de la acera,0.63,m2,Nota 5,up-Manual-de-UP-aa1b,3
+EU0-0B1x4B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,2,Separador de tubería PVC 1 Fila x 4 columnas ancho 640 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,4,Arena,0.1634,m3,Nota 1,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,5,Material de relleno,0.237,m3,Nota 1,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,6,Ripio,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,7,Hormigón de 140 Kg/cm2,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.079,m3,Nota 4,up-Manual-de-UP-aa1b,5
+EU0-0B1x4B1,sustitutivo,7,Material de terminado de la acera,0.79,m2,Nota 5,up-Manual-de-UP-aa1b,5
+EU0-0B2x2B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,2,Separador de tubería PVC 2 Filas x 2 columnas ancho 320 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,4,Arena,0.15543,m3,Nota 1,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,5,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,6,Ripio,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,7,Hormigón de 140 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.047,m3,Nota 4,up-Manual-de-UP-aa1b,7
+EU0-0B2x2B1,sustitutivo,7,Material de terminado de la acera,0.47,m2,Nota 5,up-Manual-de-UP-aa1b,7
+EU0-0B2x3B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,6,c/u,Nota 1-2,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,2,Separador de tubería PVC 2 Filas x 3 columnas ancho 480 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,4,Arena,0.02041,m3,Nota 1,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,5,Material de relleno,0.189,m3,Nota 1,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,6,Ripio,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,7,Hormigón de 140 Kg/cm2,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.063,m3,Nota 4,up-Manual-de-UP-aa1b,9
+EU0-0B2x3B1,sustitutivo,7,Material de terminado de la acera,0.63,m2,Nota 5,up-Manual-de-UP-aa1b,9
+EU0-0B2x4B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,8,c/u,Nota 1-2,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,2,Separador de tubería PVC 2 Filas x 4 columnas ancho 640 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,4,Arena,0.2518,m3,Nota 1,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,5,Material de relleno,0.237,m3,Nota 1,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,6,Ripio,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,7,Hormigón de 140 Kg/cm2,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.079,m3,Nota 4,up-Manual-de-UP-aa1b,11
+EU0-0B2x4B1,sustitutivo,7,Material de terminado de la acera,0.79,m2,Nota 5,up-Manual-de-UP-aa1b,11
+EU0-0B3x2B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,6,c/u,Nota 1-2,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,2,Separador de tubería PVC 2 Filas x 2 columnas ancho 320 mm x 180 mm de alto,2,c/u,Nota 3,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,4,Arena,0.2116,m3,Nota 1,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,5,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,6,Ripio,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,7,Hormigón de 140 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.047,m3,Nota 4,up-Manual-de-UP-aa1b,13
+EU0-0B3x2B1,sustitutivo,7,Material de terminado de la acera,0.47,m2,Nota 5,up-Manual-de-UP-aa1b,13
+EU0-0B3x3B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,9,c/u,Nota 1-2,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,2,Separador de tubería PVC 2 Filas x 3 columnas ancho 480 mm x 180 mm de alto,2,c/u,Nota 3,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,4,Arena,0.2759,m3,Nota 1,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,5,Material de relleno,0.189,m3,Nota 1,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,6,Ripio,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,7,Hormigón de 140 Kg/cm2,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.063,m3,Nota 4,up-Manual-de-UP-aa1b,15
+EU0-0B3x3B1,sustitutivo,7,Material de terminado de la acera,0.63,m2,Nota 5,up-Manual-de-UP-aa1b,15
+EU0-0B3x4B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,12,c/u,Nota 1-2,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,2,Separador de tubería PVC 2 Filas x 4 columnas ancho 640 mm x 180 mm de alto,2,c/u,Nota 3,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,4,Arena,0.34,m3,Nota 1-2,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,5,Material de relleno,0.237,m3,Nota 1,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,6,Ripio,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,7,Hormigón de 140 Kg/cm2,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.079,m3,Nota 4,up-Manual-de-UP-aa1b,17
+EU0-0B3x4B1,sustitutivo,7,Material de terminado de la acera,0.79,m2,Nota 5,up-Manual-de-UP-aa1b,17
+EU0-0B4x2B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,8,c/u,Nota 1-2,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,2,Separador de tubería PVC 2 Filas x 4 columnas ancho 640 mm x 180 mm de alto,3,c/u,Nota 3,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,4,Arena,0.267,m3,Nota 1-2,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,5,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,6,Ripio,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,7,Hormigón de 140 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.047,c/u,Nota 4,up-Manual-de-UP-aa1b,19
+EU0-0B4x2B1,sustitutivo,7,Material de terminado de la acera,0.47,m2,Nota 5,up-Manual-de-UP-aa1b,19
+EU0-0B4x3B1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,12,c/u,Nota 1-2,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,2,Separador de tubería PVC 2 Filas x 4 columnas ancho 640 mm x 180 mm de alto,3,c/u,Nota 3,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,4,Arena,0.348,m3,Nota 1-2,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,5,Material de relleno,0.189,m3,Nota 1,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,6,Ripio,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,7,Hormigón de 140 Kg/cm2,0.063,m3,Nota 1,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.063,m3,Nota 4,up-Manual-de-UP-aa1b,21
+EU0-0B4x3B1,sustitutivo,7,Material de terminado de la acera,0.63,m2,Nota 5,up-Manual-de-UP-aa1b,21
+EU0-0B1x2C1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,2,Separador de tubería PVC 1 Fila x 2 columnas ancho 420 mm x 120 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,4,Arena,0.1325,m3,Nota 1,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,5,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,6,Ripio,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,7,Hormigón de 140 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.057,m3,Nota 4,up-Manual-de-UP-aa1b,23
+EU0-0B1x2C1,sustitutivo,7,Material de terminado de la acera,0.57,m2,Nota 5,up-Manual-de-UP-aa1b,23
+EU0-0B2x2C1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,2,Separador de tubería PVC 2 Filas x 2 columnas ancho 420 mm x 240 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,4,Arena,0.212,m3,Nota 1,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,5,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,6,Ripio,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,7,Hormigón de 140 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,sustitutivo,4,Hormigón de 140 Kg/cm2,0.057,m3,Nota 4,up-Manual-de-UP-aa1b,25
+EU0-0B2x2C1,sustitutivo,7,Material de terminado de la acera,0.57,m2,Nota 5,up-Manual-de-UP-aa1b,25
+EU0-0B(1x2C+2x2B)1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,2,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,3,Separador de tubería PVC 1 Fila x 2 columnas ancho 420 mm x 120 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,4,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,5,Separador de tubería PVC 2 Filas x 2 columnas ancho 320 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,6,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,7,Arena,0.02809,m3,Nota 1,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,8,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,9,Ripio,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,10,Hormigón de 140 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,principal,11,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,sustitutivo,7,Hormigón de 140 Kg/cm2,0.057,m3,Nota 4,up-Manual-de-UP-aa1b,27
+EU0-0B(1x2C+2x2B)1,sustitutivo,10,Material de terminado de la acera,0.57,m2,Nota 5,up-Manual-de-UP-aa1b,27
+EU0-0B(2x2C+1x2B)1,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,2,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,3,Separador de tubería PVC 2 Filas x 2 columnas ancho 420 mm x 240 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,4,Separador de tubería PVC 1 Fila x 2 columnas ancho 420 mm x 120 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,5,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,6,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,7,Arena,0.2557,m3,Nota 1,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,8,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,9,Ripio,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,10,Hormigón de 140 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,principal,11,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,sustitutivo,7,Hormigón de 140 Kg/cm2,0.057,m3,Nota 4,up-Manual-de-UP-aa1b,29
+EU0-0B(2x2C+1x2B)1,sustitutivo,10,Material de terminado de la acera,0.57,m2,Nota 5,up-Manual-de-UP-aa1b,29
+EU0-0B1x2B2,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,2,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,4,Ripio,0.0705,m3,Nota 1,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,5,Hormigón de 180 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,6,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,7,Hormigón de 210 Kg/cm2,0.0757,m3,Nota 1,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,31
+EU0-0B1x2B2,sustitutivo,7,Material de terminado de calzada,0.47,m2,Nota 4-5,up-Manual-de-UP-aa1b,31
+EU0-0B2x2B2,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,2,Separador de tubería PVC 2 Filas x 2 columnas ancho 320 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,4,Ripio,0.0705,m3,Nota 1,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,5,Hormigón de 180 Kg/cm2,0.042,m3,Nota 1,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,6,Material de relleno,0.141,m3,Nota 1,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,7,Hormigón de 210 Kg/cm2,0.047,m3,Nota 1,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,33
+EU0-0B2x2B2,sustitutivo,7,Material de terminado de calzada,0.47,m2,Nota 4-5,up-Manual-de-UP-aa1b,33
+EU0-0B3x4B2,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,12,c/u,Nota 1-2,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,2,Separador de tubería PVC 2 Filas x 4 columnas ancho 640 mm x 180 mm de alto,2,c/u,Nota 3,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,3,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,4,Ripio,0.1185,m3,Nota 1,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,5,Hormigón de 180 Kg/cm2,0.3007,m3,Nota 1,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,6,Material de relleno,0.237,m3,Nota 1,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,7,Hormigón de 210 Kg/cm2,0.079,m3,Nota 1,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,principal,8,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,35
+EU0-0B3x4B2,sustitutivo,7,Material de terminado de calzada,0.79,m2,Nota 4-5,up-Manual-de-UP-aa1b,35
+EU0-0B(1x2C+2x2B)2,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,2,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,3,Separador de tubería PVC 1 Fila x 2 columnas ancho 420 mm x 120 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,4,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,5,Separador de tubería PVC 2 Filas x 2 columnas ancho 320 mm x 180 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,6,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,7,Ripio,0.0855,m3,Nota 1,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,8,Hormigón de 180 Kg/cm2,0.2486,m3,Nota 1,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,9,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,10,Hormigón de 210 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,principal,11,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,37
+EU0-0B(1x2C+2x2B)2,sustitutivo,10,Material de terminado de calzada,0.57,m2,Nota 4-5,up-Manual-de-UP-aa1b,37
+EU0-0B(2x2C+1x2B)2,principal,1,Tubo PVC pared estructurada interior lisa y exterior corrugada de 160 mm,4,c/u,Nota 1-2,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,2,Tubo PVC pared estructurada interior lisa y exterior corrugada de 110 mm,2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,3,Separador de tubería PVC 2 Filas x 2 columnas ancho 420 mm x 240 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,4,Separador de tubería PVC 1 Fila x 2 columnas ancho 420 mm x 120 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,5,Separador de tubería PVC 1 Fila x 2 columnas ancho 320 mm x 90 mm de alto,1,c/u,Nota 3,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,6,"Cinta de señalización ancho 250 mm x 0,175 mm de espesor",2,c/u,Nota 1-2,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,7,Ripio,0.0855,m3,Nota 1,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,8,Hormigón de 180 Kg/cm2,0.2557,m3,Nota 1,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,9,Material de relleno,0.171,m3,Nota 1,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,10,Hormigón de 210 Kg/cm2,0.057,m3,Nota 1,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,principal,11,Tubo de polietileno Triducto de 40mm,1,c/u,Nota 1-2,up-Manual-de-UP-aa1b,39
+EU0-0B(2x2C+1x2B)2,sustitutivo,10,Material de terminado de calzada,0.57,m2,Nota 4-5,up-Manual-de-UP-aa1b,39
+EU0-0PA,principal,1,Mampostería de ladrillo con enlucido,,m2,Nota 1: ladrillo o bloque pesado en acera y hormigón armado en calzada; la cantidad depende de los bancos que llegan y salen,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,2,Soporte para cables,2,c/u,,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,3,Tapón ciego para ductos libres,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,4,Tapón para ductos con cables,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,5,"Tapa de hormigón armado de 70 mm con marco y brocal, 700 × 700 mm interior",1,c/u,,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,6,Material filtrante para el piso (grava),0.036,m3,,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,7,Sifón para desagüe,1,c/u,Solo si el piso es de hormigón,up-Manual-de-UP-aa1b,41
+EU0-0PA,principal,8,Tubo de desagüe,,m,Según la distancia al desagüe,up-Manual-de-UP-aa1b,41
+EU0-0PA,sustitutivo,1,Hormigón armado de 210 kg/cm²,,m3,En calzada,up-Manual-de-UP-aa1b,41
+EU0-0PA,sustitutivo,1,Mampostería de bloque pesado con enlucido,,m2,,up-Manual-de-UP-aa1b,41
+EU0-0PA,sustitutivo,4,"Masilla moldeable sellante, retardante a la llama",,c/u,,up-Manual-de-UP-aa1b,41
+EU0-0PA,sustitutivo,5,"Tapa de acero dúctil o esferoidal D400 (400 kN), 600 × 600 mm interior",1,c/u,,up-Manual-de-UP-aa1b,41
+EU0-0PA,sustitutivo,6,Hormigón de 140 kg/cm²,0.036,m3,,up-Manual-de-UP-aa1b,41
+EU0-0PB,principal,1,Mampostería de ladrillo con enlucido,,m2,Nota 1: ladrillo o bloque pesado en acera y hormigón armado en calzada; la cantidad depende de los bancos que llegan y salen,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,2,Soporte para cables,4,c/u,,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,3,Tapón ciego para ductos libres,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,4,Tapón para ductos con cables,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,5,"Tapa de hormigón armado de 70 mm con marco y brocal, 1000 × 1000 mm interior",1,c/u,,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,6,Material filtrante para el piso (grava),0.549,m2,,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,7,Sifón para desagüe,1,c/u,Solo si el piso es de hormigón,up-Manual-de-UP-aa1b,43
+EU0-0PB,principal,8,Tubo de desagüe,,m,Según la distancia al desagüe,up-Manual-de-UP-aa1b,43
+EU0-0PB,sustitutivo,1,Hormigón armado de 210 kg/cm²,,m3,En calzada,up-Manual-de-UP-aa1b,43
+EU0-0PB,sustitutivo,1,Mampostería de bloque pesado con enlucido,,m2,,up-Manual-de-UP-aa1b,43
+EU0-0PB,sustitutivo,4,"Masilla moldeable sellante, retardante a la llama",,c/u,,up-Manual-de-UP-aa1b,43
+EU0-0PB,sustitutivo,5,"Tapa de acero dúctil o esferoidal D400 (400 kN), 900 × 900 mm interior",1,c/u,,up-Manual-de-UP-aa1b,43
+EU0-0PB,sustitutivo,6,Hormigón de 140 kg/cm²,0.549,m3,,up-Manual-de-UP-aa1b,43
+EU0-0PC,principal,1,Mampostería de ladrillo con enlucido,,m2,Nota 1: ladrillo o bloque pesado en acera y hormigón armado en calzada; la cantidad depende de los bancos que llegan y salen,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,2,Soporte para cables,6,c/u,,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,3,Tapón ciego para ductos libres,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,4,Tapón para ductos con cables,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,5,"Tapa de hormigón armado de 70 mm con marco y brocal, 650 × 1300 mm interior",2,c/u,,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,6,Material filtrante para el piso (grava),0.009,m2,,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,7,Sifón para desagüe,1,c/u,Solo si el piso es de hormigón,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,8,Tubo de desagüe,,m,Según la distancia al desagüe,up-Manual-de-UP-aa1b,45
+EU0-0PC,principal,9,Hormigón de 140 kg/cm²,0.135,m3,,up-Manual-de-UP-aa1b,45
+EU0-0PC,sustitutivo,1,Hormigón armado de 210 kg/cm²,,m3,En calzada,up-Manual-de-UP-aa1b,45
+EU0-0PC,sustitutivo,1,Mampostería de bloque pesado con enlucido,,m2,,up-Manual-de-UP-aa1b,45
+EU0-0PC,sustitutivo,4,"Masilla moldeable sellante, retardante a la llama",,c/u,,up-Manual-de-UP-aa1b,45
+EU0-0PC,sustitutivo,5,"Tapa doble de acero dúctil o esferoidal D400 (400 kN), 1200 × 1200 mm interior",1,c/u,,up-Manual-de-UP-aa1b,45
+EU0-0PC,sustitutivo,6,Hormigón de 140 kg/cm²,0.135,m3,,up-Manual-de-UP-aa1b,45
+EU0-0PD,principal,1,Mampostería de ladrillo con enlucido,,m2,Nota 1: ladrillo o bloque pesado en acera y hormigón armado en calzada; la cantidad depende de los bancos que llegan y salen,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,2,Soporte para cables,8,c/u,,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,3,Tapón ciego para ductos libres,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,4,Tapón para ductos con cables,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,5,"Tapa de hormigón armado de 70 mm con marco y brocal, 850 × 1700 mm interior",2,c/u,,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,6,Material filtrante para el piso (grava),0.009,m2,,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,7,Sifón para desagüe,1,c/u,Solo si el piso es de hormigón,up-Manual-de-UP-aa1b,47
+EU0-0PD,principal,8,Tubo de desagüe,,m,Según la distancia al desagüe,up-Manual-de-UP-aa1b,47
+EU0-0PD,sustitutivo,1,Hormigón armado de 210 kg/cm²,,m3,En calzada,up-Manual-de-UP-aa1b,47
+EU0-0PD,sustitutivo,1,Mampostería de bloque pesado con enlucido,,m2,,up-Manual-de-UP-aa1b,47
+EU0-0PD,sustitutivo,4,"Masilla moldeable sellante, retardante a la llama",,c/u,,up-Manual-de-UP-aa1b,47
+EU0-0PD,sustitutivo,5,"Tapa doble de acero dúctil o esferoidal D400 (400 kN), 1600 × 1200 mm interior",2,c/u,,up-Manual-de-UP-aa1b,47
+EU0-0PD,sustitutivo,6,Hormigón de 140 kg/cm²,0.19217,m3,,up-Manual-de-UP-aa1b,47
+EU0-0PE,principal,1,Mampostería de ladrillo con enlucido,,m2,Nota 1: ladrillo o bloque pesado en acera y hormigón armado en calzada; la cantidad depende de los bancos que llegan y salen,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,2,Soporte para cables,8,c/u,,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,3,Tapón ciego para ductos libres,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,4,Tapón para ductos con cables,,c/u,Según el número de ductos,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,5,"Tapa de acero dúctil o esferoidal D400 (400 kN), 900 × 900 mm interior",1,c/u,,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,6,Material filtrante para el piso (grava),,m2,,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,7,Sifón para desagüe,1,c/u,Solo si el piso es de hormigón,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,8,Tubo de desagüe,,m,Según la distancia al desagüe,up-Manual-de-UP-aa1b,49
+EU0-0PE,principal,9,Hormigón armado de 210 kg/cm²,,m3,Losa de cubierta del pozo,up-Manual-de-UP-aa1b,49
+EU0-0PE,sustitutivo,1,Hormigón armado de 210 kg/cm²,,m3,En calzada,up-Manual-de-UP-aa1b,49
+EU0-0PE,sustitutivo,1,Mampostería de bloque pesado con enlucido,,m2,,up-Manual-de-UP-aa1b,49
+EU0-0PE,sustitutivo,4,"Masilla moldeable sellante, retardante a la llama",,c/u,,up-Manual-de-UP-aa1b,49
+EU0-0PE,sustitutivo,6,Hormigón de 140 kg/cm²,0.484,m3,,up-Manual-de-UP-aa1b,49
+EU0-0CN,principal,1,Hormigón armado de 240 kg/cm² (losa),,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,2,Hormigón armado de 210 kg/cm² (pisos y paredes),,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,3,Puerta metálica de 2300 × 1400 mm con seguridad,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,4,"Rejilla para trincheras, ángulo de 5 × 50 mm y varilla lisa de 12 mm cada 25 mm",,m,Según el diseño de la cámara,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,5,Brocal para rejillas de 5 × 50 mm,,m,Según el diseño de la cámara,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,6,Canalización para recolección de aceite de 250 × 400 mm,1,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,7,Ventana de acceso y evacuación de aire,2,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,8,Sistema de iluminación,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,9,Luces de emergencia,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,10,Sistema de alimentación trifásica en bajo voltaje,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,11,Sistema de comunicación,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,12,"Celdas de medio voltaje, mínimo 3 vías",1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,13,Transformador con frente muerto,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,14,Tablero de distribución de bajo voltaje,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CN,principal,15,Malla electrosoldada,1,c/u,,up-Manual-de-UP-aa1b,51
+EU0-0CS,principal,1,Hormigón armado de 240 kg/cm² (losas móviles y fija),,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,2,Hormigón armado de 210 kg/cm² (pisos y paredes),,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,3,"Tapa de acero dúctil o esferoidal D400 (400 kN), 700 × 700 mm",1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,4,"Rejilla deslizable de seguridad, varilla de 12 mm y dos rieles de 1500 mm",1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,5,"Escalera telescópica de tubo galvanizado de 25,4 mm, peldaños cada 300 mm",1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,6,"Rejilla para trincheras, ángulo de 5 × 50 mm y varilla lisa de 12 mm cada 25 mm",,m,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,7,"Rejilla para trincheras, ángulo de 5 × 50 mm y pletina de 5 mm cada 50 mm",,m,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,8,Brocal para rejillas de 5 × 50 mm,,m,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,9,Canalización para recolección de aceite de 250 × 400 mm,1,m3,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,10,Sistema mecánico de ventilación,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,11,Pozo de acceso y evacuación de aire,2,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,12,Ducto de acceso y evacuación de aire,2,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,13,Ventana de acceso y evacuación de aire,2,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,14,Canal de acceso y entrada de cables,2,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,15,Sistema de iluminación,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,16,Luces de emergencia,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,17,Sistema de alimentación trifásica en bajo voltaje,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,18,Sistema de evacuación de agua,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,19,Sistema de comunicación,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,20,"Interruptor sumergible de medio voltaje, mínimo 3 vías",1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,21,Transformador sumergible,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,22,Tablero de distribución de bajo voltaje,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,23,Bandeja galvanizada apagafuegos,,c/u,Según el diseño de la cámara,up-Manual-de-UP-aa1b,53
+EU0-0CS,principal,24,Malla electrosoldada,1,c/u,,up-Manual-de-UP-aa1b,53
+EU0-0CS,sustitutivo,1,Tapa metálica para acceso de equipos,2,c/u,,up-Manual-de-UP-aa1b,53

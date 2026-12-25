@@ -8,6 +8,12 @@
     python3 normas/consulta.py conductor --kva 45 --longitud 120
     python3 normas/consulta.py poste --calibre 1/0 --conductores 4 --vano 60 --angulo 20
 
+Redes soterradas:
+
+    python3 normas/consulta.py soterrada --kva 60 --longitud 45 --circuitos 2
+    python3 normas/consulta.py zanja 2x3B --lugar acera --longitud 45
+    python3 normas/consulta.py unidad EU0-0PC
+
 Añada --json a cualquier consulta para obtener datos en vez de texto.
 Los resultados son un predimensionamiento: los revisa y firma un profesional.
 """
@@ -17,36 +23,17 @@ import math
 import re
 import sqlite3
 import sys
-from pathlib import Path
 
-BASE = Path(__file__).resolve().parent / 'inecel.db'
+try:
+    from .base import Aviso, abrir, enlace, filas
+    from . import soterradas as sot
+except ImportError:
+    from base import Aviso, abrir, enlace, filas
+    import soterradas as sot
+
 CALIBRES = ['4', '2', '1/0', '2/0', '3/0', '4/0', '266.8', '336.4']
 FUENTES = ['MINISTERIO', 'EEQ', 'INECEL-1980', 'INECEL-1974-LINEAS', 'INECEL-1974-REDES']
-ATTACH = 24           # SQLITE_ATTACH; el módulo sqlite3 no exporta la constante antes de Python 3.11
 CABLE_KGF = 3155      # cable de acero 3/8", carga mínima de rotura (EEQ, sección A-20, pág. 15)
-
-
-class Aviso(Exception):
-    """La consulta no tiene respuesta; el mensaje explica por qué."""
-
-
-def abrir(ruta=BASE):
-    if not Path(ruta).exists():
-        raise Aviso('Falta inecel.db: ejecute «python3 normas/construir.py».')
-    db = sqlite3.connect(f'{Path(ruta).resolve().as_uri()}?mode=ro', uri=True)
-    db.row_factory = sqlite3.Row
-    # mode=ro protege la base, pero ATTACH y VACUUM INTO podrían crear o leer otros archivos.
-    db.set_authorizer(lambda accion, *_: sqlite3.SQLITE_DENY if accion == ATTACH else sqlite3.SQLITE_OK)
-    return db
-
-
-def filas(db, sql, *p):
-    return [dict(r) for r in db.execute(sql, p)]
-
-
-def enlace(db, doc, pag=None):
-    r = db.execute('SELECT url FROM documentos WHERE id = ?', (doc,)).fetchone()
-    return None if r is None else r[0] + (f'#page={pag}' if pag else '')
 
 
 # --- catálogo -----------------------------------------------------------------
@@ -282,6 +269,26 @@ def conductor(db, kva, longitud, red='secundaria', fases=3, kv=None, instalacion
                         if 'aérea' in x['instalacion'] and x['calibre'] in ('4', '2')])
 
 
+# --- redes soterradas -----------------------------------------------------------
+zanja, ducto, pozo, camara, unidad, reglas = sot.zanja, sot.ducto, sot.pozo, sot.camara, sot.unidad, sot.reglas
+
+
+def soterrada(db, kva, longitud, red='secundaria', kv=None, material='Al', circuitos=1, reserva=1, lugar='acera', trafico=None, limite=None):
+    """Un tramo completo: cable, ductos, zanja y pozos. kva es por circuito trifásico; longitud, en m."""
+    nivel = 'BV' if red == 'secundaria' else 'MV'
+    c = conductor(db, kva, longitud if nivel == 'BV' else longitud / 1000, red, 3, kv, '1 ducto' if circuitos == 1 else 'banco de ductos', material, limite)
+    sirve = {x['calibre'] for x in filas(db, 'SELECT calibre FROM soterradas_cables WHERE nivel = ? AND material = ?', nivel, material)}
+    if nivel == 'BV':
+        sirve -= {'6', '8'}                    # tabla A-15.01_1: desde 4 AWG
+    e = next((x for x in c['tabla'] if x['cumple'] and x['calibre'] in sirve and x['corriente_admisible_a']), None)
+    if e is None:
+        raise Aviso(f'Ningún cable {material} de la norma sirve para {c["corriente_a"]} A en {longitud:g} m: acorte el tramo o baje los kVA por circuito.')
+    r = sot.proyecto(db, e, nivel, material, longitud, circuitos, reserva, lugar, trafico)
+    return dict(red=red, kv=c['kv'], kva_por_circuito=kva, circuitos=circuitos, longitud_m=longitud, corriente_a=c['corriente_a'], limite_caida_pct=c['limite_pct'],
+                cable=dict(material=material, calibre=e['calibre'], caida_pct=e['caida_pct'], corriente_admisible_a=e['corriente_admisible_a']), **r,
+                fuentes=sorted({e['enlace'], *r['ducto']['fuentes'], *r['zanja']['fuentes'], *r['pozo']['fuentes']}))
+
+
 # --- dimensionamiento mecánico --------------------------------------------------
 def poste(db, calibre, conductores=4, vano=50, angulo=0, altura=12, terminal=False, tension=11.0, viento=44.0, angulo_tensor=45, d_punta=0.16, conicidad=0.015):
     """Fuerza horizontal en la punta y poste o tensor que la resiste. Hipótesis de INECEL-UNEPER 1980 (pág. 31)."""
@@ -394,10 +401,53 @@ def mostrar(cmd, r):
         t = r['tensor']
         print(f'  Con tensor a {n(t["angulo_con_poste"])}°: tiro {t["tiro_kg"]} kg → {t["cables_3_8"]} cable(s) de 3/8″ (factor 2)')
         print('  Supuestos: ' + '. '.join(r['supuestos']) + '.\n  Fuentes: ' + '\n           '.join(r['fuentes']))
+    elif cmd in ('zanja', 'ducto', 'pozo', 'camara', 'unidad', 'reglas', 'soterrada'):
+        mostrar_soterrada(cmd, r)
     elif r:
         tabla(r, [(k, k) for k in r[0]])
     else:
         print('  Sin resultados.')
+
+
+def mostrar_soterrada(cmd, r):
+    if cmd == 'reglas':
+        tema = None
+        for x in r:
+            if x['tema'] != tema:
+                tema = x['tema']
+                print(f'\n  {tema}')
+            print(f'    [{x["fuente"]} {x["articulo"] or ""}'.rstrip() + (f', pág. {x["pagina"]}' if x['pagina'] else '') + f'] {x["texto"]}')
+        return
+    if cmd == 'unidad':
+        print(f'  {r.get("codigo") or r["unidad"]}  {r["descripcion"]}' + (f' ({r["codigo_up"]})' if r['codigo_up'] else '') + f'\n  {r["enlace"]}\n')
+        tabla([dict(x, cantidad='según diseño' if x['cantidad'] is None else n(x['cantidad'], 4)) for x in r['materiales']], [('tipo', 'Tipo'), ('referencia', 'Ref'), ('cantidad', 'Cant'), ('medida', 'Un'), ('descripcion', 'Material')])
+        return
+    z = r if cmd == 'zanja' else r.get('zanja')
+    d = r if cmd == 'ducto' else r.get('ducto') if cmd == 'soterrada' else None
+    p = r if cmd == 'pozo' else r.get('pozo')
+    if cmd == 'soterrada':
+        c = r['cable']
+        print(f'  Cable: {c["material"]} {c["calibre"]}, {n(r["corriente_a"])} A de {n(c["corriente_admisible_a"])} A · caída {n(c["caida_pct"], 2)} % de {n(r["limite_caida_pct"])} % · {n(r["cable_m"])} m en total')
+    if d:
+        print(f'  Ducto: {d["ducto_mm"]} mm con {d["conductores"]} cable(s) por ducto' + (f', ocupado al {n(d["ocupacion_pct"])} % (máx. {d["limite_pct"]} %)' if d['ocupacion_pct'] else ''))
+        if d.get('radio_curvatura_mm'):
+            print(f'  Radio de curvatura: {d["radio_curvatura_mm"]["EEASA"]} mm (EEASA) · {d["radio_curvatura_mm"]["NEC"]} mm (NEC)')
+    if z:
+        print(f'  Banco: {z["configuracion"]} en {z["lugar"]}' + (f' = {z["unidad"]}' if z['unidad'] else '') + f' · {z["total_ductos"]} ductos' + (f', {r["ductos_libres"]} libre(s)' if cmd == 'soterrada' else ''))
+        print(f'  Zanja: {n(z["ancho_m"], 2)} m de ancho × {n(z["profundidad_m"], 2)} m de profundidad ({n(z["sobre_ductos_m"])} m sobre los ductos) · {z["cintas"]} cinta(s)')
+        print(f'  En {n(z["longitud_m"])} m: excavación {n(z["excavacion_m3"], 2)} m³ · arena {n(z["arena_m3"], 2)} m³ · relleno y acabado {n(z["relleno_y_acabado_m3"], 2)} m³ · {z["planos_de_separadores"]} planos de separadores')
+    if p:
+        print('  Pozo' + (f's: {r["pozos"]} de' if cmd == 'soterrada' else ':') + f' tipo {p["tipo"]}, {n(p["largo_m"], 2)} × {n(p["ancho_m"], 2)} × {n(p["profundidad_m"], 2)} m · tapa: {p["tapa"]}, {p["carga_tapa_kn"]} kN')
+    if cmd == 'camara':
+        print(f'  Interior: {n(r["ancho_cm"])} de ancho × {n(r["profundidad_cm"])} de profundidad × {n(r["alto_cm"])} cm de alto')
+        for e, x in r['partes'].items():
+            print(f'    {e}: ' + ' + '.join(f'{n(y["cm"])} ({y["concepto"].lower()})' for y in x))
+        print(f'  Ventilación: {n(r["ventilacion_m2"], 2)} m² netos, dos ventanas de {n(r["ventanas"][0], 2)} × {n(r["ventanas"][1], 2)} m' + (f' · dos pozos de {n(r["pozos_ventilacion_m"][0], 2)} × {n(r["pozos_ventilacion_m"][1], 2)} m' if r.get('pozos_ventilacion_m') else ''))
+        if r.get('por_perdidas_m2'):
+            print(f'  Por pérdidas (Ministerio): entrada {n(r["por_perdidas_m2"]["entrada"], 2)} m², salida {n(r["por_perdidas_m2"]["salida"], 2)} m²')
+    for x in r['avisos']:
+        print(f'  Aviso: {x}')
+    print('  Fuentes: ' + '\n           '.join(r['fuentes']))
 
 
 def main(argv=None):
@@ -406,7 +456,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
     P = lambda k, h: sp.add_parser(k, help=h, parents=[comun])
-    p = P('buscar', 'busca en estructuras, materiales, códigos y 478 documentos')
+    p = P('buscar', 'busca en estructuras, materiales, códigos y 479 documentos')
     p.add_argument('texto', nargs='+'), p.add_argument('--tipo'), p.add_argument('--limite', type=int, default=15)
     for k, h in (('ficha', 'límites, materiales y enlaces de una estructura'), ('equivalencia', 'código INECEL ↔ Ministerio'), ('despiece', 'piezas con su posición en 3D'), ('descifrar', 'explica un código')):
         P(k, h).add_argument('codigo')
@@ -429,6 +479,25 @@ def main(argv=None):
     p.add_argument('--calibre', default='1/0'), p.add_argument('--conductores', type=int, default=4), p.add_argument('--vano', type=float, default=50), p.add_argument('--angulo', type=float, default=0)
     p.add_argument('--altura', type=int, default=12), p.add_argument('--terminal', action='store_true'), p.add_argument('--tension', type=float, default=11.0, help='kg/mm²')
     p.add_argument('--viento', type=float, default=44.0, help='kg/m²'), p.add_argument('--angulo-tensor', type=float, default=45)
+    p = P('soterrada', 'tramo soterrado completo: cable, ductos, zanja y pozos')
+    p.add_argument('--kva', type=float, required=True, help='por circuito trifásico'), p.add_argument('--longitud', type=float, required=True, help='m'), p.add_argument('--red', choices=('secundaria', 'primaria'), default='secundaria')
+    p.add_argument('--kv', choices=('22.8', '13.2', '6.3')), p.add_argument('--material', choices=('Al', 'Cu'), default='Al'), p.add_argument('--circuitos', type=int, default=1)
+    p.add_argument('--reserva', type=int, default=1, help='ductos libres'), p.add_argument('--limite', type=float, help='%% de caída')
+    lug = lambda p, d: (p.add_argument('--lugar', choices=('acera', 'calzada'), default=d), p.add_argument('--trafico', choices=('ninguno', 'liviano', 'pesado')))
+    lug(p, 'acera')
+    p = P('zanja', 'medidas y volúmenes: zanja 2x3B')
+    p.add_argument('configuracion'), p.add_argument('--longitud', type=float, default=1.0), lug(p, None)
+    p = P('ducto', 'ducto y ocupación para un cable')
+    p.add_argument('calibre'), p.add_argument('--nivel', choices=('MV', 'BV'), default='BV'), p.add_argument('--material', choices=('Al', 'Cu'), default='Al'), p.add_argument('--conductores', type=int)
+    p.add_argument('--ducto', dest='ducto_mm', type=int, choices=(110, 160))
+    p = P('pozo', 'pozo de revisión que corresponde')
+    p.add_argument('--medio-voltaje', action='store_true'), p.add_argument('--configuracion', help='banco que llega: 2x3B'), p.add_argument('--cable-mm', type=float), lug(p, None)
+    p = P('camara', 'medidas y ventilación de una cámara')
+    p.add_argument('modelo', choices=('nivel-barrajes', 'nivel-celdas', 'subterranea')), p.add_argument('--kva', type=float, default=0)
+    for k, h in (('ancho', 'del transformador, cm'), ('profundidad', 'del transformador, cm'), ('celda-profundidad', 'cm'), ('celda-alto', 'cm'), ('perdidas', 'W, para la fórmula del Ministerio'), ('altura', 'm entre aberturas')):
+        p.add_argument('--' + k, type=float, help=h)
+    P('unidad', 'banco, pozo, cámara o equipo soterrado: EU0-0PC, TUV-3P75').add_argument('codigo')
+    P('reglas', 'reglas de redes soterradas por tema').add_argument('tema', nargs='?')
     P('sql', 'consulta SQL de solo lectura').add_argument('consulta')
     a = vars(ap.parse_args(argv))
     cmd, js = a.pop('cmd'), a.pop('json')

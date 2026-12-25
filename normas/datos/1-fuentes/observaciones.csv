@@ -1,0 +1,15 @@
+tema,texto,documento,pagina
+Cruceta en volado,"Las hojas ESV-1VP, 1VA, 1VR y 1VD listan una cruceta de 2 000 mm, pero su dibujo acota 2,40 m. El despiece 3D sigue el dibujo.",ESV-1VP,2
+Postes de 10 m,La norma de la EEQ (sección A-14) indica que el Ministerio no permite usar postes de 10 m en redes nuevas.,eeq-parte-a-seccion-a-14-2024-10-18-signed,6
+Calibre mínimo en medio voltaje,"La tabla A-12.03_2 de la EEQ pone 33,6 mm² y 1/0 AWG como mínimo de AAC y ACSR. No coinciden: 33,6 mm² es 2 AWG y 1/0 son 53,5 mm². Aquí se avisa por debajo de 1/0.",eeq-parte-a-seccion-a-12-2024-10-18-signed,10
+Poste de alineación,"En INECEL 1974 los vanos dependen de la separación entre conductores, el viento y la altura: use la tabla A-1.",epn-6088,149
+Soterradas: profundidad con tráfico pesado,"El Ministerio pide 0,6 m bajo calzada en todos los casos; la EEQ pide 1,3 m con tráfico pesado. La herramienta usa la EEQ.",eeq-parte-a-seccion-a-15-2024-10-18-signed,17
+Soterradas: tapado de los ductos,"La EEQ no tapa los ductos con cables, solo los de reserva; el Ministerio tapona todos (pág. 12 de su manual).",eeq-parte-a-seccion-a-15-2024-10-18-signed,10
+Soterradas: arena en la lista del Ministerio,"Las listas de EU0-0B1x3B1 (0,01313 m³/m) y EU0-0B(1x2C+2x2B)1 (0,02809 m³/m) parecen tener la coma corrida: sus vecinas dan 0,099 a 0,28. Aquí se guardan como están y la herramienta calcula la arena con las medidas de la zanja.",up-Manual-de-UP-aa1b,3
+Soterradas: arena y cama,Las cantidades de arena del Ministerio equivalen a unos 25 cm de relleno por la primera fila; las capas que pide su propio manual (10 cm debajo y 10 cm encima) dan 31 cm.,up-Manual-de-UP-aa1b,1
+Soterradas: puerta de la cámara,"La EEQ pide 1,60 m de ancho; el Ministerio, 1,40 m.",eeq-parte-a-seccion-a-15-2024-10-18-signed,30
+Soterradas: malla de tierra,El Ministerio fija cobre 2/0 AWG; la EEQ lo elige según el alimentador (2 o 1/0 AWG).,eeq-parte-a-seccion-a-15-2024-10-18-signed,41
+Soterradas: pozo para cable de medio voltaje,"El NEC (110.74 y 314.71) pide 48 veces el diámetro del cable apantallado en tramo recto: con cable de 25 kV son 1,4 m o más, y el pozo C mide 1,2 m. El NEC no rige las redes de la distribuidora, pero conviene comprobar que el cable gire sin forzarse.",eeq-parte-a-seccion-a-15-2024-10-18-signed,23
+Soterradas: boca del pozo,La EEQ admite una boca redonda de 60 cm; el NEC (110.75) pide 65 cm.,eeq-parte-a-seccion-a-15-2024-10-18-signed,27
+Soterradas: ampacidad de los TTU,La sección C-F repite la tabla 310.16 del NEC (aluminio 1/0: 120 A) y el apéndice A-12 da límites propios para un ducto y tres ductos (136 y 114 A). La herramienta usa A-12.,eeq-seccion-c-f-2024-10-18-signed,43
+Soterradas: diámetro del cable de 25 kV,La EEQ no publica el diámetro exterior. Aquí es la suma de los espesores mínimos: el cable real puede ser algo mayor.,eeq-seccion-c-f-2024-10-18-signed,101

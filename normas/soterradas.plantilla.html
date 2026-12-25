@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redes soterradas</title>
+<meta name="claude:search" content="Diseño de redes eléctricas soterradas de distribución en Ecuador según la EEQ, el Ministerio y el NEC. Calcula cable, ductos, zanja y pozos de un tramo con el corte a escala; catálogo de bancos de ductos, pozos y cámaras con sus materiales; reglas con su página. También: redes subterráneas, canalización, INECEL.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1210);--ink:light-dark(#1d1513,#f6efec);--sub:light-dark(#66574f,#b9a79f);--line:light-dark(#ddd3ce,#43322c);--soft:light-dark(#f5efec,#271b18);--brand:#6d2918;--acc:light-dark(#0050c8,#7db4ff);--accink:light-dark(#fff,#0b1a30);--warn:light-dark(#a32100,#ff9d80);--tierra:light-dark(#b89a82,#5b463a);--fuera:light-dark(#e6dad0,#33261f);--arena:light-dark(#eed9a0,#9c8550);--ducto:light-dark(#c2410c,#f58549);--hueco:light-dark(#fff,#1a1210);--cable:light-dark(#1d1513,#f6efec);--cinta:light-dark(#d9a400,#ffd23f);--horm:light-dark(#a9aeb2,#7d848a);--agua:light-dark(#dcebf7,#22313d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 12px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{background:var(--brand);color:#fff;padding:20px max(3vw,16px) 0}
+header>div{max-width:1240px;margin:auto}main{max-width:calc(1240px + 2*max(3vw,16px));margin:auto}
+h1{font-size:clamp(32px,4.4vw,46px)}
+header p{margin:6px 0 14px;max-width:66ch}
+header a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#fff;text-decoration:none;padding:10px 14px;min-height:44px;border-radius:6px 6px 0 0;font-weight:500}
+nav a:hover{text-decoration:underline}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+main{padding:20px max(3vw,16px) 48px}
+h2{font-size:28px;margin:0 0 12px}
+h3{font-size:21px;margin:22px 0 6px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;align-items:end;margin:0 0 20px}
+label{display:grid;gap:3px;font-size:14px;color:var(--sub)}
+label>*{color:var(--ink);width:100%;font-size:16px}
+.dos{display:grid;gap:8px 40px}
+.dos>figure{margin:0}
+figure svg{display:block;max-width:100%;height:auto;margin:auto}
+svg text{fill:var(--ink);font:500 14px Barlow,system-ui,sans-serif}
+svg .c{stroke:var(--sub);stroke-width:1;fill:none}
+figcaption{color:var(--sub);font-size:14px;text-align:center}
+dl{margin:0;display:grid;grid-template-columns:minmax(110px,auto) 1fr;column-gap:20px}
+dt,dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--sub)}
+dd b{font-weight:600;font-size:19px}
+dd span{display:block;color:var(--sub);font-size:15px}
+.aviso{background:var(--soft);padding:10px 14px;border-radius:8px;margin:14px 0}
+.aviso p{margin:4px 0}.aviso strong{color:var(--warn)}
+.tab{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:start;padding:7px 12px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--sub);font-size:14px}
+.num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+a{color:var(--acc)}
+.rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.rej button{padding:10px 6px;line-height:1.25;overflow-wrap:anywhere}
+.rej svg{display:block;height:92px;margin:0 auto 8px;max-width:100%}
+.rej button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.regla{padding:9px 0;border-bottom:1px solid var(--line);max-width:80ch;margin:0}
+.regla a,.regla i{font-style:normal;font-size:14px;color:var(--sub);white-space:nowrap}
+.regla a{color:var(--acc)}
+.nota{color:var(--sub);font-size:15px;max-width:75ch}
+@media(min-width:860px){.dos{grid-template-columns:minmax(0,420px) minmax(0,1fr)}.dos>figure{position:sticky;top:12px;align-self:start}}
+@media(max-width:520px){form{grid-template-columns:1fr 1fr}dl{column-gap:12px}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Redes soterradas</h1>
+<p>Cable, ductos, zanja, pozos y cámaras según la EEQ y el Ministerio, con el NEC como comprobación. <a href="explorador.html">Ver estructuras aéreas</a></p>
+<nav aria-label="Secciones"><a href="#tramo">Diseñar un tramo</a><a href="#unidades">Zanjas y pozos</a><a href="#camaras">Cámaras</a><a href="#reglas">Reglas</a><a href="#equipos">Equipos</a></nav>
+</div></header>
+<main>
+<section id="s-tramo"><h2>Diseñar un tramo</h2>
+<form id="f-tramo">
+<label>Red<select name="red"><option value="secundaria">Bajo voltaje</option><option value="primaria">Medio voltaje</option></select></label>
+<label id="l-kv">Voltaje<select name="kv"><option value="22.8">22,8 kV</option><option value="13.2">13,2 kV</option><option value="6.3">6,3 kV</option></select></label>
+<label>kVA por circuito<input name="kva" type="number" inputmode="decimal" min="1" step="any" value="60"></label>
+<label>Longitud (m)<input name="longitud" type="number" inputmode="decimal" min="1" step="any" value="45"></label>
+<label>Circuitos<input name="circuitos" type="number" inputmode="numeric" min="1" max="12" value="2"></label>
+<label>Ductos de reserva<input name="reserva" type="number" inputmode="numeric" min="0" max="11" value="1"></label>
+<label>Cable<select name="material"><option value="Al">Aluminio</option><option value="Cu">Cobre</option></select></label>
+<label>Lugar<select name="lugar"><option value="acera">Acera</option><option value="calzada">Calzada</option></select></label>
+<label>Tráfico<select name="trafico"><option value="ninguno">Ninguno</option><option value="liviano">Liviano</option><option value="pesado">Pesado</option></select></label>
+</form><div id="r-tramo" aria-live="polite"></div></section>
+<section id="s-unidades" hidden><h2>Bancos de ductos</h2><p class="nota">Toque uno para ver su corte y sus materiales. Las cantidades del Ministerio son por metro de zanja.</p>
+<div class="rej" id="bancos"></div><div id="r-banco" style="margin-top:20px"></div>
+<h2 style="margin-top:36px">Pozos de revisión</h2><div id="pozos"></div></section>
+<section id="s-camaras" hidden><h2>Medidas de una cámara</h2>
+<form id="f-cam">
+<label>Tipo<select name="modelo"><option value="nivel-celdas">A nivel, con celdas</option><option value="nivel-barrajes">A nivel, con barrajes</option><option value="subterranea">Subterránea</option></select></label>
+<label>Transformador (kVA)<input name="kva" type="number" min="0" max="2000" step="any" value="500"></label>
+<label>Ancho del transformador (cm)<input name="ancho" type="number" min="1" step="any" value="150"></label>
+<label>Su profundidad (cm)<input name="profundidad" type="number" min="1" step="any" value="100"></label>
+<label class="cel">Profundidad de celdas (cm)<input name="celda_profundidad" type="number" min="1" step="any" value="90"></label>
+<label class="cel">Alto de celdas (cm)<input name="celda_alto" type="number" min="1" step="any" value="190"></label>
+</form><div id="r-cam" aria-live="polite"></div></section>
+<section id="s-reglas" hidden><h2>Reglas de construcción</h2>
+<form id="f-reg"><label>Tema<select name="tema"><option value="">Todos</option></select></label><label>Norma<select name="fuente"><option value="">Todas</option><option>EEQ</option><option value="MINISTERIO">Ministerio</option><option>EEASA</option><option>NEC</option></select></label></form>
+<div id="reglas"></div><h3>Profundidad mínima sobre los ductos</h3><div id="prof"></div><h3>Donde las normas no coinciden</h3><div id="obs"></div>
+<p class="nota">El texto oficial del NEC no es de acceso abierto. Sus valores están resumidos de la edición 2023: confírmelos en el código antes de citarlos.</p></section>
+<section id="s-equipos" hidden><h2>Equipos homologados</h2><form id="f-eq"><label style="grid-column:1/-1">Buscar por código, potencia o tipo<input name="q" type="search" placeholder="pedestal 75, codo 600, sumerg…"></label></form><p id="n-eq" role="status" class="nota"></p><div id="equipos"></div></section>
+<p class="nota" style="margin-top:32px">Predimensionamiento: debe revisarlo un profesional y manda la norma vigente de su distribuidora.</p>
+</main>
+<script>
+{
+'use strict';
+const D = /*DATOS*/null;
+const $ = i => document.getElementById(i), esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), num = (v, d = 2) => Number(v).toLocaleString('es-EC', { maximumFractionDigits: d, useGrouping: false }).replace('.', ',');
+const url = (d, p) => D.documentos[d].url + (p ? '#page=' + p : ''), red = (v, d) => { const k = 10 ** d; return Math.round(v * k + 1e-9) / k; }, suma = (a, f) => a.reduce((s, x) => s + f(x), 0);
+const A15 = 'eeq-parte-a-seccion-a-15-2024-10-18-signed', TRAF = { ninguno: 'Sin tráfico vehicular', liviano: 'Tráfico vehicular liviano', pesado: 'Tráfico vehicular pesado' };
+const CONF = [[1, 2], [1, 3], [1, 4], [2, 2], [2, 3], [2, 4], [3, 2], [3, 3], [3, 4], [4, 2], [4, 3]], MM = Object.fromEntries(D.ductos.map(d => [d.letra, d.nominal_mm]));
+const NORMA = { MINISTERIO: 'Ministerio' }, nf = f => NORMA[f] || f;
+const tabla = (cab, filas) => `<div class="tab"><table><thead><tr>${cab.map(c => `<th${c[1] ? ' class="num"' : ''} scope="col">${c[0]}</th>`).join('')}</tr></thead><tbody>${filas.map(f => `<tr>${f.map((v, i) => `<td${cab[i][1] ? ' class="num"' : ''}>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const avisos = a => a.length ? `<div class="aviso">${a.map(x => `<p><strong>Atención.</strong> ${esc(x)}</p>`).join('')}</div>` : '';
+const fuentes = f => `<p class="nota">Fuentes: ${f.map(([t, d, p]) => `<a href="${esc(url(d, p))}" target="_blank" rel="noopener">${esc(t)}, pág. ${p}</a>`).join(' · ')}</p>`;
+
+/* ---- Cálculo: las mismas reglas que soterradas.py ---- */
+const grupos = c => c.replace(/[()]/g, '').split('+').map(g => [+g[0], +g[2], g[3]]);
+function zanja(conf, lugar, trafico, L = 1) {
+  const g = grupos(conf), n = suma(g, x => x[0]), d = t => MM[t] / 1000, cubre = D.profundidad.find(p => p.norma === 'EEQ' && p.lugar === TRAF[trafico]).profundidad_m;
+  const ancho = Math.max(...g.map(([, c, t]) => c * d(t) + (c - 1) * .05)) + .2, alto = suma(g, ([f, , t]) => f * d(t)) + (n - 1) * .05, macizo = suma(g, ([f, c, t]) => f * c * Math.PI / 4 * d(t) ** 2), hondo = cubre + alto + .1;
+  const u = D.unidades.find(x => x.fuente === 'MINISTERIO' && x.tipo === 'banco' && x.configuracion === conf && x.lugar === lugar);
+  return { conf, g, lugar, trafico, L, ancho, alto, cubre, hondo, total: suma(g, ([f, c]) => f * c), cintas: ancho <= .5 + 1e-9 ? 1 : 2, sep: Math.ceil(L / 3 - 1e-9) + 1, exc: red(ancho * hondo * L, 2), arena: red((ancho * (alto + .2) - macizo) * L, 2), rell: red(ancho * (cubre - .1) * L, 2), u,
+    avisos: u ? [] : [`El Ministerio no tiene unidad de propiedad para ${conf} en ${lugar}: defínala con la distribuidora.`] };
+}
+function ducto(cal, nivel, mat) {
+  const c = D.cables.find(x => x.nivel === nivel && x.material === mat && x.calibre === cal), e = D.conductores_por_ducto.find(x => x.fuente === 'EEQ' && x.instalacion === 'canalizacion' && x.nivel === nivel && x.calibre === cal);
+  const k = e ? e.conductores : nivel === 'BV' ? 4 : 3, lim = { 1: .53, 2: .31 }[k] || .4, den = { 110: D.ductos.find(x => x.letra === 'B').interior_min_mm, 160: D.ductos.find(x => x.letra === 'C').interior_min_mm }, pct = m => k * c.diametro_exterior_mm ** 2 / den[m] ** 2, a = [];
+  let mm = e?.ducto_mm; if (!mm) { mm = [110, 160].find(m => pct(m) <= lim); a.push('Ducto elegido por ocupación: la tabla de la EEQ no cubre este caso.'); }
+  if (pct(mm) > lim) a.push(`Ocupa más del ${Math.round(lim * 100)} % que admite el NEC (cap. 9, tabla 1).`);
+  const j = den[mm] / c.diametro_exterior_mm; if (k === 3 && j >= 2.8 && j <= 3.2) a.push(`Relación entre ducto y cable de ${j.toFixed(2).replace('.', ',')}: entre 2,8 y 3,2 los tres cables pueden trabarse al halarlos.`);
+  return { c, k, mm, ocupa: red(pct(mm) * 100, 1), lim: Math.round(lim * 100), avisos: a };
+}
+function pozo(mv, z, cab) {
+  const l = D.pozos.filter(p => p.fuente === 'EEQ' && (p.medio_voltaje || !mv)).sort((a, b) => a.profundidad_m - b.profundidad_m), pide = z.cubre + z.alto + .1, a = [];
+  let p = l.find(x => x.profundidad_m >= pide - 1e-9 && x.ancho_m >= z.ancho - .2);
+  if (!p) { p = l.at(-1); a.push(`Ningún pozo tipo alcanza: hacen falta ${pide.toFixed(2).replace('.', ',')} m de profundidad libre. La EEQ permite aumentar las medidas del tipo ${p.tipo}.`); }
+  if (mv && 48 * cab / 1000 > Math.max(p.largo_m, p.ancho_m)) a.push(`Para halar el cable en tramo recto el NEC (110.74 y 314.71) pide ${(48 * cab / 1000).toFixed(2).replace('.', ',')} m; este pozo mide ${p.largo_m.toFixed(2).replace('.', ',')} m. La EEQ no lo exige.`);
+  if (z.lugar === 'acera') a.push('Tapa de 250 kN si pueden subir vehículos livianos a la acera.');
+  return { p, kn: z.lugar === 'calzada' ? 400 : 125, avisos: a };
+}
+function tramo(o) {
+  const bv = o.red === 'secundaria', nivel = bv ? 'BV' : 'MV', kv = bv ? '0.22' : o.kv, ins = o.circuitos === 1 ? '1 ducto' : 'banco de ductos', Lc = bv ? o.longitud : o.longitud / 1000, i = o.kva / (3 ** .5 * +kv), max = D.caida[o.red];
+  const e = D.capacidad.filter(x => x.red === o.red && x.kv === kv && x.instalacion === ins && x.material.startsWith(o.material)).map(x => ({ cal: x.calibre, dv: o.kva * Lc / x.kva_longitud, a: D.limite.find(l => l.red === o.red && l.calibre === x.calibre && l.material === o.material && l.instalacion === (ins === '1 ducto' ? ins : '3 ductos'))?.corriente_a }))
+    .find(x => x.dv <= max && x.a && i <= x.a && D.cables.some(c => c.nivel === nivel && c.material === o.material && c.calibre === x.cal) && !(bv && ['6', '8'].includes(x.cal)));
+  if (!e) return { error: `Ningún cable de ${o.material === 'Al' ? 'aluminio' : 'cobre'} de la norma sirve para ${num(i, 1)} A en ${num(o.longitud)} m. Acorte el tramo, baje los kVA por circuito o cambie de material.` };
+  const d = ducto(e.cal, nivel, o.material), fases = bv ? 4 : 3, pc = Math.ceil(fases / d.k), usados = pc * o.circuitos, total = usados + o.reserva;
+  const cand = CONF.filter(([f, c]) => f * c >= total).sort((a, b) => a[0] * a[1] - b[0] * b[1] || Math.abs(a[0] - a[1]) - Math.abs(b[0] - b[1]) || a[0] - b[0]); if (!cand.length) return { error: `Hacen falta ${total} ductos y el banco más grande de la EEQ tiene 12: reparta los circuitos en dos zanjas.` };
+  const t = d.mm === 160 ? 'C' : 'B', m = cand.find(([f, c]) => f * c === cand[0][0] * cand[0][1] && D.unidades.some(u => u.fuente === 'MINISTERIO' && u.configuracion === `${f}x${c}${t}` && u.lugar === o.lugar)) || cand[0], z = zanja(`${m[0]}x${m[1]}${t}`, o.lugar, o.trafico, o.longitud), p = pozo(!bv, z, d.c.diametro_exterior_mm);
+  return { e, i, max, d, z, p, usados, libres: z.total - usados, pozos: Math.ceil(o.longitud / 60 - 1e-9) + 1, cable: red(o.longitud * fases * o.circuitos, 1), avisos: [...d.avisos, ...z.avisos, ...p.avisos, ...(usados > 3 ? ['La corriente admisible de la EEQ es para tres ductos con carga; con más, el banco se calienta más y hay que reducirla con un cálculo térmico.'] : [])] };
+}
+function camara(o) {
+  const med = { transformador_ancho: o.ancho, transformador_profundidad: o.profundidad, celda_profundidad: o.celda_profundidad, celda_alto: o.celda_alto }, partes = {}, cm = {};
+  for (const e of ['ancho', 'profundidad', 'alto']) { partes[e] = D.camaras.filter(x => x.modelo === o.modelo && x.eje === e).sort((a, b) => a.orden - b.orden).map(x => ({ t: x.concepto, v: x.cm ?? med[x.equipo], q: x.equipo })); cm[e] = suma(partes[e], x => x.v); }
+  return { partes, cm, v: D.ventilacion.filter(x => x.kva_hasta >= o.kva).sort((a, b) => a.kva_hasta - b.kva_hasta)[0], pag: D.camaras.find(x => x.modelo === o.modelo).pagina };
+}
+
+/* ---- Dibujos a escala ---- */
+const circ = (x, y, r, f, s, w = 2) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`, rect = (x, y, w, h, f) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${f}"/>`;
+const ductos = (z, x0, y0, k, usados = 0, d = null) => { // de arriba abajo; los de 160 van al fondo, como en las láminas B-15
+  let y = y0, s = '', libre = z.total - usados, i = 0; const g = [...z.g].sort((a, b) => MM[a[2]] - MM[b[2]]), W = z.ancho - .2;
+  for (const [f, c, t] of g) for (let j = 0; j < f; j++) { const D0 = MM[t] / 1000, w = c * D0 + (c - 1) * .05, x = x0 + (.1 + (W - w) / 2) * k; for (let q = 0; q < c; q++, i++) { const cx = x + (q * (D0 + .05) + D0 / 2) * k, cy = y + D0 / 2 * k; s += circ(cx, cy, D0 / 2 * k - 1, 'var(--hueco)', 'var(--ducto)', Math.max(1.5, .012 * k)); if (d && i >= libre) { const r = d.c.diametro_exterior_mm / 2000 * k, R = d.k === 1 ? 0 : r / Math.sin(Math.PI / d.k) * 1.02, base = cy + D0 / 2 * k * .84 - R - r; for (let a = 0; a < d.k; a++) { const an = (a + .5) / d.k * 2 * Math.PI + Math.PI / 2; s += circ(cx + R * Math.cos(an), base + R * Math.sin(an), Math.max(r - .6, .8), 'var(--cable)', 'none', 0); } } } y += (D0 + .05) * k; }
+  return s;
+};
+function corte(z, usados, d) {
+  const k = Math.min(168 / z.ancho, 400 / z.hondo), w = z.ancho * k, h = z.hondo * k, X = 74, Y = 26, ys = Y + z.cubre * k, W = X + w + 110, xr = X + w, cota = (y1, y2, t) => `<path class="c" d="M${xr + 14} ${y1.toFixed(1)}h10m-5 0V${y2.toFixed(1)}m-5 0h10"/><text x="${xr + 28}" y="${((y1 + y2) / 2 + 5).toFixed(1)}">${t}</text>`;
+  const cinta = Y + .2 * k, tw = Math.min(w * .4, .25 * k), cx = z.cintas === 1 ? [X + w / 2] : [X + w * .27, X + w * .73];
+  return `<svg width="${W.toFixed(0)}" height="${(h + 70).toFixed(0)}" viewBox="0 0 ${W.toFixed(0)} ${(h + 70).toFixed(0)}" role="img" aria-label="Corte de la zanja ${esc(z.conf)}: ${num(z.ancho)} m de ancho y ${num(z.hondo)} m de profundidad">` +
+    rect(X - 26, Y, w + 36, h + 8, 'var(--fuera)') + rect(X, Y, w, h, 'var(--tierra)') + rect(X, Y, w, Math.min(.1 * k, 16), 'var(--horm)') + rect(X, ys - .1 * k, w, (z.alto + .2) * k, 'var(--arena)') + ductos(z, X, ys, k, usados, d) + [0, 1, 2].map(i => circ(X + (.1 + .02 + i * .04) * k, ys - .025 * k, .02 * k, 'var(--hueco)', 'var(--cable)', 1)).join('') +
+    cx.map(c => `<path d="M${(c - tw / 2).toFixed(1)} ${cinta.toFixed(1)}h${tw.toFixed(1)}" stroke="var(--cinta)" stroke-width="4"/>`).join('') + cota(Y, ys, `${num(z.cubre)} m`) + cota(ys, ys + z.alto * k, `${num(z.alto)} m`) + `<path class="c" d="M${X} ${Y + h + 16}v10m0-5H${xr}m0-5v10"/><text x="${X + w / 2}" y="${(Y + h + 32 + 4).toFixed(1)}" text-anchor="middle" dy="0">${num(z.ancho)} m</text>` +
+    `<text x="${X - 32}" y="${(cinta + 5).toFixed(1)}" text-anchor="end">Cinta</text><path class="c" d="M${X - 29} ${cinta.toFixed(1)}H${(cx[0] - tw / 2 - 2).toFixed(1)}"/><text x="${X - 32}" y="${(ys + z.alto * k / 2 + 5).toFixed(1)}" text-anchor="end">Ductos</text><text x="${X - 32}" y="${(Y + h + 2).toFixed(1)}" text-anchor="end">Arena</text></svg>`;
+}
+const lista = f => `<dl>${f.map(([t, v, s]) => `<dt>${t}</dt><dd><b>${v}</b>${s ? `<span>${s}</span>` : ''}</dd>`).join('')}</dl>`;
+const lineaZanja = z => [['Zanja', `${num(z.ancho)} × ${num(z.hondo)} m`, `${num(z.cubre)} m de tierra sobre los ductos; ${z.cintas === 1 ? 'una cinta' : 'dos cintas'} de señalización y un triducto de 40 mm`], ['Volúmenes', `${num(z.exc)} m³ de excavación`, `${num(z.arena)} m³ de arena y ${num(z.rell)} m³ de relleno y acabado${z.L === 1 ? ', por metro' : ''}; ${z.L === 1 ? 'separadores cada 2,5 a 3 m' : z.sep + ' planos de separadores'}`]];
+
+/* ---- Secciones ---- */
+const guarda = (k, v) => { try { localStorage.setItem('soterradas-' + k, JSON.stringify(v)); } catch {} }, lee = k => { try { return JSON.parse(localStorage.getItem('soterradas-' + k)); } catch { return null; } };
+const valores = f => Object.fromEntries([...f.elements].filter(e => e.name).map(e => [e.name, e.type === 'number' ? e.valueAsNumber : e.value]));
+function pintaTramo() {
+  const o = valores($('f-tramo')), r = $('r-tramo'); $('l-kv').hidden = o.red === 'secundaria';
+  if (!(o.kva > 0) || !(o.longitud > 0) || !Number.isInteger(o.circuitos) || o.circuitos < 1 || !Number.isInteger(o.reserva) || o.reserva < 0) { r.innerHTML = '<p class="aviso">Complete los kVA, la longitud y los circuitos con números mayores que cero.</p>'; return; }
+  guarda('tramo', o); const t = tramo(o); if (t.error) { r.innerHTML = `<p class="aviso">${esc(t.error)}</p>`; return; }
+  const { z, d, p } = t, q = p.p;
+  r.innerHTML = `<div class="dos"><figure>${corte(z, t.usados, d)}<figcaption>Corte a escala. Los ductos vacíos son de reserva.</figcaption></figure><div>` + lista([
+    ['Cable', `${o.material === 'Al' ? 'Aluminio' : 'Cobre'} ${esc(t.e.cal)}`, `${num(t.i, 1)} A de ${num(t.e.a)} A admisibles; caída de ${num(t.e.dv)} % (máximo ${num(t.max)} %). ${num(t.cable, 0)} m en total, ${esc(d.c.aislamiento)}, código EEQ ${esc(d.c.codigo_eeq)}`],
+    ['Ductos', `${z.total} de ${num(d.mm)} mm`, `${d.k === 1 ? 'un cable' : d.k + ' cables'} por ducto, ocupado al ${num(d.ocupa, 1)} % (máximo ${d.lim} %); ${t.libres === 1 ? 'queda uno libre' : 'quedan ' + t.libres + ' libres'}`],
+    ['Banco', esc(z.conf), z.u ? `Unidad ${esc(z.u.codigo)}, en ${z.lugar}` : `En ${z.lugar}`], ...lineaZanja(z),
+    ['Pozos', `${t.pozos} de tipo ${q.tipo}`, `${num(q.largo_m)} × ${num(q.ancho_m)} × ${num(q.profundidad_m)} m, uno cada 60 m como máximo. Tapa: ${esc(q.tapa[0].toLowerCase() + q.tapa.slice(1))}, de ${p.kn} kN`],
+    ['Curvatura', `${num(8 * d.c.diametro_exterior_mm, 0)} mm de radio`, `EEASA, 8 veces el diámetro; el NEC pide ${num((o.red === 'primaria' ? 12 : 8) * d.c.diametro_exterior_mm, 0)} mm${d.c.diametro_de === 'norma' ? '' : '. Diámetro estimado con los espesores mínimos'}`]]) +
+    avisos(t.avisos) + fuentes([['Corriente y caída, EEQ A-12', 'eeq-parte-a-seccion-a-12-2024-10-18-signed', o.red === 'primaria' ? 33 : 26], ['Cable, EEQ C-F', d.c.documento, d.c.pagina], ['Ductos, EEQ A-15', A15, 11], ['Zanja', A15, 17], ['Pozos', A15, 23]]) + '</div></div>';
+}
+let sel = 'EU0-0B2x2B1';
+function pintaBanco() {
+  const u = D.unidades.find(x => x.codigo === sel), z = zanja(u.configuracion, u.lugar, u.lugar === 'acera' ? 'ninguno' : 'pesado'), m = D.materiales.filter(x => x.unidad === sel && x.tipo === 'principal');
+  for (const b of $('bancos').children) b.setAttribute('aria-pressed', b.dataset.u === sel);
+  $('r-banco').innerHTML = `<div class="dos"><figure>${corte(z)}<figcaption>Corte a escala, ${u.lugar === 'acera' ? 'sin tráfico' : 'con tráfico pesado'}.</figcaption></figure><div><h3 style="margin-top:0">${esc(u.codigo)}</h3><p style="margin:0 0 8px">${esc(u.uso || u.descripcion)}</p>` + lista(lineaZanja(z)) +
+    (m.length ? `<h3>Materiales del Ministerio, por metro</h3>` + tabla([['Material'], ['Cantidad', 1]], m.map(x => [esc(x.descripcion), `${num(x.cantidad, 5)} ${esc(x.medida)}`])) : '') + fuentes([[u.fuente === 'EEQ' ? 'Lámina, EEQ B-15' : 'Codificación', u.documento, u.pagina], ...(m.length ? [['Materiales', u.documento_materiales, u.pagina_materiales]] : []), ['Zanja, EEQ A-15', A15, 17]]) + '</div></div>';
+}
+function pintaPozos() {
+  const l = D.pozos.filter(p => p.fuente === 'EEQ').sort((a, b) => a.profundidad_m - b.profundidad_m), k = 62; let x = 14, s = '';
+  for (const p of l) { const w = p.largo_m * k, h = p.profundidad_m * k; s += rect(x - 7, 30, w + 14, h + 6, 'var(--horm)') + rect(x, 30, w, h, 'var(--hueco)') + rect(x - 7, 25, w + 14, 6, 'var(--cable)') + `<text x="${x + w / 2}" y="17" text-anchor="middle">${p.tipo}</text>`; x += w + 32; }
+  $('pozos').innerHTML = `<figure style="margin:0 0 12px"><svg width="${x}" height="136" viewBox="0 0 ${x} 136" role="img" aria-label="Pozos A, B, C y D de la EEQ a la misma escala">${rect(0, 30, x, 106, 'var(--fuera)')}${s}</svg><figcaption>Pozos de la EEQ a la misma escala, vistos por su lado largo.</figcaption></figure>` +
+    tabla([['Tipo'], ['Norma'], ['Largo × ancho × profundidad'], ['Uso'], ['Fuente']], [...D.pozos].sort((a, b) => a.fuente.localeCompare(b.fuente) || a.profundidad_m - b.profundidad_m).map(p => [`<b>${p.tipo}</b>`, nf(p.fuente), `${num(p.largo_m)} × ${num(p.ancho_m)} × ${num(p.profundidad_m)} m`, esc(p.aplicacion), `<a href="${esc(url(p.documento, p.pagina))}" target="_blank" rel="noopener">pág. ${p.pagina}</a>`]));
+}
+function pintaCam() {
+  const o = valores($('f-cam')), r = $('r-cam'), bar = o.modelo === 'nivel-barrajes', sub = o.modelo === 'subterranea'; for (const e of $('f-cam').querySelectorAll('.cel')) e.hidden = bar; $('f-cam').elements.celda_alto.closest('label').hidden = bar || sub;
+  if (!(o.kva >= 0 && o.kva <= 2000) || !(o.ancho > 0) || !(o.profundidad > 0) || (!bar && !(o.celda_profundidad > 0)) || (o.modelo === 'nivel-celdas' && !(o.celda_alto > 0))) { r.innerHTML = '<p class="aviso">Escriba las medidas de los equipos en centímetros; la potencia llega hasta 2000 kVA.</p>'; return; }
+  guarda('cam', o);
+  const c = camara(o), k = 330 / Math.max(c.cm.ancho, c.cm.profundidad), W = c.cm.ancho * k, H = c.cm.profundidad * k, pos = (e, i) => suma(c.partes[e].slice(0, i), x => x.v) * k, it = e => c.partes[e].findIndex(x => (x.q || '').startsWith('transformador')), ia = it('ancho'), ip = it('profundidad');
+  const tx = 10 + pos('ancho', ia), ty = 10 + pos('profundidad', ip), tw = c.partes.ancho[ia].v * k, th = c.partes.profundidad[ip].v * k, m = 20 * k, ic = c.partes.ancho.findIndex(x => x.q === 'celda_profundidad'), it2 = c.partes.profundidad.findIndex(x => x.t.startsWith('Tablero'));
+  const rot = (x, y, t, w) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle"${w < 90 ? ` transform="rotate(-90 ${x.toFixed(1)} ${(y - 5).toFixed(1)})"` : ''}>${t}</text>`;
+  const plano = `<svg width="${(W + 70).toFixed(0)}" height="${(H + 56).toFixed(0)}" viewBox="0 0 ${(W + 70).toFixed(0)} ${(H + 56).toFixed(0)}" role="img" aria-label="Planta de la cámara: ${num(c.cm.ancho)} por ${num(c.cm.profundidad)} centímetros">${rect(4, 4, W + 12, H + 12, 'var(--horm)')}${rect(10, 10, W, H, 'var(--hueco)')}` + (sub ? '' : rect(10 + pos('ancho', 1), 10, 60 * k, H, 'var(--soft)')) + rect(tx - m, ty - m, tw + 2 * m, th + 2 * m, 'var(--tierra)') + rect(tx, ty, tw, th, 'var(--agua)') + rot(tx + tw / 2, ty + th / 2 + 5, 'Transf.', tw) +
+    (ic < 0 ? '' : rect(10 + pos('ancho', ic), 10 + H * .12, c.partes.ancho[ic].v * k, H * .6, 'var(--arena)') + rot(10 + pos('ancho', ic) + c.partes.ancho[ic].v * k / 2, 10 + H * .42 + 5, 'Celdas', c.partes.ancho[ic].v * k)) + (it2 < 0 ? '' : rect(tx, 10 + pos('profundidad', it2), tw, 100 * k * .5, 'var(--arena)') + `<text x="${(tx + tw / 2).toFixed(1)}" y="${(10 + pos('profundidad', it2) + 25 * k + 5).toFixed(1)}" text-anchor="middle">Tablero</text>`) +
+    `<path class="c" d="M10 ${H + 24}v8m0-4h${W}m0-4v8M${W + 24} 10h8m-4 0v${H}m-4 0h8"/><text x="${10 + W / 2}" y="${H + 46}" text-anchor="middle">${num(c.cm.ancho)}</text><text x="${W + 34}" y="${H / 2 + 15}">${num(c.cm.profundidad)}</text></svg>`, v = c.v;
+  r.innerHTML = `<div class="dos"><figure>${plano}<figcaption>Planta orientativa, en centímetros. En marrón, el canal de aceite.</figcaption></figure><div>` + lista([['Interior', `${num(c.cm.ancho / 100)} × ${num(c.cm.profundidad / 100)} × ${num(c.cm.alto / 100)} m`, 'ancho × profundidad × alto'],
+    ['Ventilación', `${num(v.area_neta_m2)} m² netos`, `Dos ventanas de 1 × ${num(v.area_neta_m2 / 2)} m${sub ? ` y dos pozos de ${num(v.pozo_largo_m)} × ${num(v.pozo_ancho_m)} m` : ''}`], ['Acceso', sub ? 'Tapa de 70 × 70 cm' : 'Puerta de 1,60 × 2,30 m', sub ? 'O redonda de 60 cm; escalera fija si pasa de 2 m de profundidad' : 'Ancho × alto, resistente al fuego 3 horas']]) +
+    ['ancho', 'profundidad', 'alto'].map(e => `<h3>${{ ancho: 'Ancho', profundidad: 'Profundidad', alto: 'Alto' }[e]}: ${num(c.cm[e])} cm</h3>` + tabla([['Parte'], ['cm', 1]], c.partes[e].map(x => [esc(x.t), num(x.v)]))).join('') + fuentes([['Medidas, EEQ A-15', A15, c.pag], ['Ventilación', A15, 35], ['Puerta y losas', A15, 30]]) + '</div></div>';
+}
+function pintaReglas() {
+  const o = valores($('f-reg')), l = D.reglas.filter(r => (!o.tema || r.tema === o.tema) && (!o.fuente || r.fuente === o.fuente)); let t = '';
+  $('reglas').innerHTML = l.map(r => (r.tema !== t ? `<h3>${esc(t = r.tema)}</h3>` : '') + `<p class="regla">${esc(r.texto)} ${r.pagina ? `<a href="${esc(url(r.documento, r.pagina))}" target="_blank" rel="noopener">${nf(r.fuente)}, pág. ${r.pagina}</a>` : `<i>${nf(r.fuente)} ${esc(r.articulo)}</i>`}</p>`).join('') || '<p class="nota">Esa norma no tiene reglas en este tema.</p>';
+}
+function pintaEq() {
+  const q = $('f-eq').elements.q.value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/\s+/).filter(Boolean), l = D.equipos.filter(e => q.every(p => /^\d/.test(p) ? new RegExp('(^|[^\\d.])' + p.replace(',', '.').replace('.', '\\.') + '(?![\\d.])').test(e.b) : e.b.includes(p)));
+  $('n-eq').textContent = `${l.length} de ${D.equipos.length} equipos${l.length > 100 ? '. Se muestran los primeros 100' : ''}.`;
+  $('equipos').innerHTML = l.length ? tabla([['Código'], ['Unidad'], ['Descripción']], l.slice(0, 100).map(e => [`<a href="${esc(url('up-Codificacion-a9d3', e.p))}" target="_blank" rel="noopener">${esc(e.c)}</a>`, esc(e.u), esc(e.d)])) : '';
+}
+const SEC = ['tramo', 'unidades', 'camaras', 'reglas', 'equipos'];
+const ruta = () => { const h = SEC.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'tramo'; for (const s of SEC) $('s-' + s).hidden = s !== h; for (const a of document.querySelectorAll('nav a')) a.hash === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); };
+
+for (const e of D.equipos) e.b = (e.c + ' ' + e.u + ' ' + e.d).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+for (const f of ['tramo', 'cam']) { const g = lee(f); if (g) for (const [k, v] of Object.entries(g)) { const e = $('f-' + f).elements[k]; if (e && v !== null) e.value = v; } }
+$('f-tramo').elements.lugar.addEventListener('change', e => { $('f-tramo').elements.trafico.value = e.target.value === 'acera' ? 'ninguno' : 'pesado'; });
+for (const [f, p] of [['f-tramo', pintaTramo], ['f-cam', pintaCam], ['f-reg', pintaReglas], ['f-eq', pintaEq]]) { $(f).addEventListener('input', p); $(f).addEventListener('change', p); $(f).addEventListener('submit', e => e.preventDefault()); }
+$('bancos').innerHTML = D.unidades.filter(u => u.tipo === 'banco').sort((a, b) => a.fuente.localeCompare(b.fuente) * -1 || a.lugar.localeCompare(b.lugar) || zanja(a.configuracion, a.lugar, 'ninguno').total - zanja(b.configuracion, b.lugar, 'ninguno').total).map(u => { const z = zanja(u.configuracion, u.lugar, 'ninguno'), k = 100; return `<button type="button" data-u="${esc(u.codigo)}" aria-pressed="false"><svg viewBox="${8} 0 ${(z.ancho - .16) * k} ${z.alto * k}" aria-hidden="true">${ductos(z, 0, 0, k)}</svg>${esc(u.configuracion.replace(/[()]/g, ''))}<br><small style="font-size:14px;color:var(--sub)">${nf(u.fuente)}, ${u.lugar}</small></button>`; }).join('');
+$('bancos').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { sel = b.dataset.u; pintaBanco(); if (innerWidth < 860) $('r-banco').scrollIntoView({ block: 'start' }); } });
+for (const t of new Set(D.reglas.map(r => r.tema))) $('f-reg').elements.tema.add(new Option(t, t));
+$('prof').innerHTML = tabla([['Norma'], ['Lugar'], ['Instalación'], ['Hasta', 1], ['Mínimo', 1], ['Fuente']], D.profundidad.map(p => [nf(p.norma), esc(p.lugar), esc(p.metodo), p.kv_max ? num(p.kv_max) + ' kV' : '', num(p.profundidad_m) + ' m', p.pagina ? `<a href="${esc(url(p.documento, p.pagina))}" target="_blank" rel="noopener">pág. ${p.pagina}</a>` : esc(p.articulo)]));
+$('obs').innerHTML = D.observaciones.map(o => { const t = o.tema.replace('Soterradas: ', ''); return `<p class="regla"><b>${esc(t[0].toUpperCase() + t.slice(1))}.</b> ${esc(o.texto)} <a href="${esc(url(o.documento, o.pagina))}" target="_blank" rel="noopener">pág. ${o.pagina}</a></p>`; }).join('');
+addEventListener('hashchange', () => { ruta(); scrollTo(0, 0); }); ruta(); pintaTramo(); pintaBanco(); pintaPozos(); pintaCam(); pintaReglas(); pintaEq();
+globalThis.soterradas = { tramo, zanja, camara };
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+norma,lugar,metodo,kv_max,profundidad_m,nota,documento,pagina,articulo
+EEQ,Sin tráfico vehicular,ductos,25,0.4,Desde la cara superior del ducto más alto,eeq-parte-a-seccion-a-15-2024-10-18-signed,17,A-15.01.2.2
+EEQ,Tráfico vehicular liviano,ductos,25,0.6,Desde la cara superior del ducto más alto,eeq-parte-a-seccion-a-15-2024-10-18-signed,17,A-15.01.2.2
+EEQ,Tráfico vehicular pesado,ductos,25,1.3,Desde la cara superior del ducto más alto,eeq-parte-a-seccion-a-15-2024-10-18-signed,17,A-15.01.2.2
+MINISTERIO,Sin tráfico vehicular,ductos,,0.4,Si no se alcanza: protección de hormigón armado,up-Manual-de-Construccion-Rev-02-a475,10,1.4
+MINISTERIO,Con tráfico vehicular,ductos,,0.6,Si no se alcanza: protección de hormigón armado,up-Manual-de-Construccion-Rev-02-a475,10,1.4
+NEC,General,cable directamente enterrado,1,0.6,,nfpa-70-2023,,300.5(A)
+NEC,General,tubo no metálico,1,0.45,,nfpa-70-2023,,300.5(A)
+NEC,General,tubo metálico rígido,1,0.15,,nfpa-70-2023,,300.5(A)
+NEC,Bajo calles y estacionamientos,cualquiera,1,0.6,,nfpa-70-2023,,300.5(A)
+NEC,General,cable directamente enterrado,22,0.75,,nfpa-70-2023,,305.15(A)
+NEC,General,tubo no metálico,22,0.45,,nfpa-70-2023,,305.15(A)
+NEC,General,tubo metálico rígido,22,0.15,,nfpa-70-2023,,305.15(A)
+NEC,General,cable directamente enterrado,40,0.9,,nfpa-70-2023,,305.15(A)
+NEC,General,tubo no metálico,40,0.6,,nfpa-70-2023,,305.15(A)
+NEC,General,tubo metálico rígido,40,0.15,,nfpa-70-2023,,305.15(A)

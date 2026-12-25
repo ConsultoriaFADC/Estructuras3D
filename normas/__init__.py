@@ -4,5 +4,5 @@
     db = ni.abrir()
     ni.ficha(db, '3CP')
 """
-from .consulta import (Aviso, abrir, buscar, conductor, demanda, descifrar, despiece, equivalencia, ficha, filas, materiales,  # noqa: F401
-                       poste, requisitos, seleccionar, transformador)
+from .consulta import (Aviso, abrir, buscar, camara, conductor, ducto, demanda, descifrar, despiece, equivalencia, ficha, filas, materiales,  # noqa: F401
+                       poste, pozo, reglas, requisitos, seleccionar, soterrada, transformador, unidad, zanja)

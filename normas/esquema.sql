@@ -96,6 +96,41 @@ CREATE TABLE aisladores_1980 (kv TEXT PRIMARY KEY, pin TEXT, cadena TEXT, docume
 CREATE TABLE distancias_seguridad (sentido TEXT, lugar TEXT, bajo_voltaje_m REAL, medio_voltaje_m REAL, documento TEXT REFERENCES documentos(id), pagina INTEGER);
 CREATE TABLE observaciones (tema TEXT PRIMARY KEY, texto TEXT NOT NULL, documento TEXT REFERENCES documentos(id), pagina INTEGER) WITHOUT ROWID;
 
+-- Redes soterradas. Las filas de la norma NEC llevan artículo en vez de página.
+CREATE TABLE soterradas_unidades (
+  codigo TEXT PRIMARY KEY, codigo_up TEXT, tipo TEXT NOT NULL CHECK (tipo IN ('banco', 'pozo', 'camara')), fuente TEXT NOT NULL,
+  configuracion TEXT NOT NULL,             -- filas x columnas y letra del ducto: 2x3B, (1x2C+2x2B)
+  lugar TEXT, uso TEXT, descripcion TEXT NOT NULL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER,
+  documento_materiales TEXT REFERENCES documentos(id), pagina_materiales INTEGER
+) WITHOUT ROWID;
+-- En los bancos la cantidad es por metro; en pozos y cámaras, por unidad. NULL: depende del diseño.
+CREATE TABLE soterradas_materiales (
+  unidad TEXT NOT NULL REFERENCES soterradas_unidades(codigo), tipo TEXT NOT NULL CHECK (tipo IN ('principal', 'sustitutivo')), referencia TEXT,
+  descripcion TEXT NOT NULL, cantidad REAL, medida TEXT NOT NULL, nota TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER
+);
+CREATE INDEX soterradas_materiales_u ON soterradas_materiales (unidad);
+CREATE TABLE soterradas_ductos (letra TEXT PRIMARY KEY, nominal_mm REAL NOT NULL, uso TEXT, exterior_min_mm REAL, exterior_max_mm REAL, interior_min_mm REAL,
+  documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER) WITHOUT ROWID;
+CREATE TABLE soterradas_conductores_por_ducto (fuente TEXT, instalacion TEXT CHECK (instalacion IN ('canalizacion', 'transicion')), nivel TEXT CHECK (nivel IN ('MV', 'BV', 'AP')),
+  calibre TEXT, conductores INTEGER NOT NULL, ducto_mm REAL NOT NULL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, PRIMARY KEY (fuente, instalacion, nivel, calibre)) WITHOUT ROWID;
+-- diametro_de: 'norma' o 'suma de mínimos' (los cables de 25 kV no traen diámetro exterior).
+CREATE TABLE soterradas_cables (nivel TEXT, material TEXT, calibre TEXT, aislamiento TEXT, kv REAL, diametro_exterior_mm REAL NOT NULL, diametro_de TEXT NOT NULL,
+  corriente_a REAL, condicion TEXT, corriente_ducto_a REAL, codigo_eeq TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, PRIMARY KEY (nivel, material, calibre)) WITHOUT ROWID;
+CREATE TABLE soterradas_profundidad (norma TEXT, lugar TEXT, metodo TEXT, kv_max REAL, profundidad_m REAL NOT NULL, nota TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, articulo TEXT);
+CREATE TABLE soterradas_pozos (fuente TEXT, tipo TEXT, largo_m REAL, ancho_m REAL, profundidad_m REAL, alumbrado INTEGER, bajo_voltaje INTEGER, medio_voltaje INTEGER,
+  aplicacion TEXT, tapa TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, PRIMARY KEY (fuente, tipo)) WITHOUT ROWID;
+CREATE TABLE soterradas_tapas (lugar TEXT PRIMARY KEY, carga_kn REAL NOT NULL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER) WITHOUT ROWID;
+-- Cada medida interior es la suma de sus partes: cm fijos o una medida del equipo.
+CREATE TABLE soterradas_camaras (modelo TEXT, eje TEXT, orden INTEGER, concepto TEXT NOT NULL, cm REAL, equipo TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, PRIMARY KEY (modelo, eje, orden),
+  CHECK ((cm IS NULL) <> (equipo IS NULL))) WITHOUT ROWID;
+CREATE TABLE soterradas_ventilacion (kva_desde REAL, kva_hasta REAL PRIMARY KEY, area_neta_m2 REAL, pozo_largo_m REAL, pozo_ancho_m REAL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER) WITHOUT ROWID;
+CREATE TABLE soterradas_espacio_trabajo (voltios_desde REAL, voltios_hasta REAL, condicion INTEGER, profundidad_m REAL, articulo_nec TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER,
+  PRIMARY KEY (voltios_desde, condicion)) WITHOUT ROWID;
+CREATE TABLE soterradas_malla_tierra (material TEXT, alimentador_mas_de TEXT, alimentador_hasta TEXT, malla_cobre TEXT, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER);
+CREATE TABLE soterradas_equipos (codigo_up TEXT PRIMARY KEY, unidad TEXT NOT NULL, grupo TEXT, descripcion TEXT NOT NULL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER) WITHOUT ROWID;
+CREATE TABLE soterradas_reglas (id INTEGER PRIMARY KEY, tema TEXT NOT NULL, fuente TEXT NOT NULL, texto TEXT NOT NULL, documento TEXT NOT NULL REFERENCES documentos(id), pagina INTEGER, articulo TEXT);
+CREATE TABLE catalogo (tabla TEXT PRIMARY KEY, tema TEXT NOT NULL, descripcion TEXT NOT NULL) WITHOUT ROWID;
+
 -- Texto completo, sin distinguir tildes ni mayúsculas.
 CREATE VIRTUAL TABLE buscador USING fts5 (tipo, clave UNINDEXED, titulo, texto, tokenize = 'unicode61 remove_diacritics 2', prefix = '2 3');
 

@@ -24,7 +24,7 @@ DATOS = Path(__file__).resolve().parent.parent / 'datos'
 
 
 def leer(nombre):
-    with open(DATOS / nombre, encoding='utf-8', newline='') as f:
+    with open(next(DATOS.rglob(nombre)), encoding='utf-8', newline='') as f:
         return list(csv.DictReader(f))
 
 
@@ -156,7 +156,7 @@ def main():
                               parametros=json.dumps(c['par'], separators=(',', ':')) if c['par'] else '',
                               explota_x=c['exp'][0], explota_y=c['exp'][1], explota_z=c['exp'][2]))
     if o.csv:
-        with open(DATOS / 'despiece.csv', 'w', encoding='utf-8', newline='') as f:
+        with open(DATOS / '2-estructuras' / 'despiece.csv', 'w', encoding='utf-8', newline='') as f:
             w = csv.DictWriter(f, filas[0], lineterminator='\n')
             w.writeheader()
             w.writerows(filas)

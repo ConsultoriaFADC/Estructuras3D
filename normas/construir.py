@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construye normas/inecel.db a partir de normas/datos/*.csv. Solo usa la biblioteca estándar.
+"""Construye normas/inecel.db a partir de normas/datos/**/*.csv. Solo usa la biblioteca estándar.
 
     python3 normas/construir.py
 """
@@ -19,7 +19,7 @@ def construir(destino=AQUI / 'inecel.db'):
     try:
         db.executescript((AQUI / 'esquema.sql').read_text(encoding='utf-8'))
         tablas = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'buscador%'")}
-        archivos = {p.stem: p for p in (AQUI / 'datos').glob('*.csv')}
+        archivos = {p.stem: p for p in (AQUI / 'datos').rglob('*.csv')}
         if tablas != set(archivos):
             raise SystemExit(f'esquema.sql y datos/ no coinciden: {sorted(tablas ^ set(archivos))}')
         cuenta = {}
@@ -57,6 +57,10 @@ def indexar(db):
     db.execute(ins + "SELECT 'tensor', codigo, codigo || ' ' || nombre, 'tensor anclaje retenida ' || uso FROM tensores_tipo")
     db.execute(ins + "SELECT 'poste', codigo_eeq, 'Poste de ' || material || ' ' || altura_m || ' m ' || rotura_kg || ' kg', codigo_eeq || ' ' || forma FROM postes")
     db.execute(ins + "SELECT 'conductor', clave, clave || ' ' || calibre, tipo FROM conductores")
+    db.execute(ins + "SELECT 'soterrada', codigo, codigo || ' ' || coalesce(codigo_up, ''), 'red subterránea soterrada ' || CASE tipo WHEN 'banco' THEN 'zanja' WHEN 'pozo' THEN 'pozo de revisión' ELSE 'cámara de transformación' END || ' ' || descripcion || ' ' || coalesce(uso, '') || ' ' || coalesce(lugar, '') FROM soterradas_unidades")
+    db.execute(ins + "SELECT 'equipo soterrado', unidad, unidad || ' ' || codigo_up, 'red subterránea ' || descripcion FROM soterradas_equipos")
+    db.execute(ins + "SELECT 'regla', id, 'Redes soterradas: ' || tema, texto || ' ' || fuente || ' ' || coalesce(articulo, '') FROM soterradas_reglas")
+    db.execute(ins + "SELECT 'cable soterrado', nivel || ' ' || material || ' ' || calibre, material || ' ' || calibre || ' ' || aislamiento, 'red subterránea ' || nivel || ' ' || kv || ' kV ' || codigo_eeq FROM soterradas_cables")
     db.execute(ins + "SELECT 'observación', tema, tema, texto FROM observaciones")
 
 
