@@ -50,4 +50,4 @@ Donde la EEQ, el Ministerio y el NEC no coinciden, está anotado en `observacion
 
 - Tenía 16 DLL de AutoCAD en `Resource/Referencias/2027/inc`. Ya no están entre los archivos actuales, pero **siguen en la historia de git**: borrarlas de ahí obliga a reescribirla y a volver a clonar.
 - La rama `main` no está protegida: cualquiera con permiso de escritura puede cambiarla sin revisión.
-- No hay archivo `LICENSE`: otros no tienen permiso claro para reutilizar el código.
+- `LICENSE` reserva todos los derechos: otros pueden leer el código, pero necesitan permiso para reutilizarlo.
