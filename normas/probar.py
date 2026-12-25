@@ -40,7 +40,7 @@ class Datos(Base):
             nueva.close()
 
     def test_catalogo_completo(self):
-        self.assertEqual(self.uno('SELECT count(*) FROM documentos'), 478)
+        self.assertEqual(self.uno('SELECT count(*) FROM documentos'), 479)
         self.assertEqual(self.uno("SELECT count(*) FROM estructuras WHERE fuente = 'MINISTERIO'"), 49)
         self.assertEqual(self.uno('SELECT count(DISTINCT estructura_id) FROM despiece'), 49)
 
@@ -72,13 +72,67 @@ class Exportacion(Base):
     def test_api_y_explorador_al_dia(self):
         a = exportar.archivos()
         self.assertEqual({k for k, v in a.items() if not (AQUI / k).exists() or (AQUI / k).read_text(encoding='utf-8') != v}, set(), 'ejecute exportar.py')
-        self.assertEqual({str(p.relative_to(AQUI).as_posix()) for p in (AQUI / 'api').rglob('*.json')}, set(a) - {'explorador.html'})
+        self.assertEqual({str(p.relative_to(AQUI).as_posix()) for p in (AQUI / 'api').rglob('*.json')}, set(a) - {'explorador.html', 'soterradas.html'})
         self.assertEqual(len(json.loads(a['api/v1/indice.json'])['estructuras']), 132)
 
     def test_un_dato_no_puede_inyectar_codigo(self):
         """Los datos van dentro de un <script>: ninguno puede cerrarlo."""
-        self.assertEqual(exportar.archivos()['explorador.html'].count('</script>'), 1)
+        a = exportar.archivos()
+        for p in ('explorador.html', 'soterradas.html'):
+            self.assertEqual(a[p].count('</script>'), 1, p)
         self.assertEqual(self.uno("SELECT count(*) FROM documentos WHERE url NOT LIKE 'https://%'"), 0)
+
+
+class Soterradas(Base):
+    def test_catalogo_describe_todas_las_tablas(self):
+        tablas = {p.stem for p in (AQUI / 'datos').rglob('*.csv')}
+        self.assertEqual({r[0] for r in self.db.execute('SELECT tabla FROM catalogo')}, tablas)
+        self.assertEqual(self.uno("SELECT count(*) FROM soterradas_equipos"), 556)
+
+    def test_toda_regla_tiene_pagina_o_articulo(self):
+        for t in ('soterradas_reglas', 'soterradas_profundidad'):
+            self.assertEqual(self.uno(f'SELECT count(*) FROM {t} WHERE pagina IS NULL AND articulo IS NULL'), 0, t)
+
+    def test_el_ancho_coincide_con_la_superficie_del_ministerio(self):
+        """El área de acabado por metro de zanja, en las listas oficiales, es el ancho que da la fórmula."""
+        for c, ancho in (('1x2B', .47), ('1x3B', .63), ('1x4B', .79), ('1x2C', .57)):
+            self.assertAlmostEqual(q.zanja(self.db, c)['ancho_m'], ancho, places=3, msg=c)
+
+    def test_todas_las_unidades_se_pueden_calcular(self):
+        u = self.db.execute("SELECT codigo, configuracion, lugar FROM soterradas_unidades WHERE tipo = 'banco'").fetchall()
+        self.assertEqual(len(u), 26)
+        for codigo, conf, lugar in u:
+            z = q.zanja(self.db, codigo)
+            self.assertEqual((z['configuracion'], z['lugar']), (conf, lugar), codigo)
+            self.assertGreater(z['excavacion_m3'], z['arena_m3'] + z['relleno_y_acabado_m3'] - .02, codigo)
+            self.assertEqual(q.unidad(self.db, codigo)['codigo'], codigo)
+
+    def test_zanja(self):
+        z = q.zanja(self.db, '2x2B', 'calzada', longitud=10)
+        self.assertEqual((z['ancho_m'], z['profundidad_m'], z['sobre_ductos_m']), (.47, 1.67, 1.3))
+        self.assertAlmostEqual(z['excavacion_m3'], .47 * 1.67 * 10, places=2)
+        for mala in ('0x2B', '2x2D', 'EU0-0PC', ''):
+            with self.assertRaises(q.Aviso):
+                q.zanja(self.db, mala)
+
+    def test_tramo(self):
+        r = q.soterrada(self.db, 60, 45, circuitos=2)
+        self.assertEqual((r['cable']['calibre'], r['zanja']['unidad'], r['ductos_libres'], r['pozo']['tipo']), ('4/0', 'EU0-0B1x3B1', 1, 'A'))
+        r = q.soterrada(self.db, 1500, 400, red='primaria', lugar='calzada')
+        self.assertIn(r['pozo']['tipo'], ('C', 'D'))        # A y B no son para medio voltaje
+        self.assertTrue(any('110.74 y 314.71' in x for x in q.soterrada(self.db, 1500, 100, red='primaria')['avisos']))
+        with self.assertRaises(q.Aviso):
+            q.soterrada(self.db, 130, 300)
+
+    def test_camara(self):
+        r = q.camara(self.db, 'nivel-celdas', 500, 150, 100, 90, 190)
+        self.assertEqual((r['ancho_cm'], r['profundidad_cm'], r['alto_cm'], r['ventilacion_m2']), (540, 430, 310, 1.4))
+        with self.assertRaises(q.Aviso):
+            q.camara(self.db, 'subterranea', 500)
+
+    def test_buscar_encuentra_lo_soterrado(self):
+        self.assertTrue({'soterrada', 'regla'} & {x['tipo'] for x in q.buscar(self.db, 'pozo revision')})
+        self.assertEqual(q.unidad(self.db, 'tuv-3p75')['codigo_up'], 'TUV0055')
 
 
 class Consultas(Base):
@@ -166,7 +220,9 @@ class Consultas(Base):
 
     def test_linea_de_comandos(self):
         for a in (['buscar', 'cruceta'], ['ficha', '3VD'], ['ficha', '1PD4'], ['ficha', 'HS'], ['seleccionar', '--vano', '60'], ['materiales', '3CP:2', '1PP3'], ['despiece', '3CD'], ['transformador', '--usuarios', '30'],
-                  ['conductor', '--kva', '20', '--longitud', '80'], ['poste', '--angulo', '30'], ['equivalencia', 'CP2'], ['descifrar', 'SPT-3S100_125R'], ['sql', 'SELECT 1 AS uno']):
+                  ['conductor', '--kva', '20', '--longitud', '80'], ['poste', '--angulo', '30'], ['equivalencia', 'CP2'], ['descifrar', 'SPT-3S100_125R'], ['sql', 'SELECT 1 AS uno'],
+                  ['soterrada', '--kva', '60', '--longitud', '45'], ['zanja', '2x3B', '--longitud', '45'], ['ducto', '4/0'], ['pozo', '--medio-voltaje'], ['unidad', 'EU0-0PC'], ['unidad', 'TUV-3P75'], ['reglas', 'pozos'],
+                  ['camara', 'subterranea', '--ancho', '150', '--profundidad', '100', '--celda-profundidad', '90']):
             for extra in ([], ['--json']):
                 s = io.StringIO()
                 with contextlib.redirect_stdout(s):

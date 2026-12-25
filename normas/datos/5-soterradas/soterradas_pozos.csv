@@ -1,0 +1,11 @@
+fuente,tipo,largo_m,ancho_m,profundidad_m,alumbrado,bajo_voltaje,medio_voltaje,aplicacion,tapa,documento,pagina
+EEQ,A,0.6,0.6,0.75,1,1,0,"Alumbrado, bajo voltaje y acometida en conjuntos habitacionales","Hormigón armado, 70 × 70 cm",eeq-parte-a-seccion-a-15-2024-10-18-signed,23
+EEQ,B,0.9,0.9,0.9,1,1,0,"Alumbrado, bajo voltaje y acometida","Hormigón armado, dos de 100 × 50 cm",eeq-parte-a-seccion-a-15-2024-10-18-signed,23
+EEQ,C,1.2,1.2,1.2,1,1,1,"Medio voltaje, bajo voltaje y alumbrado","Grafito esferoidal, 70 × 70 cm o redonda de 60 cm libres",eeq-parte-a-seccion-a-15-2024-10-18-signed,23
+EEQ,D,1.6,1.2,1.5,1,1,1,"Medio voltaje, bajo voltaje y alumbrado","Grafito esferoidal, 70 × 70 cm o redonda de 60 cm libres",eeq-parte-a-seccion-a-15-2024-10-18-signed,23
+MINISTERIO,A0,0.4,0.4,0.4,1,0,0,Alumbrado público,,up-Manual-de-Construccion-Rev-02-a475,15
+MINISTERIO,A,0.6,0.6,0.75,1,1,0,Alumbrado y bajo voltaje,,up-Manual-de-Construccion-Rev-02-a475,15
+MINISTERIO,B,0.9,0.9,0.9,1,1,0,Alumbrado y bajo voltaje,,up-Manual-de-Construccion-Rev-02-a475,15
+MINISTERIO,C,1.2,1.2,1.2,1,1,1,"Medio voltaje, bajo voltaje y alumbrado",,up-Manual-de-Construccion-Rev-02-a475,15
+MINISTERIO,D,1.6,1.2,1.5,1,1,1,"Medio voltaje, bajo voltaje y alumbrado",,up-Manual-de-Construccion-Rev-02-a475,15
+MINISTERIO,E,2.5,2.0,2.0,1,1,1,"Medio voltaje, bajo voltaje y alumbrado",,up-Manual-de-Construccion-Rev-02-a475,15

@@ -1,0 +1,55 @@
+modelo,eje,orden,concepto,cm,equipo,documento,pagina
+nivel-barrajes,profundidad,1,"Espacio de trabajo del transformador, medio voltaje",150,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,profundidad,2,Canal de aceite posterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,profundidad,3,Transformador,,transformador_profundidad,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,profundidad,4,Canal de aceite anterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,profundidad,5,"Espacio de trabajo del transformador, bajo voltaje",100,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,profundidad,6,Apertura de la puerta,40,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,1,Apoyo para la tapa del canal de medio voltaje,5,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,2,Canal de medio voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,3,Muro entre canales,15,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,4,Canal de aceite izquierdo,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,5,Transformador,,transformador_ancho,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,6,Canal de aceite derecho,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,7,Espacio de trabajo de los barrajes,150,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,ancho,8,Canal de medio voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,alto,1,Canal de medio y bajo voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,alto,2,"Espacio de trabajo, medio voltaje",200,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-barrajes,alto,3,Resto para ventilación,40,,eeq-parte-a-seccion-a-15-2024-10-18-signed,74
+nivel-celdas,profundidad,1,"Espacio de trabajo del transformador, medio voltaje",150,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,profundidad,2,Canal de aceite posterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,profundidad,3,Transformador,,transformador_profundidad,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,profundidad,4,Canal de aceite anterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,profundidad,5,"Espacio de trabajo, bajo voltaje",100,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,profundidad,6,Apertura de la puerta,40,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,1,Apoyo para la tapa del canal de medio voltaje,5,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,2,Canal de medio voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,3,Muro entre canales,15,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,4,Canal de aceite izquierdo,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,5,Transformador,,transformador_ancho,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,6,Canal de aceite derecho,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,7,"Espacio de trabajo de las celdas, medio voltaje",150,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,8,Celdas,,celda_profundidad,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,ancho,9,Entre las celdas y la pared,30,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,alto,1,Canal de medio y bajo voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,alto,2,Celdas,,celda_alto,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+nivel-celdas,alto,3,De las celdas al techo,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,78
+subterranea,profundidad,1,De la pared al canal de aceite,15,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,2,Canal de aceite posterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,3,Transformador,,transformador_ancho,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,4,Canal de aceite anterior,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,5,"Espacio de trabajo del transformador, bajo voltaje",100,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,6,Tablero de bajo voltaje,100,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,7,Apertura del tablero,30,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,8,Canal de bajo voltaje,40,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,profundidad,9,Del canal a la pared,15,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,1,De la pared al canal de aceite,15,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,2,Canal de aceite izquierdo,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,3,Transformador,,transformador_profundidad,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,4,Canal de aceite derecho,20,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,5,"Espacio de trabajo del transformador, medio voltaje",150,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,6,Celdas,,celda_profundidad,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,ancho,7,Entre las celdas y la pared,30,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,alto,1,Canal de medio y bajo voltaje,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,alto,2,Celdas o espacio de trabajo (el mayor),200,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82
+subterranea,alto,3,De las celdas al techo,60,,eeq-parte-a-seccion-a-15-2024-10-18-signed,82

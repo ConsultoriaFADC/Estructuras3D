@@ -1,0 +1,557 @@
+codigo_up,unidad,grupo,descripcion,documento,pagina
+TUV0001,TUV-1M10,transformador,Transformador 22kV 1F conv. frente muerto 10 kVA,up-Codificacion-a9d3,3
+TUV0002,TUV-1M15,transformador,Transformador 22kV 1F conv. frente muerto 15 kVA,up-Codificacion-a9d3,3
+TUV0003,TUV-1M25,transformador,Transformador 22kV 1F conv. frente muerto 25 kVA,up-Codificacion-a9d3,3
+TUV0004,TUV-1M37.5,transformador,Transformador 22kV 1F conv. frente muerto 37.5 kVA,up-Codificacion-a9d3,3
+TUV0005,TUV-1M50,transformador,Transformador 22kV 1F conv. frente muerto 50 kVA,up-Codificacion-a9d3,3
+TUV0006,TUV-1M75,transformador,Transformador 22kV 1F conv. frente muerto 75 kVA,up-Codificacion-a9d3,3
+TUV0007,TUV-1S10,transformador,Transformador 22kV 1F sumerg. 10 kVA,up-Codificacion-a9d3,3
+TUV0008,TUV-1S15,transformador,Transformador 22kV 1F sumerg. 15 kVA,up-Codificacion-a9d3,3
+TUV0009,TUV-1S25,transformador,Transformador 22kV 1F sumerg. 25 kVA,up-Codificacion-a9d3,3
+TUV0010,TUV-1S37.5,transformador,Transformador 22kV 1F sumerg. 37.5 kVA,up-Codificacion-a9d3,3
+TUV0011,TUV-1S50,transformador,Transformador 22kV 1F sumerg. 50 kVA,up-Codificacion-a9d3,3
+TUV0012,TUV-1S75,transformador,Transformador 22kV 1F sumerg. 75 kVA,up-Codificacion-a9d3,3
+TUV0013,TUV-1P10,transformador,Transformador 22kV 1F pedestal 10 kVA,up-Codificacion-a9d3,3
+TUV0014,TUV-1P15,transformador,Transformador 22kV 1F pedestal 15 kVA,up-Codificacion-a9d3,3
+TUV0015,TUV-1P25,transformador,Transformador 22kV 1F pedestal 25 kVA,up-Codificacion-a9d3,3
+TUV0016,TUV-1P37.5,transformador,Transformador 22kV 1F pedestal 37.5 kVA,up-Codificacion-a9d3,3
+TUV0017,TUV-1P50,transformador,Transformador 22kV 1F pedestal 50 kVA,up-Codificacion-a9d3,3
+TUV0018,TUV-1P75,transformador,Transformador 22kV 1F pedestal 75 kVA,up-Codificacion-a9d3,3
+TUV0019,TUV-1P100,transformador,Transformador 22kV 1F pedestal 100 kVA,up-Codificacion-a9d3,3
+TUV0020,TUV-3M15,transformador,Transformador 22kV 3F conv. frente muerto 15 kVA,up-Codificacion-a9d3,3
+TUV0021,TUV-3M30,transformador,Transformador 22kV 3F conv. frente muerto 30 kVA,up-Codificacion-a9d3,3
+TUV0022,TUV-3M45,transformador,Transformador 22kV 3F conv. frente muerto 45 kVA,up-Codificacion-a9d3,3
+TUV0023,TUV-3M50,transformador,Transformador 22kV 3F conv. frente muerto 50 kVA,up-Codificacion-a9d3,3
+TUV0024,TUV-3M60,transformador,Transformador 22kV 3F conv. frente muerto 60 kVA,up-Codificacion-a9d3,3
+TUV0025,TUV-3M75,transformador,Transformador 22kV 3F conv. frente muerto 75 kVA,up-Codificacion-a9d3,3
+TUV0026,TUV-3M90,transformador,Transformador 22kV 3F conv. frente muerto 90 kVA,up-Codificacion-a9d3,3
+TUV0027,TUV-3M100,transformador,Transformador 22kV 3F conv. frente muerto 100 kVA,up-Codificacion-a9d3,3
+TUV0028,TUV-3M112.5,transformador,Transformador 22kV 3F conv. frente muerto 112.5 kVA,up-Codificacion-a9d3,3
+TUV0029,TUV-3M150,transformador,Transformador 22kV 3F conv. frente muerto 150 kVA,up-Codificacion-a9d3,3
+TUV0030,TUV-3M200,transformador,Transformador 22kV 3F conv. frente muerto 200 kVA,up-Codificacion-a9d3,3
+TUV0031,TUV-3M250,transformador,Transformador 22kV 3F conv. frente muerto 250 kVA,up-Codificacion-a9d3,3
+TUV0032,TUV-3M300,transformador,Transformador 22kV 3F conv. frente muerto 300 kVA,up-Codificacion-a9d3,3
+TUV0033,TUV-3M400,transformador,Transformador 22kV 3F conv. frente muerto 400 kVA,up-Codificacion-a9d3,3
+TUV0034,TUV-3M500,transformador,Transformador 22kV 3F conv. frente muerto 500 kVA,up-Codificacion-a9d3,3
+TUV0035,TUV-3S15,transformador,Transformador 22kV 3F sumerg. 15 kVA,up-Codificacion-a9d3,3
+TUV0036,TUV-3S30,transformador,Transformador 22kV 3F sumerg. 30 kVA,up-Codificacion-a9d3,3
+TUV0037,TUV-3S45,transformador,Transformador 22kV 3F sumerg. 45 kVA,up-Codificacion-a9d3,3
+TUV0038,TUV-3S50,transformador,Transformador 22kV 3F sumerg. 50 kVA,up-Codificacion-a9d3,3
+TUV0039,TUV-3S60,transformador,Transformador 22kV 3F sumerg. 60 kVA,up-Codificacion-a9d3,3
+TUV0040,TUV-3S75,transformador,Transformador 22kV 3F sumerg. 75 kVA,up-Codificacion-a9d3,3
+TUV0041,TUV-3S90,transformador,Transformador 22kV 3F sumerg. 90 kVA,up-Codificacion-a9d3,3
+TUV0042,TUV-3S100,transformador,Transformador 22kV 3F sumerg. 100 kVA,up-Codificacion-a9d3,3
+TUV0043,TUV-3S112.5,transformador,Transformador 22kV 3F sumerg. 112.5 kVA,up-Codificacion-a9d3,4
+TUV0044,TUV-3S150,transformador,Transformador 22kV 3F sumerg. 150 kVA,up-Codificacion-a9d3,4
+TUV0045,TUV-3S200,transformador,Transformador 22kV 3F sumerg. 200 kVA,up-Codificacion-a9d3,4
+TUV0046,TUV-3S250,transformador,Transformador 22kV 3F sumerg. 250 kVA,up-Codificacion-a9d3,4
+TUV0047,TUV-3S300,transformador,Transformador 22kV 3F sumerg. 300 kVA,up-Codificacion-a9d3,4
+TUV0048,TUV-3S400,transformador,Transformador 22kV 3F sumerg. 400 kVA,up-Codificacion-a9d3,4
+TUV0049,TUV-3S500,transformador,Transformador 22kV 3F sumerg. 500 kVA,up-Codificacion-a9d3,4
+TUV0050,TUV-3P10,transformador,Transformador 22kV 3F pedestal 10 kVA,up-Codificacion-a9d3,4
+TUV0051,TUV-3P15,transformador,Transformador 22kV 3F pedestal 15 kVA,up-Codificacion-a9d3,4
+TUV0052,TUV-3P25,transformador,Transformador 22kV 3F pedestal 25 kVA,up-Codificacion-a9d3,4
+TUV0053,TUV-3P37.5,transformador,Transformador 22kV 3F pedestal 37.5 kVA,up-Codificacion-a9d3,4
+TUV0054,TUV-3P50,transformador,Transformador 22kV 3F pedestal 50 kVA,up-Codificacion-a9d3,4
+TUV0055,TUV-3P75,transformador,Transformador 22kV 3F pedestal 75 kVA,up-Codificacion-a9d3,4
+TUV0056,TUV-3P100,transformador,Transformador 22kV 3F pedestal 100 kVA,up-Codificacion-a9d3,4
+TUV0057,TUV-3P150,transformador,Transformador 22kV 3F pedestal 150 kVA,up-Codificacion-a9d3,4
+TUV0058,TUV-3D15,transformador,Transformador 22kV 3F seco 15 kVA,up-Codificacion-a9d3,4
+TUV0059,TUV-3D25,transformador,Transformador 22kV 3F seco 25 kVA,up-Codificacion-a9d3,4
+TUV0060,TUV-3D37.5,transformador,Transformador 22kV 3F seco 37.5 kVA,up-Codificacion-a9d3,4
+TUV0061,TUV-3D50,transformador,Transformador 22kV 3F seco 50 kVA,up-Codificacion-a9d3,4
+TUV0062,TUV-3D75,transformador,Transformador 22kV 3F seco 75 kVA,up-Codificacion-a9d3,4
+TUV0063,TUV-3D100,transformador,Transformador 22kV 3F seco 100 kVA,up-Codificacion-a9d3,4
+TUV0064,TUV-3D150,transformador,Transformador 22kV 3F seco 150 kVA,up-Codificacion-a9d3,4
+TUV0065,TUV-3D200,transformador,Transformador 22kV 3F seco 200 kVA,up-Codificacion-a9d3,4
+TUV0066,TUV-3D250,transformador,Transformador 22kV 3F seco 250 kVA,up-Codificacion-a9d3,4
+TUV0067,TUV-3D300,transformador,Transformador 22kV 3F seco 300 kVA,up-Codificacion-a9d3,4
+TUV0068,TUV-3D400,transformador,Transformador 22kV 3F seco 400 kVA,up-Codificacion-a9d3,4
+TUV0069,TUV-3D500,transformador,Transformador 22kV 3F seco 500 kVA,up-Codificacion-a9d3,4
+TUT0001,TUT-1M10,transformador,Transformador 13kV 1F conv. frente muerto 10 kVA,up-Codificacion-a9d3,5
+TUT0002,TUT-1M15,transformador,Transformador 13kV 1F conv. frente muerto 15 kVA,up-Codificacion-a9d3,5
+TUT0003,TUT-1M25,transformador,Transformador 13kV 1F conv. frente muerto 25 kVA,up-Codificacion-a9d3,5
+TUT0004,TUT-1M37.5,transformador,Transformador 13kV 1F conv. frente muerto 37.5 kVA,up-Codificacion-a9d3,5
+TUT0005,TUT-1M50,transformador,Transformador 13kV 1F conv. frente muerto 50 kVA,up-Codificacion-a9d3,5
+TUT0006,TUT-1M75,transformador,Transformador 13kV 1F conv. frente muerto 75 kVA,up-Codificacion-a9d3,5
+TUT0007,TUT-1S10,transformador,Transformador 13kV 1F sumerg. 10 kVA,up-Codificacion-a9d3,5
+TUT0008,TUT-1S15,transformador,Transformador 13kV 1F sumerg. 15 kVA,up-Codificacion-a9d3,5
+TUT0009,TUT-1S25,transformador,Transformador 13kV 1F sumerg. 25 kVA,up-Codificacion-a9d3,5
+TUT0010,TUT-1S37.5,transformador,Transformador 13kV 1F sumerg. 37.5 kVA,up-Codificacion-a9d3,5
+TUT0011,TUT-1S50,transformador,Transformador 13kV 1F sumerg. 50 kVA,up-Codificacion-a9d3,5
+TUT0012,TUT-1S75,transformador,Transformador 13kV 1F sumerg. 75 kVA,up-Codificacion-a9d3,5
+TUT0013,TUT-1P10,transformador,Transformador 13kV 1F pedestal 10 kVA,up-Codificacion-a9d3,5
+TUT0014,TUT-1P15,transformador,Transformador 13kV 1F pedestal 15 kVA,up-Codificacion-a9d3,5
+TUT0015,TUT-1P25,transformador,Transformador 13kV 1F pedestal 25 kVA,up-Codificacion-a9d3,5
+TUT0016,TUT-1P37.5,transformador,Transformador 13kV 1F pedestal 37.5 kVA,up-Codificacion-a9d3,5
+TUT0017,TUT-1P50,transformador,Transformador 13kV 1F pedestal 50 kVA,up-Codificacion-a9d3,5
+TUT0018,TUT-1P75,transformador,Transformador 13kV 1F pedestal 75 kVA,up-Codificacion-a9d3,5
+TUT0019,TUT-1P100,transformador,Transformador 13kV 1F pedestal 100 kVA,up-Codificacion-a9d3,5
+TUT0020,TUT-1P112.5,transformador,Transformador 13kV 1F pedestal 112.5 kVA,up-Codificacion-a9d3,5
+TUT0021,TUT-1P150,transformador,Transformador 13kV 1F pedestal 150 kVA,up-Codificacion-a9d3,5
+TUT0022,TUT-1P167,transformador,Transformador 13kV 1F pedestal 167 kVA,up-Codificacion-a9d3,5
+TUT0023,TUT-1P300,transformador,Transformador 13kV 1F pedestal 300 kVA,up-Codificacion-a9d3,5
+TUT0024,TUT-3M15,transformador,Transformador 13kV 3F conv. frente muerto 15 kVA,up-Codificacion-a9d3,5
+TUT0025,TUT-3M30,transformador,Transformador 13kV 3F conv. frente muerto 30 kVA,up-Codificacion-a9d3,5
+TUT0026,TUT-3M45,transformador,Transformador 13kV 3F conv. frente muerto 45 kVA,up-Codificacion-a9d3,5
+TUT0027,TUT-3M50,transformador,Transformador 13kV 3F conv. frente muerto 50 kVA,up-Codificacion-a9d3,5
+TUT0028,TUT-3M60,transformador,Transformador 13kV 3F conv. frente muerto 60 kVA,up-Codificacion-a9d3,5
+TUT0029,TUT-3M75,transformador,Transformador 13kV 3F conv. frente muerto 75 kVA,up-Codificacion-a9d3,5
+TUT0030,TUT-3M90,transformador,Transformador 13kV 3F conv. frente muerto 90 kVA,up-Codificacion-a9d3,5
+TUT0031,TUT-3M100,transformador,Transformador 13kV 3F conv. frente muerto 100 kVA,up-Codificacion-a9d3,5
+TUT0032,TUT-3M112.5,transformador,Transformador 13kV 3F conv. frente muerto 112.5 kVA,up-Codificacion-a9d3,5
+TUT0033,TUT-3M150,transformador,Transformador 13kV 3F conv. frente muerto 150 kVA,up-Codificacion-a9d3,5
+TUT0034,TUT-3M200,transformador,Transformador 13kV 3F conv. frente muerto 200 kVA,up-Codificacion-a9d3,5
+TUT0035,TUT-3M250,transformador,Transformador 13kV 3F conv. frente muerto 250 kVA,up-Codificacion-a9d3,5
+TUT0036,TUT-3M300,transformador,Transformador 13kV 3F conv. frente muerto 300 kVA,up-Codificacion-a9d3,5
+TUT0037,TUT-3M400,transformador,Transformador 13kV 3F conv. frente muerto 400 kVA,up-Codificacion-a9d3,5
+TUT0038,TUT-3M500,transformador,Transformador 13kV 3F conv. frente muerto 500 kVA,up-Codificacion-a9d3,5
+TUT0039,TUT-3S15,transformador,Transformador 13kV 3F sumerg. 15 kVA,up-Codificacion-a9d3,5
+TUT0040,TUT-3S30,transformador,Transformador 13kV 3F sumerg. 30 kVA,up-Codificacion-a9d3,5
+TUT0041,TUT-3S45,transformador,Transformador 13kV 3F sumerg. 45 kVA,up-Codificacion-a9d3,5
+TUT0042,TUT-3S50,transformador,Transformador 13kV 3F sumerg. 50 kVA,up-Codificacion-a9d3,5
+TUT0043,TUT-3S60,transformador,Transformador 13kV 3F sumerg. 60 kVA,up-Codificacion-a9d3,6
+TUT0044,TUT-3S75,transformador,Transformador 13kV 3F sumerg. 75 kVA,up-Codificacion-a9d3,6
+TUT0045,TUT-3S90,transformador,Transformador 13kV 3F sumerg. 90 kVA,up-Codificacion-a9d3,6
+TUT0046,TUT-3S100,transformador,Transformador 13kV 3F sumerg. 100 kVA,up-Codificacion-a9d3,6
+TUT0047,TUT-3S112.5,transformador,Transformador 13kV 3F sumerg. 112.5 kVA,up-Codificacion-a9d3,6
+TUT0048,TUT-3S150,transformador,Transformador 13kV 3F sumerg. 150 kVA,up-Codificacion-a9d3,6
+TUT0049,TUT-3S200,transformador,Transformador 13kV 3F sumerg. 200 kVA,up-Codificacion-a9d3,6
+TUT0050,TUT-3S250,transformador,Transformador 13kV 3F sumerg. 250 kVA,up-Codificacion-a9d3,6
+TUT0051,TUT-3S300,transformador,Transformador 13kV 3F sumerg. 300 kVA,up-Codificacion-a9d3,6
+TUT0052,TUT-3S400,transformador,Transformador 13kV 3F sumerg. 400 kVA,up-Codificacion-a9d3,6
+TUT0053,TUT-3S500,transformador,Transformador 13kV 3F sumerg. 500 kVA,up-Codificacion-a9d3,6
+TUT0054,TUT-3P10,transformador,Transformador 13kV 3F pedestal 10 kVA,up-Codificacion-a9d3,6
+TUT0055,TUT-3P15,transformador,Transformador 13kV 3F pedestal 15 kVA,up-Codificacion-a9d3,6
+TUT0056,TUT-3P25,transformador,Transformador 13kV 3F pedestal 25 kVA,up-Codificacion-a9d3,6
+TUT0057,TUT-3P37.5,transformador,Transformador 13kV 3F pedestal 37.5 kVA,up-Codificacion-a9d3,6
+TUT0058,TUT-3P50,transformador,Transformador 13kV 3F pedestal 50 kVA,up-Codificacion-a9d3,6
+TUT0059,TUT-3P75,transformador,Transformador 13kV 3F pedestal 75 kVA,up-Codificacion-a9d3,6
+TUT0060,TUT-3P100,transformador,Transformador 13kV 3F pedestal 100 kVA,up-Codificacion-a9d3,6
+TUT0061,TUT-3P150,transformador,Transformador 13kV 3F pedestal 150 kVA,up-Codificacion-a9d3,6
+TUT0062,TUT-3D15,transformador,Transformador 13kV 3F seco 15 kVA,up-Codificacion-a9d3,6
+TUT0063,TUT-3D25,transformador,Transformador 13kV 3F seco 25 kVA,up-Codificacion-a9d3,6
+TUT0064,TUT-3D37.5,transformador,Transformador 13kV 3F seco 37.5 kVA,up-Codificacion-a9d3,6
+TUT0065,TUT-3D50,transformador,Transformador 13kV 3F seco 50 kVA,up-Codificacion-a9d3,6
+TUT0066,TUT-3D75,transformador,Transformador 13kV 3F seco 75 kVA,up-Codificacion-a9d3,6
+TUT0067,TUT-3D100,transformador,Transformador 13kV 3F seco 100 kVA,up-Codificacion-a9d3,6
+TUT0068,TUT-3D150,transformador,Transformador 13kV 3F seco 150 kVA,up-Codificacion-a9d3,6
+TUT0069,TUT-3D200,transformador,Transformador 13kV 3F seco 200 kVA,up-Codificacion-a9d3,6
+TUT0070,TUT-3D250,transformador,Transformador 13kV 3F seco 250 kVA,up-Codificacion-a9d3,6
+TUT0071,TUT-3D300,transformador,Transformador 13kV 3F seco 300 kVA,up-Codificacion-a9d3,6
+TUT0072,TUT-3D400,transformador,Transformador 13kV 3F seco 400 kVA,up-Codificacion-a9d3,6
+TUT0073,TUT-3D500,transformador,Transformador 13kV 3F seco 500 kVA,up-Codificacion-a9d3,6
+TUT0074,TUT-3V20,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 20 kVA,up-Codificacion-a9d3,6
+TUT0075,TUT-3V25,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 25 kVA,up-Codificacion-a9d3,6
+TUT0076,TUT-3V30,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 30 kVA,up-Codificacion-a9d3,6
+TUT0077,TUT-3V35,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 35 kVA,up-Codificacion-a9d3,6
+TUT0078,TUT-3V47.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 47.5 kVA,up-Codificacion-a9d3,6
+TUT0079,TUT-3V50,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 50 kVA,up-Codificacion-a9d3,6
+TUT0080,TUT-3V52.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 52.5 kVA,up-Codificacion-a9d3,6
+TUT0081,TUT-3V60,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 60 kVA,up-Codificacion-a9d3,6
+TUT0082,TUT-3V62.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 62.5 kVA,up-Codificacion-a9d3,6
+TUT0083,TUT-3V65,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 65 kVA,up-Codificacion-a9d3,6
+TUT0084,TUT-3V75,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 75 kVA,up-Codificacion-a9d3,6
+TUT0085,TUT-3V85,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 85 kVA,up-Codificacion-a9d3,7
+TUT0086,TUT-3V87.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 87.5 kVA,up-Codificacion-a9d3,7
+TUT0087,TUT-3V90,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 90 kVA,up-Codificacion-a9d3,7
+TUT0088,TUT-3V100,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 100 kVA,up-Codificacion-a9d3,7
+TUT0089,TUT-3V112.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 112.5 kVA,up-Codificacion-a9d3,7
+TUT0090,TUT-3V115,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 115 kVA,up-Codificacion-a9d3,7
+TUT0091,TUT-3V125,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 125 kVA,up-Codificacion-a9d3,7
+TUT0092,TUT-3V137.5,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 137.5 kVA,up-Codificacion-a9d3,7
+TUT0093,TUT-3V150,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 150 kVA,up-Codificacion-a9d3,7
+TUT0094,TUT-3V175,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 175 kVA,up-Codificacion-a9d3,7
+TUT0095,TUT-3V182,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 182 kVA,up-Codificacion-a9d3,7
+TUT0096,TUT-3V192,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 192 kVA,up-Codificacion-a9d3,7
+TUT0097,TUT-3V200,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 200 kVA,up-Codificacion-a9d3,7
+TUT0098,TUT-3V242,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 242 kVA,up-Codificacion-a9d3,7
+TUT0099,TUT-3V267,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 267 kVA,up-Codificacion-a9d3,7
+TUT0100,TUT-3V300,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 300 kVA,up-Codificacion-a9d3,7
+TUT0101,TUT-3V334,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 334 kVA,up-Codificacion-a9d3,7
+TUT0102,TUT-3V350,transformador,Banco de 2 transformadores 13 kV 1F convenc. Frente muerto 350 kVA,up-Codificacion-a9d3,7
+TUT0103,TUT-3I30,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 30 kVA,up-Codificacion-a9d3,7
+TUT0104,TUT-3I35,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 35 kVA,up-Codificacion-a9d3,7
+TUT0105,TUT-3I45,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 45 kVA,up-Codificacion-a9d3,7
+TUT0106,TUT-3I50,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 50 kVA,up-Codificacion-a9d3,7
+TUT0107,TUT-3I55,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 55 kVA,up-Codificacion-a9d3,7
+TUT0108,TUT-3I65,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 65 kVA,up-Codificacion-a9d3,7
+TUT0109,TUT-3I67,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 67.5 kVA,up-Codificacion-a9d3,7
+TUT0110,TUT-3I75,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 75 kVA,up-Codificacion-a9d3,7
+TUT0111,TUT-3I87.5,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 87.5 kVA,up-Codificacion-a9d3,7
+TUT0112,TUT-3I100,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 100 kVA,up-Codificacion-a9d3,7
+TUT0113,TUT-3I112.5,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 112.5 kVA,up-Codificacion-a9d3,7
+TUT0114,TUT-3I115,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 115 kVA,up-Codificacion-a9d3,7
+TUT0115,TUT-3I125,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 125 kVA,up-Codificacion-a9d3,7
+TUT0116,TUT-3I137.5,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 137.5 kVA,up-Codificacion-a9d3,7
+TUT0117,TUT-3I150,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 150 kVA,up-Codificacion-a9d3,7
+TUT0118,TUT-3I160,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 160 kVA,up-Codificacion-a9d3,7
+TUT0119,TUT-3I162.5,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 162.5 kVA,up-Codificacion-a9d3,7
+TUT0120,TUT-3I175,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 175 kVA,up-Codificacion-a9d3,7
+TUT0121,TUT-3I200,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 200 kVA,up-Codificacion-a9d3,7
+TUT0122,TUT-3I217,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 217 kVA,up-Codificacion-a9d3,7
+TUT0123,TUT-3I225,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 225 kVA,up-Codificacion-a9d3,7
+TUT0124,TUT-3I250,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 250 kVA,up-Codificacion-a9d3,7
+TUT0125,TUT-3I267,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 267 kVA,up-Codificacion-a9d3,7
+TUT0126,TUT-3I275,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 275 kVA,up-Codificacion-a9d3,7
+TUT0127,TUT-3I292,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 292 kVA,up-Codificacion-a9d3,8
+TUT0128,TUT-3I300,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 300 kVA,up-Codificacion-a9d3,8
+TUT0129,TUT-3I317,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 317 kVA,up-Codificacion-a9d3,8
+TUT0130,TUT-3I318,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 318 kVA,up-Codificacion-a9d3,8
+TUT0131,TUT-3I367,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 367 kVA,up-Codificacion-a9d3,8
+TUT0132,TUT-3I375,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 375 kVA,up-Codificacion-a9d3,8
+TUT0133,TUT-3I384,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 384 kVA,up-Codificacion-a9d3,8
+TUT0134,TUT-3I400,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 400 kVA,up-Codificacion-a9d3,8
+TUT0135,TUT-3I434,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 434 kVA,up-Codificacion-a9d3,8
+TUT0136,TUT-3I450,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 450 kVA,up-Codificacion-a9d3,8
+TUT0137,TUT-3I471,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 471 kVA,up-Codificacion-a9d3,8
+TUT0138,TUT-3I500,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 500 kVA,up-Codificacion-a9d3,8
+TUT0139,TUT-3I501,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 501 kVA,up-Codificacion-a9d3,8
+TUT0140,TUT-3I550,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 550 kVA,up-Codificacion-a9d3,8
+TUT0141,TUT-3I584,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 584 kVA,up-Codificacion-a9d3,8
+TUT0142,TUT-3I600,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 600 kVA,up-Codificacion-a9d3,8
+TUT0143,TUT-3I667,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 667 kVA,up-Codificacion-a9d3,8
+TUT0144,TUT-3750,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 750 kVA,up-Codificacion-a9d3,8
+TUT0145,TUT-3I833,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 833 kVA,up-Codificacion-a9d3,8
+TUT0146,TUT-3I990,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 990 kVA,up-Codificacion-a9d3,8
+TUT0147,TUT-3I999,transformador,Banco de 3 transformadores 13 kV 1F convenc. Frente muerto 999 kVA,up-Codificacion-a9d3,8
+TUS0001,TUS-3M15,transformador,Transformador 6kV 3F conv. frente muerto 15 kVA,up-Codificacion-a9d3,9
+TUS0002,TUS-3M30,transformador,Transformador 6kV 3F conv. frente muerto 30 kVA,up-Codificacion-a9d3,9
+TUS0003,TUS-3M45,transformador,Transformador 6kV 3F conv. frente muerto 45 kVA,up-Codificacion-a9d3,9
+TUS0004,TUS-3M50,transformador,Transformador 6kV 3F conv. frente muerto 50 kVA,up-Codificacion-a9d3,9
+TUS0005,TUS-3M60,transformador,Transformador 6kV 3F conv. frente muerto 60 kVA,up-Codificacion-a9d3,9
+TUS0006,TUS-3M75,transformador,Transformador 6kV 3F conv. frente muerto 75 kVA,up-Codificacion-a9d3,9
+TUS0007,TUS-3M90,transformador,Transformador 6kV 3F conv. frente muerto 90 kVA,up-Codificacion-a9d3,9
+TUS0008,TUS-3M100,transformador,Transformador 6kV 3F conv. frente muerto 100 kVA,up-Codificacion-a9d3,9
+TUS0009,TUS-3M112.5,transformador,Transformador 6kV 3F conv. frente muerto 112.5 kVA,up-Codificacion-a9d3,9
+TUS0010,TUS-3M150,transformador,Transformador 6kV 3F conv. frente muerto 150 kVA,up-Codificacion-a9d3,9
+TUS0011,TUS-3M200,transformador,Transformador 6kV 3F conv. frente muerto 200 kVA,up-Codificacion-a9d3,9
+TUS0012,TUS-3M250,transformador,Transformador 6kV 3F conv. frente muerto 250 kVA,up-Codificacion-a9d3,9
+TUS0013,TUS-3M300,transformador,Transformador 6kV 3F conv. frente muerto 300 kVA,up-Codificacion-a9d3,9
+TUS0014,TUS-3M400,transformador,Transformador 6kV 3F conv. frente muerto 400 kVA,up-Codificacion-a9d3,9
+TUS0015,TUS-3M500,transformador,Transformador 6kV 3F conv. frente muerto 500 kVA,up-Codificacion-a9d3,9
+TUS0016,TUS-3S15,transformador,Transformador 6kV 3F sumerg. 15 kVA,up-Codificacion-a9d3,9
+TUS0017,TUS-3S30,transformador,Transformador 6kV 3F sumerg. 30 kVA,up-Codificacion-a9d3,9
+TUS0018,TUS-3S45,transformador,Transformador 6kV 3F sumerg. 45 kVA,up-Codificacion-a9d3,9
+TUS0019,TUS-3S50,transformador,Transformador 6kV 3F sumerg. 50 kVA,up-Codificacion-a9d3,9
+TUS0020,TUS-3S60,transformador,Transformador 6kV 3F sumerg. 60 kVA,up-Codificacion-a9d3,9
+TUS0021,TUS-3S75,transformador,Transformador 6kV 3F sumerg. 75 kVA,up-Codificacion-a9d3,9
+TUS0022,TUS-3S90,transformador,Transformador 6kV 3F sumerg. 90 kVA,up-Codificacion-a9d3,9
+TUS0023,TUS-3S100,transformador,Transformador 6kV 3F sumerg. 100 kVA,up-Codificacion-a9d3,9
+TUS0024,TUS-3S112.5,transformador,Transformador 6kV 3F sumerg. 112.5 kVA,up-Codificacion-a9d3,9
+TUS0025,TUS-3S150,transformador,Transformador 6kV 3F sumerg. 150 kVA,up-Codificacion-a9d3,9
+TUS0026,TUS-3S200,transformador,Transformador 6kV 3F sumerg. 200 kVA,up-Codificacion-a9d3,9
+TUS0027,TUS-3S250,transformador,Transformador 6kV 3F sumerg. 250 kVA,up-Codificacion-a9d3,9
+TUS0028,TUS-3S300,transformador,Transformador 6kV 3F sumerg. 300 kVA,up-Codificacion-a9d3,9
+TUS0029,TUS-3S400,transformador,Transformador 6kV 3F sumerg. 400 kVA,up-Codificacion-a9d3,9
+TUS0030,TUS-3S500,transformador,Transformador 6kV 3F sumerg. 500 kVA,up-Codificacion-a9d3,9
+TUS0031,TUS-3P10,transformador,Transformador 6kV 3F pedestal 10 kVA,up-Codificacion-a9d3,9
+TUS0032,TUS-3P15,transformador,Transformador 6kV 3F pedestal 15 kVA,up-Codificacion-a9d3,9
+TUS0033,TUS-3P25,transformador,Transformador 6kV 3F pedestal 25 kVA,up-Codificacion-a9d3,9
+TUS0034,TUS-3P37.5,transformador,Transformador 6kV 3F pedestal 37.5 kVA,up-Codificacion-a9d3,9
+TUS0035,TUS-3P50,transformador,Transformador 6kV 3F pedestal 50 kVA,up-Codificacion-a9d3,9
+TUS0036,TUS-3P75,transformador,Transformador 6kV 3F pedestal 75 kVA,up-Codificacion-a9d3,9
+TUS0037,TUS-3P100,transformador,Transformador 6kV 3F pedestal 100 kVA,up-Codificacion-a9d3,9
+TUS0038,TUS-3P150,transformador,Transformador 6kV 3F pedestal 150 kVA,up-Codificacion-a9d3,9
+TUS0039,TUS-3D15,transformador,Transformador 6kV 3F seco 15 kVA,up-Codificacion-a9d3,9
+TUS0040,TUS-3D25,transformador,Transformador 6kV 3F seco 25 kVA,up-Codificacion-a9d3,9
+TUS0041,TUS-3D37.5,transformador,Transformador 6kV 3F seco 37.5 kVA,up-Codificacion-a9d3,9
+TUS0042,TUS-3D50,transformador,Transformador 6kV 3F seco 50 kVA,up-Codificacion-a9d3,9
+TUS0043,TUS-3D75,transformador,Transformador 6kV 3F seco 75 kVA,up-Codificacion-a9d3,10
+TUS0044,TUS-3D100,transformador,Transformador 6kV 3F seco 100 kVA,up-Codificacion-a9d3,10
+TUS0045,TUS-3D150,transformador,Transformador 6kV 3F seco 150 kVA,up-Codificacion-a9d3,10
+TUS0046,TUS-3D200,transformador,Transformador 6kV 3F seco 200 kVA,up-Codificacion-a9d3,10
+TUS0047,TUS-3D250,transformador,Transformador 6kV 3F seco 250 kVA,up-Codificacion-a9d3,10
+TUS0048,TUS-3D300,transformador,Transformador 6kV 3F seco 300 kVA,up-Codificacion-a9d3,10
+TUS0049,TUS-3D400,transformador,Transformador 6kV 3F seco 400 kVA,up-Codificacion-a9d3,10
+TUS0050,TUS-3D500,transformador,Transformador 6kV 3F seco 500 kVA,up-Codificacion-a9d3,10
+SSV0001,SSV-1C200,seccionamiento y protección,"Secc. red subt. 22kV 1F con conector tipo Codo, 200 A",up-Codificacion-a9d3,11
+SSV0002,SSV-3C200,seccionamiento y protección,"Secc. red subt. 22kV 3F con conector tipo Codo, 200 A",up-Codificacion-a9d3,11
+SSV0003,SSV-1T600,seccionamiento y protección,"Secc. red subt. 22kV 1F con conector tipo T, 600 A",up-Codificacion-a9d3,11
+SSV0004,SSV-3T600,seccionamiento y protección,"Secc. red subt. 22kV 3F con conector tipo T, 600 A",up-Codificacion-a9d3,11
+SSV0005,SSV-1P200,seccionamiento y protección,"Secc. red subt. 22kV 1F con conector codo Portaf., 200 A",up-Codificacion-a9d3,11
+SSV0006,SSV-3P200,seccionamiento y protección,"Secc. red subt. 22kV 3F con conector codo Portaf., 200 A",up-Codificacion-a9d3,11
+SSV0007,SSV-1B2_200,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,11
+SSV0008,SSV-1B2_600,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,11
+SSV0009,SSV-1B3_200,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,11
+SSV0010,SSV-1B3_600,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,11
+SSV0011,SSV-1B4_200,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,11
+SSV0012,SSV-1B4_600,seccionamiento y protección,"Secc. red subt. 22kV 1F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,11
+SSV0013,SSV-3B2_200,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,11
+SSV0014,SSV-3B2_600,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,11
+SSV0015,SSV-3B3_200,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,11
+SSV0016,SSV-3B3_600,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,11
+SSV0017,SSV-3B4_200,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,11
+SSV0018,SSV-3B4_600,seccionamiento y protección,"Secc. red subt. 22kV 3F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,11
+SSV0019,"SSV-1F1,5",seccionamiento y protección,"Secc. red subt. 22 kV 1F con fusible 1,5 A",up-Codificacion-a9d3,11
+SSV0020,SSV-1F3,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 3 A,up-Codificacion-a9d3,11
+SSV0021,"SSV-1F4,5",seccionamiento y protección,"Secc. red subt. 22 kV 1F con fusible 4,5 A",up-Codificacion-a9d3,11
+SSV0022,SSV-1F6.3,seccionamiento y protección,"Secc. red subt. 22 kV 1F con fusible 6,3 A",up-Codificacion-a9d3,11
+SSV0023,SSV-1F10,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 10 A,up-Codificacion-a9d3,11
+SSV0024,SSV-1F12,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 12 A,up-Codificacion-a9d3,11
+SSV0025,SSV-1F18,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 18 A,up-Codificacion-a9d3,11
+SSV0026,SSV-1F20,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 20 A,up-Codificacion-a9d3,11
+SSV0027,SSV-1F25,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 25 A,up-Codificacion-a9d3,11
+SSV0028,SSV-1F31.5,seccionamiento y protección,"Secc. red subt. 22 kV 1F con fusible 31,5 A",up-Codificacion-a9d3,11
+SSV0029,SSV-1F40,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 40 A,up-Codificacion-a9d3,11
+SSV0030,SSV-1F50,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 50 A,up-Codificacion-a9d3,11
+SSV0031,SSV-1F63,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 63 A,up-Codificacion-a9d3,11
+SSV0032,SSV-1F80,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 80 A,up-Codificacion-a9d3,11
+SSV0033,SSV-1F100,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 100 A,up-Codificacion-a9d3,11
+SSV0034,SSV-1F125,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 125 A,up-Codificacion-a9d3,11
+SSV0035,SSV-1F160,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 160 A,up-Codificacion-a9d3,11
+SSV0036,SSV-1F200,seccionamiento y protección,Secc. red subt. 22 kV 1F con fusible 200 A,up-Codificacion-a9d3,11
+SSV0037,"SSV-3F1,5",seccionamiento y protección,"Secc. red subt. 22 kV 3F con fusible 1,5 A",up-Codificacion-a9d3,11
+SSV0038,SSV-3F3,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 3 A,up-Codificacion-a9d3,11
+SSV0039,"SSV-3F4,5",seccionamiento y protección,"Secc. red subt. 22 kV 3F con fusible 4,5 A",up-Codificacion-a9d3,11
+SSV0040,SSV-3F6.3,seccionamiento y protección,"Secc. red subt. 22 kV 3F con fusible 6,3 A",up-Codificacion-a9d3,11
+SSV0041,SSV-3F10,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 10 A,up-Codificacion-a9d3,11
+SSV0042,SSV-3F12,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 12 A,up-Codificacion-a9d3,11
+SSV0043,SSV-3F18,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 18 A,up-Codificacion-a9d3,12
+SSV0044,SSV-3F20,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 20 A,up-Codificacion-a9d3,12
+SSV0045,SSV-3F25,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 25 A,up-Codificacion-a9d3,12
+SSV0046,SSV-3F31.5,seccionamiento y protección,"Secc. red subt. 22 kV 3F con fusible 31,5 A",up-Codificacion-a9d3,12
+SSV0047,SSV-3F40,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 40 A,up-Codificacion-a9d3,12
+SSV0048,SSV-3F50,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 50 A,up-Codificacion-a9d3,12
+SSV0049,SSV-3F63,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 63 A,up-Codificacion-a9d3,12
+SSV0050,SSV-3F80,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 80 A,up-Codificacion-a9d3,12
+SSV0051,SSV-3F100,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 100 A,up-Codificacion-a9d3,12
+SSV0052,SSV-3F125,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 125 A,up-Codificacion-a9d3,12
+SSV0053,SSV-3F160,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 160 A,up-Codificacion-a9d3,12
+SSV0054,SSV-3F200,seccionamiento y protección,Secc. red subt. 22 kV 3F con fusible 200 A,up-Codificacion-a9d3,12
+SSV0055,SSV-1D15,seccionamiento y protección,"Secc. red subt. 22kV 1F con descarg. premold., MCOV 15,3kV",up-Codificacion-a9d3,12
+SSV0056,SSV-3D15,seccionamiento y protección,"Secc. red subt. 22kV 3F con descarg. premold., MCOV 15,3kV",up-Codificacion-a9d3,12
+SSV0057,SSV-3I4_200,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 4 vías, 200A",up-Codificacion-a9d3,12
+SSV0058,SSV-3I4_600,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 4 vías, 600A",up-Codificacion-a9d3,12
+SSV0059,SSV-3I4_900,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 4 vías, 900A",up-Codificacion-a9d3,12
+SSV0060,SSV-3I6_200,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 6 vías, 200A",up-Codificacion-a9d3,12
+SSV0061,SSV-3I6_600,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 6 vías, 600A",up-Codificacion-a9d3,12
+SSV0062,SSV-3I6_900,seccionamiento y protección,"Secc. red subt. 22kV 3F con int. redes subt, 6 vías, 900A",up-Codificacion-a9d3,12
+SSV0063,SSV-3E2_200,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 2 vías, 200A",up-Codificacion-a9d3,12
+SSV0064,SSV-3E2_600,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 2 vías, 600A",up-Codificacion-a9d3,12
+SSV0065,SSV-3E3_200,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 3 vías, 200A",up-Codificacion-a9d3,12
+SSV0066,SSV-3E3_600,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 3 vías, 600A",up-Codificacion-a9d3,12
+SSV0067,SSV-3E4_200,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 4 vías, 200A",up-Codificacion-a9d3,12
+SSV0068,SSV-3E4_600,seccionamiento y protección,"Secc. red subt. 22kV 3F, celda de MV, 4 vías, 600A",up-Codificacion-a9d3,12
+SSV0069,SSV-1RS,seccionamiento y protección,"Secc. red subt. 22kV 1F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,12
+SSV0070,SSV-1RV,seccionamiento y protección,"Secc. red subt. 22kV 1F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,12
+SSV0071,SSV-2RS,seccionamiento y protección,"Secc. red subt. 22kV 2F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,12
+SSV0072,SSV-2RV,seccionamiento y protección,"Secc. red subt. 22kV 2F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,12
+SSV0073,SSV-3RS,seccionamiento y protección,"Secc. red subt. 22kV 3F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,12
+SSV0074,SSV-3RV,seccionamiento y protección,"Secc. red subt. 22kV 3F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,12
+SST0001,SST-1C200,seccionamiento y protección,"Secc. red subt. 13kV 1F con conector tipo Codo, 200A",up-Codificacion-a9d3,13
+SST0002,SST-2C200,seccionamiento y protección,"Secc. red subt. 13kV 2F con conector tipo Codo, 200A",up-Codificacion-a9d3,13
+SST0003,SST-3C200,seccionamiento y protección,"Secc. red subt. 13kV 3F con conector tipo Codo, 200A",up-Codificacion-a9d3,13
+SST0004,SST-1T600,seccionamiento y protección,"Secc. red subt. 13kV 1F con conector tipo T, 600A",up-Codificacion-a9d3,13
+SST0005,SST-2T600,seccionamiento y protección,"Secc. red subt. 13kV 2F con conector tipo T, 600A",up-Codificacion-a9d3,13
+SST0006,SST-3T600,seccionamiento y protección,"Secc. red subt. 13kV 3F con conector tipo T, 600A",up-Codificacion-a9d3,13
+SST0007,SST-1P200,seccionamiento y protección,"Secc. red subt. 13kV 1F con conector codo Portaf., 200 A",up-Codificacion-a9d3,13
+SST0008,SST-2P200,seccionamiento y protección,"Secc. red subt. 13kV 2F con conector codo Portaf., 200 A",up-Codificacion-a9d3,13
+SST0009,SST-3P200,seccionamiento y protección,"Secc. red subt. 13kV 3F con conector codo Portaf., 200 A",up-Codificacion-a9d3,13
+SST0010,SST-1B2_200,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,13
+SST0011,SST-1B2_600,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,13
+SST0012,SST-1B3_200,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,13
+SST0013,SST-1B3_600,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,13
+SST0014,SST-1B4_200,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,13
+SST0015,SST-1B4_600,seccionamiento y protección,"Secc. red subt. 13kV 1F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,13
+SST0016,SST-2B2_200,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,13
+SST0017,SST-2B2_600,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,13
+SST0018,SST-2B3_200,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,13
+SST0019,SST-2B3_600,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,13
+SST0020,SST-2B4_200,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,13
+SST0021,SST-2B4_600,seccionamiento y protección,"Secc. red subt. 13kV 2F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,13
+SST0022,SST-3B2_200,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,13
+SST0023,SST-3B2_600,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,13
+SST0024,SST-3B3_200,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,13
+SST0025,SST-3B3_600,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,13
+SST0026,SST-3B4_200,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,13
+SST0027,SST-3B4_600,seccionamiento y protección,"Secc. red subt. 13kV 3F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,13
+SST0028,"SST-1F1,5",seccionamiento y protección,"Secc. red subt. 13kV 1F con fusible 1,5 A",up-Codificacion-a9d3,13
+SST0029,SST-1F3,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 3 A,up-Codificacion-a9d3,13
+SST0030,"SST-1F4,5",seccionamiento y protección,"Secc. red subt. 13kV 1F con fusible 4,5 A",up-Codificacion-a9d3,13
+SST0031,SST-1F6.3,seccionamiento y protección,"Secc. red subt. 13kV 1F con fusible 6,3 A",up-Codificacion-a9d3,13
+SST0032,SST-1F10,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 10 A,up-Codificacion-a9d3,13
+SST0033,SST-1F12,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 12 A,up-Codificacion-a9d3,13
+SST0034,SST-1F18,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 18 A,up-Codificacion-a9d3,13
+SST0035,SST-1F20,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 20 A,up-Codificacion-a9d3,13
+SST0036,SST-1F25,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 25 A,up-Codificacion-a9d3,13
+SST0037,SST-1F31.5,seccionamiento y protección,"Secc. red subt. 13kV 1F con fusible 31,5 A",up-Codificacion-a9d3,13
+SST0038,SST-1F40,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 40 A,up-Codificacion-a9d3,13
+SST0039,SST-1F50,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 50 A,up-Codificacion-a9d3,13
+SST0040,SST-1F63,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 63 A,up-Codificacion-a9d3,13
+SST0041,SST-1F80,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 80 A,up-Codificacion-a9d3,13
+SST0042,SST-1F100,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 100 A,up-Codificacion-a9d3,13
+SST0043,SST-1F125,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 125 A,up-Codificacion-a9d3,14
+SST0044,SST-1F160,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 160 A,up-Codificacion-a9d3,14
+SST0045,SST-1F200,seccionamiento y protección,Secc. red subt. 13kV 1F con fusible 200 A,up-Codificacion-a9d3,14
+SST0046,"SST-2F1,5",seccionamiento y protección,"Secc. red subt. 13kV 2F con fusible 1,5 A",up-Codificacion-a9d3,14
+SST0047,SST-2F3,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 3 A,up-Codificacion-a9d3,14
+SST0048,"SST-2F4,5",seccionamiento y protección,"Secc. red subt. 13kV 2F con fusible 4,5 A",up-Codificacion-a9d3,14
+SST0049,SST-2F6.3,seccionamiento y protección,"Secc. red subt. 13kV 2F con fusible 6,3 A",up-Codificacion-a9d3,14
+SST0050,SST-2F10,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 10 A,up-Codificacion-a9d3,14
+SST0051,SST-2F12,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 12 A,up-Codificacion-a9d3,14
+SST0052,SST-2F18,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 18 A,up-Codificacion-a9d3,14
+SST0053,SST-2F20,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 20 A,up-Codificacion-a9d3,14
+SST0054,SST-2F25,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 25 A,up-Codificacion-a9d3,14
+SST0055,SST-2F31.5,seccionamiento y protección,"Secc. red subt. 13kV 2F con fusible 31,5 A",up-Codificacion-a9d3,14
+SST0056,SST-2F40,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 40 A,up-Codificacion-a9d3,14
+SST0057,SST-2F50,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 50 A,up-Codificacion-a9d3,14
+SST0058,SST-2F63,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 63 A,up-Codificacion-a9d3,14
+SST0059,SST-2F80,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 80 A,up-Codificacion-a9d3,14
+SST0060,SST-2F100,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 100 A,up-Codificacion-a9d3,14
+SST0061,SST-2F125,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 125 A,up-Codificacion-a9d3,14
+SST0062,SST-2F160,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 160 A,up-Codificacion-a9d3,14
+SST0063,SST-2F200,seccionamiento y protección,Secc. red subt. 13kV 2F con fusible 200 A,up-Codificacion-a9d3,14
+SST0064,"SST-3F1,5",seccionamiento y protección,"Secc. red subt. 13kV 3F con fusible 1,5 A",up-Codificacion-a9d3,14
+SST0065,SST-3F3,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 3 A,up-Codificacion-a9d3,14
+SST0066,"SST-3F4,5",seccionamiento y protección,"Secc. red subt. 13kV 3F con fusible 4,5 A",up-Codificacion-a9d3,14
+SST0067,SST-3F6.3,seccionamiento y protección,"Secc. red subt. 13kV 3F con fusible 6,3 A",up-Codificacion-a9d3,14
+SST0068,SST-3F10,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 10 A,up-Codificacion-a9d3,14
+SST0069,SST-3F12,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 12 A,up-Codificacion-a9d3,14
+SST0070,SST-3F18,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 18 A,up-Codificacion-a9d3,14
+SST0071,SST-3F20,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 20 A,up-Codificacion-a9d3,14
+SST0072,SST-3F25,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 25 A,up-Codificacion-a9d3,14
+SST0073,SST-3F31.5,seccionamiento y protección,"Secc. red subt. 13kV 3F con fusible 31,5 A",up-Codificacion-a9d3,14
+SST0074,SST-3F40,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 40 A,up-Codificacion-a9d3,14
+SST0075,SST-3F50,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 50 A,up-Codificacion-a9d3,14
+SST0076,SST-3F63,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 63 A,up-Codificacion-a9d3,14
+SST0077,SST-3F80,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 80 A,up-Codificacion-a9d3,14
+SST0078,SST-3F100,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 100 A,up-Codificacion-a9d3,14
+SST0079,SST-3F125,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 125 A,up-Codificacion-a9d3,14
+SST0080,SST-3F160,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 160 A,up-Codificacion-a9d3,14
+SST0081,SST-3F200,seccionamiento y protección,Secc. red subt. 13kV 3F con fusible 200 A,up-Codificacion-a9d3,14
+SST0082,SST-1D8,seccionamiento y protección,"Secc. red subt. 13kV 1F con descarg. premold., MCOV 8,4kV",up-Codificacion-a9d3,14
+SST0083,SST-3D8,seccionamiento y protección,"Secc. red subt. 13kV 3F con descarg. premold., MCOV 8,4kV",up-Codificacion-a9d3,14
+SST0084,SST-3I4_200,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 4 vías, 200A",up-Codificacion-a9d3,14
+SST0085,SST-3I4_600,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 4 vías, 600 A",up-Codificacion-a9d3,15
+SST0086,SST-3I4_900,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 4 vías, 900 A",up-Codificacion-a9d3,15
+SST0087,SST-3I6_200,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 6 vías, 200 A",up-Codificacion-a9d3,15
+SST0088,SST-3I6_600,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 6 vías, 600 A",up-Codificacion-a9d3,15
+SST0089,SST-3I6_900,seccionamiento y protección,"Secc. red subt. 13kV 3F con int. redes subt, 6 vías, 900 A",up-Codificacion-a9d3,15
+SST0090,SST-3E2_200,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 2 vías, 200 A",up-Codificacion-a9d3,15
+SST0091,SST-3E2_600,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 2 vías, 600 A",up-Codificacion-a9d3,15
+SST0092,SST-3E3_200,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 3 vías, 200 A",up-Codificacion-a9d3,15
+SST0093,SST-3E3_600,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 3 vías, 600 A",up-Codificacion-a9d3,15
+SST0094,SST-3E4_200,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 4 vías, 200 A",up-Codificacion-a9d3,15
+SST0095,SST-3E4_600,seccionamiento y protección,"Secc. red subt. 13kV 3F, celda de MV, 4 vías, 600 A",up-Codificacion-a9d3,15
+SST0096,SST-1RS,seccionamiento y protección,"Secc. red subt. 13kV 1F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,15
+SST0097,SST-1RV,seccionamiento y protección,"Secc. red subt. 13kV 1F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,15
+SST0098,SST-2RS,seccionamiento y protección,"Secc. red subt. 13kV 2F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,15
+SST0099,SST-2RV,seccionamiento y protección,"Secc. red subt. 13kV 2F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,15
+SST0100,SST-3RS,seccionamiento y protección,"Secc. red subt. 13kV 3F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,15
+SST0101,SST-3RV,seccionamiento y protección,"Secc. red subt. 13kV 3F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,15
+SSS0001,SSS-1C200,seccionamiento y protección,"Secc. red subt. 6kV 1F con conector tipo Codo, 200 A",up-Codificacion-a9d3,16
+SSS0002,SSS-3C200,seccionamiento y protección,"Secc. red subt. 6kV 3F con conector tipo Codo, 200 A",up-Codificacion-a9d3,16
+SSS0003,SSS-1T600,seccionamiento y protección,"Secc. red subt. 6kV 1F con conector tipo T, 600 A",up-Codificacion-a9d3,16
+SSS0004,SSS-3T600,seccionamiento y protección,"Secc. red subt. 6kV 3F con conector tipo T, 600 A",up-Codificacion-a9d3,16
+SSS0005,SSS-1P200,seccionamiento y protección,"Secc. red subt. 6kV 1F con conector codo Portaf., 200 A",up-Codificacion-a9d3,16
+SSS0006,SSS-3P200,seccionamiento y protección,"Secc. red subt. 6kV 3F con conector codo Portaf., 200 A",up-Codificacion-a9d3,16
+SSS0007,SSS-1B2_200,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,16
+SSS0008,SSS-1B2_600,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,16
+SSS0009,SSS-1B3_200,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,16
+SSS0010,SSS-1B3_600,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,16
+SSS0011,SSS-1B4_200,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,16
+SSS0012,SSS-1B4_600,seccionamiento y protección,"Secc. red subt. 6kV 1F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,16
+SSS0013,SSS-3B2_200,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 2 vias, 200 A",up-Codificacion-a9d3,16
+SSS0014,SSS-3B2_600,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 2 vias, 600 A",up-Codificacion-a9d3,16
+SSS0015,SSS-3B3_200,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 3 vias, 200 A",up-Codificacion-a9d3,16
+SSS0016,SSS-3B3_600,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 3 vias, 600 A",up-Codificacion-a9d3,16
+SSS0017,SSS-3B4_200,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 4 vias, 200 A",up-Codificacion-a9d3,16
+SSS0018,SSS-3B4_600,seccionamiento y protección,"Secc. red subt. 6kV 3F con barraje desc., 4 vias, 600 A",up-Codificacion-a9d3,16
+SSS0019,"SSS-1F1,5",seccionamiento y protección,"Secc. red subt. 6kV 1F con fusible 1,5 A",up-Codificacion-a9d3,16
+SSS0020,SSS-1F3,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 3 A,up-Codificacion-a9d3,16
+SSS0021,"SSS-1F4,5",seccionamiento y protección,"Secc. red subt. 6kV 1F con fusible 4,5 A",up-Codificacion-a9d3,16
+SSS0022,SSS-1F6.3,seccionamiento y protección,"Secc. red subt. 6kV 1F con fusible 6,3 A",up-Codificacion-a9d3,16
+SSS0023,SSS-1F10,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 10 A,up-Codificacion-a9d3,16
+SSS0024,SSS-1F12,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 12 A,up-Codificacion-a9d3,16
+SSS0025,SSS-1F18,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 18 A,up-Codificacion-a9d3,16
+SSS0026,SSS-1F20,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 20 A,up-Codificacion-a9d3,16
+SSS0027,SSS-1F25,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 25 A,up-Codificacion-a9d3,16
+SSS0028,SSS-1F31.5,seccionamiento y protección,"Secc. red subt. 6kV 1F con fusible 31,5 A",up-Codificacion-a9d3,16
+SSS0029,SSS-1F40,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 40 A,up-Codificacion-a9d3,16
+SSS0030,SSS-1F50,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 50 A,up-Codificacion-a9d3,16
+SSS0031,SSS-1F63,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 63 A,up-Codificacion-a9d3,16
+SSS0032,SSS-1F80,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 80 A,up-Codificacion-a9d3,16
+SSS0033,SSS-1F100,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 100 A,up-Codificacion-a9d3,16
+SSS0034,SSS-1F125,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 125 A,up-Codificacion-a9d3,16
+SSS0035,SSS-1F160,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 160 A,up-Codificacion-a9d3,16
+SSS0036,SSS-1F200,seccionamiento y protección,Secc. red subt. 6kV 1F con fusible 200 A,up-Codificacion-a9d3,16
+SSS0037,"SSS-3F1,5",seccionamiento y protección,"Secc. red subt. 6kV 3F con fusible 1,5 A",up-Codificacion-a9d3,16
+SSS0038,SSS-3F3,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 3 A,up-Codificacion-a9d3,16
+SSS0039,"SSS-3F4,5",seccionamiento y protección,"Secc. red subt. 6kV 3F con fusible 4,5 A",up-Codificacion-a9d3,16
+SSS0040,SSS-3F6.3,seccionamiento y protección,"Secc. red subt. 6kV 3F con fusible 6,3 A",up-Codificacion-a9d3,16
+SSS0041,SSS-3F10,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 10 A,up-Codificacion-a9d3,16
+SSS0042,SSS-3F12,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 12 A,up-Codificacion-a9d3,16
+SSS0043,SSS-3F18,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 18 A,up-Codificacion-a9d3,17
+SSS0044,SSS-3F20,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 20 A,up-Codificacion-a9d3,17
+SSS0045,SSS-3F25,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 25 A,up-Codificacion-a9d3,17
+SSS0046,SSS-3F31.5,seccionamiento y protección,"Secc. red subt. 6kV 3F con fusible 31,5 A",up-Codificacion-a9d3,17
+SSS0047,SSS-3F40,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 40 A,up-Codificacion-a9d3,17
+SSS0048,SSS-3F50,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 50 A,up-Codificacion-a9d3,17
+SSS0049,SSS-3F63,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 63 A,up-Codificacion-a9d3,17
+SSS0050,SSS-3F80,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 80 A,up-Codificacion-a9d3,17
+SSS0051,SSS-3F100,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 100 A,up-Codificacion-a9d3,17
+SSS0052,SSS-3F125,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 125 A,up-Codificacion-a9d3,17
+SSS0053,SSS-3F160,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 160 A,up-Codificacion-a9d3,17
+SSS0054,SSS-3F200,seccionamiento y protección,Secc. red subt. 6kV 3F con fusible 200 A,up-Codificacion-a9d3,17
+SSS0055,SSS-1D5,seccionamiento y protección,"Secc. red subt. 6kV 1F con descarg. premold., MCOV 5,1 kV",up-Codificacion-a9d3,17
+SSS0056,SSS-3D5,seccionamiento y protección,"Secc. red subt. 6kV 3F con descarg. premold., MCOV 5,1 kV",up-Codificacion-a9d3,17
+SSS0057,SSS-3I4_200,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 4 vías, 200 A",up-Codificacion-a9d3,17
+SSS0058,SSS-3I4_600,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 4 vías, 600 A",up-Codificacion-a9d3,17
+SSS0059,SSS-3I4_900,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 4 vías, 900 A",up-Codificacion-a9d3,17
+SSS0060,SSS-3I6_200,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 6 vías, 200 A",up-Codificacion-a9d3,17
+SSS0061,SSS-3I6_600,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 6 vías, 600 A",up-Codificacion-a9d3,17
+SSS0062,SSS-3I6_900,seccionamiento y protección,"Secc. red subt. 6kV 3F con int. redes subt, 6 vías, 900 A",up-Codificacion-a9d3,17
+SSS0063,SSS-3E2_200,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 2 vías, 200 A",up-Codificacion-a9d3,17
+SSS0064,SSS-3E2_600,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 2 vías, 600 A",up-Codificacion-a9d3,17
+SSS0065,SSS-3E3_200,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 3 vías, 200 A",up-Codificacion-a9d3,17
+SSS0066,SSS-3E3_600,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 3 vías, 600 A",up-Codificacion-a9d3,17
+SSS0067,SSS-3E4_200,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 4 vías, 200 A",up-Codificacion-a9d3,17
+SSS0068,SSS-3E4_600,seccionamiento y protección,"Secc. red subt. 6kV 3F, celda de MV, 4 vías, 600 A",up-Codificacion-a9d3,17
+SSS0069,SSS-1RS,seccionamiento y protección,"Secc. red subt. 6kV 1F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,17
+SSS0070,SSS-1RV,seccionamiento y protección,"Secc. red subt. 6kV 1F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,17
+SSS0071,SSS-2RS,seccionamiento y protección,"Secc. red subt. 6kV 2F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,17
+SSS0072,SSS-2RV,seccionamiento y protección,"Secc. red subt. 6kV 2F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,17
+SSS0073,SSS-3RS,seccionamiento y protección,"Secc. red subt. 6kV 3F, Transición, inst. en cruceta semicentrada",up-Codificacion-a9d3,17
+SSS0074,SSS-3RV,seccionamiento y protección,"Secc. red subt. 6kV 3F, Transición, inst. en cruceta en volado",up-Codificacion-a9d3,17
+SSD0001,SSD-2N15,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 15 A,up-Codificacion-a9d3,18
+SSD0002,SSD-2N20,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 20 A,up-Codificacion-a9d3,18
+SSD0003,SSD-2N30,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 30 A,up-Codificacion-a9d3,18
+SSD0004,SSD-2N40,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 40 A,up-Codificacion-a9d3,18
+SSD0005,SSD-2N50,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 50 A,up-Codificacion-a9d3,18
+SSD0006,SSD-2N60,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 60 A,up-Codificacion-a9d3,18
+SSD0007,SSD-2N70,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 70 A,up-Codificacion-a9d3,18
+SSD0008,SSD-2N100,seccionamiento y protección,Secc. red subt. 220 V 2F con interruptor termomagnético 100 A,up-Codificacion-a9d3,18
+SSD0009,SSD-3N70,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 70 A,up-Codificacion-a9d3,18
+SSD0010,SSD-3N100,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 100 A,up-Codificacion-a9d3,18
+SSD0011,SSD-3N125,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 125 A,up-Codificacion-a9d3,18
+SSD0012,SSD-3N150,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 150 A,up-Codificacion-a9d3,18
+SSD0013,SSD-3N175,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 175 A,up-Codificacion-a9d3,18
+SSD0014,SSD-3N200,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 200 A,up-Codificacion-a9d3,18
+SSD0015,SSD-3N225,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 225 A,up-Codificacion-a9d3,18
+SSD0016,SSD-3N250,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 250 A,up-Codificacion-a9d3,18
+SSD0017,SSD-3N300,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 300 A,up-Codificacion-a9d3,18
+SSD0018,SSD-3N350,seccionamiento y protección,Secc. red subt. 220 V 3F con interruptor termomagnético 350 A,up-Codificacion-a9d3,18
+SSD0019,SSD-3L200_2,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 200A, 2 circuitos",up-Codificacion-a9d3,18
+SSD0020,SSD-3L200_3,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 200A, 3 circuitos",up-Codificacion-a9d3,18
+SSD0021,SSD-3L200_4,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 200A, 4 circuitos",up-Codificacion-a9d3,18
+SSD0022,SSD-3L400_2,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 400A, 2 circuitos",up-Codificacion-a9d3,18
+SSD0023,SSD-3L400_3,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 400A, 3 circuitos",up-Codificacion-a9d3,18
+SSD0024,SSD-3L400_4,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 400A, 4 circuitos",up-Codificacion-a9d3,18
+SSD0025,SSD-3L600_2,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 600A, 2 circuitos",up-Codificacion-a9d3,18
+SSD0026,SSD-3L600_3,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 600A, 3 circuitos",up-Codificacion-a9d3,18
+SSD0027,SSD-3L600_4,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 600A, 4 circuitos",up-Codificacion-a9d3,18
+SSD0028,SSD-3L800_2,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 800A, 2 circuitos",up-Codificacion-a9d3,18
+SSD0029,SSD-3L800_3,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 800A, 3 circuitos",up-Codificacion-a9d3,18
+SSD0030,SSD-3L800_4,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 800A, 4 circuitos",up-Codificacion-a9d3,18
+SSD0031,SSD-3L1000_2,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 1000A, 2 circuitos",up-Codificacion-a9d3,18
+SSD0032,SSD-3L1000_3,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 1000A, 3 circuitos",up-Codificacion-a9d3,18
+SSD0033,SSD-3L1000_4,seccionamiento y protección,"Secc. red subt. 220 V 3F con tablero de distribución, 1000A, 4 circuitos",up-Codificacion-a9d3,18
+SSD0034,SSD-2RD,seccionamiento y protección,"Secc. red subt. 220V 2F, Transición, inst. en red desnuda",up-Codificacion-a9d3,18
+SSD0035,SSD-2RP,seccionamiento y protección,"Secc. red subt. 220V 2F, Transición, inst. en red preensamblada",up-Codificacion-a9d3,18
+SSD0036,SSD-2RB,seccionamiento y protección,"Secc. red subt. 220V 2F, Transición, inst. de bornes del transformador",up-Codificacion-a9d3,18
+SSD0037,SSD-2RF,seccionamiento y protección,"Secc. red subt. 220V 2F, Transición, inst. de bornes de fusibles NH",up-Codificacion-a9d3,18
+SSD0038,SSD-3RD,seccionamiento y protección,"Secc. red subt. 220V 3F, Transición, inst. en red desnuda",up-Codificacion-a9d3,18
+SSD0039,SSD-3RP,seccionamiento y protección,"Secc. red subt. 220V 3F, Transición, inst. en red preensamblada",up-Codificacion-a9d3,18
+SSD0040,SSD-3RB,seccionamiento y protección,"Secc. red subt. 220V 3F, Transición, inst. de bornes del transformador",up-Codificacion-a9d3,18
+SSD0041,SSD-3RF,seccionamiento y protección,"Secc. red subt. 220V 3F, Transición, inst. de bornes de fusibles NH",up-Codificacion-a9d3,18

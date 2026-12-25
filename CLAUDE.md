@@ -19,9 +19,9 @@ Plugin de AutoCAD (WPF, `net10.0-windows`, AutoCAD 2027) que genera paramétrica
 | `Commands/CabinaElectricaCommand.cs` | Registra el comando `CABINA` y el `IExtensionApplication` |
 
 ## Base de normas (`normas/`)
-Base SQLite con normas INECEL, del Ministerio y de la EEQ: estructuras, equipos, dimensionamiento y despiece 3D. Independiente del plugin (Python puro; el `.csproj` no la compila) y **sí se puede ejecutar y probar en la nube**.
+Base SQLite con normas INECEL, del Ministerio y de la EEQ: estructuras, redes soterradas, equipos, dimensionamiento y despiece 3D. Independiente del plugin (Python puro; el `.csproj` no la compila) y **sí se puede ejecutar y probar en la nube**.
 - Para cualquier pregunta de normas o dimensionamiento usa la skill `/normas`; el detalle está en `normas/README.md`.
-- La fuente son los CSV de `normas/datos/`; `normas/inecel.db` se genera con `python3 normas/construir.py`; `normas/api/` y `normas/explorador.html`, con `python3 normas/exportar.py`. Otros repositorios leen esos archivos: no cambies nombres ni campos de `api/v1`. Pruebas: `python3 normas/probar.py`.
+- La fuente son los CSV de `normas/datos/` (mapa en `normas/datos/README.md`); `normas/inecel.db` se genera con `python3 normas/construir.py`; `normas/api/`, `normas/explorador.html` y `normas/soterradas.html`, con `python3 normas/exportar.py`. Otros repositorios leen esos archivos: no cambies nombres ni campos de `api/v1`. Pruebas: `python3 normas/probar.py`.
 - Cada dato lleva documento y página. No añadas valores sin fuente.
 
 ## Entorno y cómo probar

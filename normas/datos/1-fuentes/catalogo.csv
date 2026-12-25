@@ -1,0 +1,45 @@
+tabla,tema,descripcion
+catalogo,Fuentes,Qué contiene cada tabla
+documentos,Fuentes,Documentos con su enlace oficial
+codigos,Fuentes,Significado de cada letra de los códigos
+equivalencias,Fuentes,Código INECEL y su equivalente del Ministerio
+observaciones,Fuentes,Contradicciones y errores encontrados en las normas
+estructuras,Estructuras aéreas,"Estructuras del Ministerio, EEQ e INECEL"
+limites,Estructuras aéreas,Vano y ángulo admitidos por calibre
+requisitos,Estructuras aéreas,"Tensor, fijación y amortiguadores que exige la lámina"
+materiales,Estructuras aéreas,Materiales homologados
+lista_materiales,Estructuras aéreas,Materiales de cada unidad de construcción
+despiece,Estructuras aéreas,Posición de cada pieza en 3D
+tensores_tipo,Estructuras aéreas,Tipos de tensor
+tensores_carga,Estructuras aéreas,Tiro del tensor y carga del poste (1974)
+tensores_cable,Estructuras aéreas,Cables y varillas por aplicación
+distancias_seguridad,Estructuras aéreas,"Distancias a edificios, vías y terreno"
+aisladores_1980,Estructuras aéreas,Aisladores por voltaje (1980)
+estratos,Cálculo eléctrico,Demanda por estrato
+demanda_diversificada,Cálculo eléctrico,Demanda según el número de usuarios
+factor_m,Cálculo eléctrico,Factor de diversidad M
+caida_admisible,Cálculo eléctrico,Caída de voltaje admitida
+capacidad_1pct,Cálculo eléctrico,"kVA por distancia para 1 % de caída, aéreo y en ducto"
+limite_termico,Cálculo eléctrico,Corriente admisible de cables en ducto
+transformadores,Cálculo eléctrico,Potencias normalizadas
+fusibles_transformador,Cálculo eléctrico,Fusibles por transformador
+conexion_transformador,Cálculo eléctrico,Cable de conexión del transformador
+pararrayos,Cálculo eléctrico,Pararrayos por voltaje
+conductores,Cálculo mecánico,"Conductores desnudos: peso, rotura y resistencia"
+postes,Cálculo mecánico,"Postes: altura, rotura y empotramiento"
+cimentacion_autosoportante,Cálculo mecánico,Base de postes autosoportantes
+hipotesis_1980,Cálculo mecánico,Hipótesis de temperatura y viento (1980)
+soterradas_unidades,Redes soterradas,"Bancos de ductos, pozos y cámaras con su código"
+soterradas_materiales,Redes soterradas,Materiales de cada unidad soterrada
+soterradas_ductos,Redes soterradas,Diámetros de los ductos
+soterradas_conductores_por_ducto,Redes soterradas,Cables que admite cada ducto
+soterradas_cables,Redes soterradas,Cables aislados: diámetro y corriente
+soterradas_profundidad,Redes soterradas,"Profundidad mínima: EEQ, Ministerio y NEC"
+soterradas_pozos,Redes soterradas,Pozos de revisión: medidas y uso
+soterradas_tapas,Redes soterradas,Carga de rotura de las tapas
+soterradas_camaras,Redes soterradas,Cómo se compone cada medida de una cámara
+soterradas_ventilacion,Redes soterradas,Ventilación de cámaras por potencia
+soterradas_espacio_trabajo,Redes soterradas,Espacio de trabajo por voltaje (NEC 110.26 y 110.34)
+soterradas_malla_tierra,Redes soterradas,Conductor de la malla de tierra
+soterradas_equipos,Redes soterradas,"Transformadores, codos, barrajes y celdas homologados"
+soterradas_reglas,Redes soterradas,Reglas de construcción por tema

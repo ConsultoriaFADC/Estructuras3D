@@ -1,0 +1,51 @@
+id,tema,fuente,texto,documento,pagina,articulo
+1,Ductos y zanja,EEQ,"Entre ductos del mismo banco quedan al menos 5 cm, en horizontal y en vertical.",eeq-parte-a-seccion-a-15-2024-10-18-signed,11,A-15.01.1.2
+2,Ductos y zanja,EEQ,"Separadores cada 2,5 a 3 m, y a 20 a 30 cm de las paredes del pozo.",eeq-parte-a-seccion-a-15-2024-10-18-signed,12,A-15.01.1.2
+3,Ductos y zanja,EEQ,Toda canalización lleva además un triducto de polietileno de 40 mm para comunicaciones.,eeq-parte-a-seccion-a-15-2024-10-18-signed,13,A-15.01.1.3
+4,Ductos y zanja,EEQ,"Los ductos para medio y bajo voltaje son de PVC de pared estructurada o polietileno corrugado, color naranja, de 110 o 160 mm.",eeq-parte-a-seccion-a-15-2024-10-18-signed,10,A-15.01.1
+5,Ductos y zanja,EEQ,Los ductos de reserva se mantienen tapados.,eeq-parte-a-seccion-a-15-2024-10-18-signed,10,A-15.01.1
+6,Ductos y zanja,EEQ,"A 25 cm como mínimo de otros servicios, en horizontal y en vertical; evite instalarlos paralelos por encima o por debajo.",eeq-parte-a-seccion-a-15-2024-10-18-signed,16,A-15.01.2.1
+7,Ductos y zanja,EEQ,"Cama de arena de 10 cm bajo los ductos y arena hasta 10 cm sobre el ducto más alto; encima, relleno sin piedra compactado en capas de 20 cm.",eeq-parte-a-seccion-a-15-2024-10-18-signed,17,A-15.01.2
+8,Ductos y zanja,EEQ,"Si no se alcanza la profundidad mínima, una capa de hormigón de 20 cm en todo el trayecto.",eeq-parte-a-seccion-a-15-2024-10-18-signed,17,A-15.01.2
+9,Ductos y zanja,EEQ,"Ancho de la zanja: suma de diámetros, más 5 cm entre tubos, más 10 cm a cada pared.",eeq-parte-a-seccion-a-15-2024-10-18-signed,22,A-15.01.2.4
+10,Ductos y zanja,EEQ,"Una cinta de señalización si la zanja mide hasta 0,5 m de ancho; dos si es más ancha.",eeq-parte-a-seccion-a-15-2024-10-18-signed,22,A-15.01.2.5
+11,Ductos y zanja,MINISTERIO,Los cables ocupan como máximo el 40 % del ducto. No se empalman dentro del ducto: se cambia el tramo entero.,up-Manual-de-Construccion-Rev-02-a475,12,1.7
+12,Ductos y zanja,EEASA,Deje libre el 60 % de la sección del ducto; sin empalmes ni cambios de calibre a lo largo de la canalización.,eeasa-guia4,8,
+13,Ductos y zanja,NEC,"Donde el cable sale del suelo se protege hasta 2,5 m sobre el piso terminado.",nfpa-70-2023,,300.5(D)
+14,Ductos y zanja,NEC,"Ocupación máxima del tubo: 53 % con un cable, 31 % con dos, 40 % con tres o más.",nfpa-70-2023,,"Cap. 9, tabla 1"
+15,Ductos y zanja,NEC,"Tres cables con relación entre el diámetro interior del tubo y el del cable de 2,8 a 3,2 pueden trabarse al halarlos.",nfpa-70-2023,,"Cap. 9, tabla 1, nota"
+16,Ductos y zanja,NEC,"Todos los conductores del circuito, con su neutro y su tierra, van juntos en el mismo ducto o muy cerca en la zanja.",nfpa-70-2023,,300.5(I)
+17,Pozos,EEQ,"Pozo en cada cambio de dirección, en cada transición y a lo largo de los tramos rectos, cada 30 a 60 m.",eeq-parte-a-seccion-a-15-2024-10-18-signed,23,A-15.02.1
+18,Pozos,EEQ,"Paredes de hormigón armado de 210 kg/cm², de 12 cm como mínimo. La entrada queda a ras del piso.",eeq-parte-a-seccion-a-15-2024-10-18-signed,23,A-15.02.1
+19,Pozos,EEQ,El ducto más profundo queda al menos 10 cm sobre la base del pozo.,eeq-parte-a-seccion-a-15-2024-10-18-signed,23,A-15.02.1
+20,Pozos,EEQ,"Los tipos C y D llevan escalera o peldaños empotrados. Los ductos terminan 5 cm antes de la cara interior, con chaflán de 3 cm. No se aceptan pozos octogonales.",eeq-parte-a-seccion-a-15-2024-10-18-signed,24,A-15.02.1
+21,Pozos,EEQ,"Piso de hormigón de 10 cm con pendiente de 1,5 % hacia un drenaje de 75 mm o hacia material filtrante; o solo grava de 10 cm.",eeq-parte-a-seccion-a-15-2024-10-18-signed,28,A-15.02.3
+22,Pozos,MINISTERIO,"Los cables se apoyan en soportes, al menos 10 cm sobre el piso.",up-Manual-de-Construccion-Rev-02-a475,21,
+23,Pozos,NEC,"Con cables en dos paredes, 900 mm libres para trabajar; 750 mm si hay cables en una sola. Altura libre de 1,8 m, salvo que la boca quede a menos de 300 mm de la pared.",nfpa-70-2023,,110.72
+24,Pozos,NEC,"Más de 1000 V: en tramo recto, el pozo mide al menos 48 veces el diámetro exterior del mayor cable apantallado; en ángulo, 36 veces, más los demás cables de esa pared.",nfpa-70-2023,,110.74 y 314.71
+25,Pozos,NEC,Boca redonda de 650 mm o rectangular de 650 × 550 mm como mínimo. La tapa pesa más de 45 kg o se abre con herramienta.,nfpa-70-2023,,110.75
+26,Cables,EEQ,"Medio voltaje: cable monopolar de cobre o aluminio, XLPE o TRXLPE de 25 kV y 100 %, 90 °C, chaqueta roja; neutro de 1/3 en redes trifásicas y completo en monofásicas.",eeq-parte-a-seccion-a-15-2024-10-18-signed,65,A-15.05
+27,Cables,EEQ,Bajo voltaje: TTU de 600 V; se prefiere el aluminio.,eeq-parte-a-seccion-a-15-2024-10-18-signed,66,A-15.05
+28,Cables,EEASA,Radio mínimo de curvatura: 8 veces el diámetro del cable.,eeasa-guia4,8,
+29,Cables,NEC,Radio mínimo de curvatura por encima de 1000 V: 12 veces el diámetro si el cable es apantallado o con cubierta de plomo; 8 veces si no lo es.,nfpa-70-2023,,305.5
+30,Cables,NEC,"Más de tres conductores con corriente en el mismo ducto: 80 % con 4 a 6, 70 % con 7 a 9, 50 % con 10 a 20.",nfpa-70-2023,,310.15(C)(1)
+31,Cámaras,EEQ,"A nivel: puerta de 2,30 × 1,60 m como mínimo, resistente al fuego 3 horas (NEC 450.43), que abra 90 grados.",eeq-parte-a-seccion-a-15-2024-10-18-signed,30,A-15.03.1.2
+32,Cámaras,EEQ,Subterránea: losas de hormigón de 240 kg/cm²; paredes y pisos de 210 kg/cm²; resistente al fuego 3 horas.,eeq-parte-a-seccion-a-15-2024-10-18-signed,30,A-15.03.1.2
+33,Cámaras,EEQ,Acceso de personas de 70 × 70 cm o redondo de 60 cm. Escalera fija si la profundidad pasa de 2 m.,eeq-parte-a-seccion-a-15-2024-10-18-signed,31,A-15.03.1
+34,Cámaras,EEQ,"Canales interiores: 0,4 × 0,6 m para bajo voltaje y 0,6 × 0,6 m para medio voltaje.",eeq-parte-a-seccion-a-15-2024-10-18-signed,33,A-15.03.1.5
+35,Cámaras,EEQ,"El ancho libre frente al equipo es el del equipo o 762 mm en bajo voltaje y 914 mm en medio voltaje, el mayor. Altura libre de 2 m.",eeq-parte-a-seccion-a-15-2024-10-18-signed,73,A-15.06.1
+36,Cámaras,EEQ,"En cámaras subterráneas, solo transformadores ocasionalmente sumergibles y celdas aisladas o equipos en estado sólido.",eeq-parte-a-seccion-a-15-2024-10-18-signed,82,A-15.06.2
+37,Cámaras,MINISTERIO,"Ventilación natural: S = 1,8·10⁻⁴ · P / √H para la entrada y 1,10 · S para la salida (S en m², P en W de pérdidas, H en m entre aberturas).",up-Manual-de-Construccion-Rev-02-a475,35,3.14
+38,Cámaras,MINISTERIO,"Malla de tierra con cobre desnudo 2/0 AWG y varillas de al menos 1,80 m.",up-Manual-de-Construccion-Rev-02-a475,39,
+39,Cámaras,MINISTERIO,Resistencia de la malla de la cámara: 10 Ω como máximo.,up-Manual-de-Construccion-Rev-02-a475,40,
+40,Cámaras,MINISTERIO,La temperatura interior no supera en más de 15 °C a la exterior.,up-Manual-de-Construccion-Rev-02-a475,33,3.13.1
+41,Transformador pedestal,EEQ,"Libres: 1,5 m frente a la puerta y 1 m a los demás lados, sin muros, cercas fijas ni plantas. A 1 m de cualquier pared combustible.",eeq-9-parte-b-seccion-b-15,60,B-15.07.01
+42,Transformador pedestal,MINISTERIO,"Libres: 1,5 m al frente y 1 m a los demás lados. Puesta a tierra de 25 Ω como máximo.",up-Manual-de-Construccion-Rev-02-a475,46,4.2.5
+43,Transición y acometida,EEQ,Acometida con TTU de aluminio 4 AWG o de cobre 6 AWG como mínimo; hasta 25 m recomendados; un circuito por tubo.,eeq-parte-a-seccion-a-15-2024-10-18-signed,97,A-15.08
+44,Transición y acometida,EEQ,"Bajada del poste en tubo rígido de acero galvanizado de 6 m, sujeto con flejes. Cruceta para sostener el cable: 2 m en redes trifásicas y 1,2 m en monofásicas.",eeq-parte-a-seccion-a-15-2024-10-18-signed,88,A-15.07
+45,Transición y acometida,EEQ,En salidas de subestación el cable de medio voltaje es de cobre.,eeq-parte-a-seccion-a-15-2024-10-18-signed,88,A-15.07
+46,Transición y acometida,EEQ,"Puesta a tierra con cobre desnudo 1/0 AWG por dentro del poste, unido a la varilla con soldadura exotérmica.",eeq-parte-a-seccion-a-15-2024-10-18-signed,89,A-15.07
+47,Transición y acometida,EEQ,"Al mismo conductor de tierra se unen el neutro, los pararrayos y la pantalla del cable.",eeq-parte-a-seccion-a-15-2024-10-18-signed,90,A-15.07
+48,Transición y acometida,EEQ,En la transición de aérea a subterránea se usa tubo metálico.,eeq-parte-a-seccion-a-15-2024-10-18-signed,10,A-15.01.1
+49,Transición y acometida,EEQ,Barraje premoldeado de 4 o 6 vías: su centro queda a 120 cm del piso.,eeq-9-parte-b-seccion-b-15,48,B-15.06
+50,Transición y acometida,EEQ,"El barraje premoldeado se abre sin carga y no se usa en troncales ni en sus derivaciones. Hasta 200 kVA en total a 6,3 kV y 750 kVA a 22,8 kV; por encima, celdas.",eeq-9-parte-b-seccion-b-15,56,B-15.06

@@ -26,13 +26,24 @@ El acero estructural común fluye a unos 250 MPa. El valor real queda entre amba
 
 Las distancias se midieron sobre las mallas del modelo (puntos cada 20 a 35 mm), sin contar el perno que va dentro del aislador. No incluyen balanceo ni flecha del conductor.
 
+## Redes soterradas
+
+La sección predimensiona; no sustituye el diseño. Quedan fuera y los debe calcular un profesional:
+
+- la corriente admisible con más de tres ductos cargados o con otras fuentes de calor;
+- la tensión de halado del cable, el cortocircuito y la coordinación de protecciones;
+- la estabilidad de la zanja y su entibado (con tráfico pesado pasa de 1,5 m de profundidad), el nivel freático y la losa de pozos y cámaras;
+- la malla de tierra: solo se da el calibre y la resistencia máxima que pide la norma.
+
+Donde la EEQ, el Ministerio y el NEC no coinciden, está anotado en `observaciones`. Los valores del NEC no se cotejaron con el libro oficial.
+
 ## Programa y datos
 
 | Hallazgo | Estado |
 |---|---|
 | La orden `sql` permitía crear o abrir otros archivos con `ATTACH` y `VACUUM INTO`. | Bloqueado, con prueba |
 | Un dato con `</script>` podría inyectar código en el explorador. | No había ninguno; ahora se neutraliza al generar, con prueba |
-| Enlaces: los 478 son `https`. Sin contraseñas ni claves en los archivos ni en la historia de git. | Sin cambios |
+| Enlaces: los 479 son `https`. Sin contraseñas ni claves en los archivos ni en la historia de git. | Sin cambios |
 | El programa no usa red ni bibliotecas externas. El explorador solo pide las tipografías a Google Fonts. | Sin cambios |
 
 ## Repositorio (decisiones del dueño)

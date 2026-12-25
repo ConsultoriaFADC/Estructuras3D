@@ -5,7 +5,7 @@
 
 mallas.json: formas[i] = {e: escala en mm, v: vértices int16 en base64, t: triángulos uint16 en base64, c: color}
              cuerpos[estructura_id][nombre] = i
-La posición de cada pieza no está aquí: es la de datos/despiece.csv.
+La posición de cada pieza no está aquí: es la de datos/2-estructuras/despiece.csv.
 """
 import base64
 import csv

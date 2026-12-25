@@ -1,0 +1,34 @@
+nivel,material,calibre,aislamiento,kv,diametro_exterior_mm,diametro_de,corriente_a,condicion,corriente_ducto_a,codigo_eeq,documento,pagina
+BV,Al,6,TTU 75 °C,0.6,8.33,norma,75.0,al aire (310.17),50.0,01102035,eeq-seccion-c-f-2024-10-18-signed,37
+BV,Al,4,TTU 75 °C,0.6,9.53,norma,100.0,al aire (310.17),65.0,01102037,eeq-seccion-c-f-2024-10-18-signed,39
+BV,Al,2,TTU 75 °C,0.6,11.0,norma,135.0,al aire (310.17),90.0,01102039,eeq-seccion-c-f-2024-10-18-signed,41
+BV,Al,1/0,TTU 75 °C,0.6,14.25,norma,180.0,al aire (310.17),120.0,01102051,eeq-seccion-c-f-2024-10-18-signed,43
+BV,Al,2/0,TTU 75 °C,0.6,15.38,norma,210.0,al aire (310.17),135.0,01102052,eeq-seccion-c-f-2024-10-18-signed,45
+BV,Al,3/0,TTU 75 °C,0.6,16.68,norma,240.0,al aire (310.17),155.0,01102053,eeq-seccion-c-f-2024-10-18-signed,47
+BV,Al,4/0,TTU 75 °C,0.6,18.08,norma,280.0,al aire (310.17),180.0,01102054,eeq-seccion-c-f-2024-10-18-signed,49
+BV,Al,250,TTU 75 °C,0.6,19.78,norma,315.0,al aire (310.17),205.0,01102066,eeq-seccion-c-f-2024-10-18-signed,51
+BV,Al,350,TTU 75 °C,0.6,23.4,norma,395.0,al aire (310.17),250.0,01102077,eeq-seccion-c-f-2024-10-18-signed,53
+BV,Cu,8,TTU 75 °C,2,7.9,norma,70.0,al aire (310.17),50.0,01021733,eeq-seccion-c-f-2024-10-18-signed,55
+BV,Cu,6,TTU 75 °C,2,8.83,norma,95.0,al aire (310.17),65.0,01021735,eeq-seccion-c-f-2024-10-18-signed,57
+BV,Cu,4,TTU 75 °C,2,10.03,norma,125.0,al aire (310.17),85.0,01021737,eeq-seccion-c-f-2024-10-18-signed,59
+BV,Cu,2,TTU 75 °C,2,11.5,norma,170.0,al aire (310.17),115.0,01021739,eeq-seccion-c-f-2024-10-18-signed,61
+BV,Cu,1/0,TTU 75 °C,2,14.75,norma,230.0,al aire (310.17),150.0,01021751,eeq-seccion-c-f-2024-10-18-signed,63
+BV,Cu,2/0,TTU 75 °C,2,15.88,norma,265.0,al aire (310.17),175.0,01021752,eeq-seccion-c-f-2024-10-18-signed,65
+BV,Cu,3/0,TTU 75 °C,2,17.18,norma,310.0,al aire (310.17),200.0,01021753,eeq-seccion-c-f-2024-10-18-signed,67
+BV,Cu,4/0,TTU 75 °C,2,18.58,norma,360.0,al aire (310.17),230.0,01021754,eeq-seccion-c-f-2024-10-18-signed,69
+BV,Cu,250,TTU 75 °C,2,21.05,norma,405.0,al aire (310.17),255.0,01021765,eeq-seccion-c-f-2024-10-18-signed,71
+BV,Cu,350,TTU 75 °C,2,23.66,norma,505.0,al aire (310.17),310.0,01021769,eeq-seccion-c-f-2024-10-18-signed,73
+MV,Cu,2/0,"XLPE o TRXLPE 90 °C, 100 %",25,29.7,suma de mínimos,310.0,"enterrado (310.60, suelo a 20 °C)",230.0,01300552,eeq-seccion-c-f-2024-10-18-signed,101
+MV,Cu,3/0,"XLPE o TRXLPE 90 °C, 100 %",25,30.8,suma de mínimos,355.0,"enterrado (310.60, suelo a 20 °C)",260.0,01300553,eeq-seccion-c-f-2024-10-18-signed,104
+MV,Cu,4/0,"XLPE o TRXLPE 90 °C, 100 %",25,32.2,suma de mínimos,405.0,"enterrado (310.60, suelo a 20 °C)",295.0,01300554,eeq-seccion-c-f-2024-10-18-signed,107
+MV,Cu,250,"XLPE o TRXLPE 90 °C, 100 %",25,34.0,suma de mínimos,440.0,"enterrado (310.60, suelo a 20 °C)",325.0,01300565,eeq-seccion-c-f-2024-10-18-signed,110
+MV,Cu,350,"XLPE o TRXLPE 90 °C, 100 %",25,37.3,suma de mínimos,535.0,"enterrado (310.60, suelo a 20 °C)",390.0,01300569,eeq-seccion-c-f-2024-10-18-signed,113
+MV,Cu,500,"XLPE o TRXLPE 90 °C, 100 %",25,42.7,suma de mínimos,650.0,"enterrado (310.60, suelo a 20 °C)",465.0,01300575,eeq-seccion-c-f-2024-10-18-signed,116
+MV,Al,1/0,"XLPE o TRXLPE 90 °C, 100 %",25,28.6,suma de mínimos,215.0,"enterrado (310.60, suelo a 20 °C)",155.0,01402551,eeq-seccion-c-f-2024-10-18-signed,119
+MV,Al,2/0,"XLPE o TRXLPE 90 °C, 100 %",25,29.7,suma de mínimos,245.0,"enterrado (310.60, suelo a 20 °C)",175.0,01402552,eeq-seccion-c-f-2024-10-18-signed,122
+MV,Al,3/0,"XLPE o TRXLPE 90 °C, 100 %",25,30.8,suma de mínimos,275.0,"enterrado (310.60, suelo a 20 °C)",200.0,01402553,eeq-seccion-c-f-2024-10-18-signed,125
+MV,Al,4/0,"XLPE o TRXLPE 90 °C, 100 %",25,32.2,suma de mínimos,315.0,"enterrado (310.60, suelo a 20 °C)",230.0,01402554,eeq-seccion-c-f-2024-10-18-signed,128
+MV,Al,250,"XLPE o TRXLPE 90 °C, 100 %",25,34.0,suma de mínimos,345.0,"enterrado (310.60, suelo a 20 °C)",250.0,01402565,eeq-seccion-c-f-2024-10-18-signed,131
+MV,Al,350,"XLPE o TRXLPE 90 °C, 100 %",25,36.4,suma de mínimos,415.0,"enterrado (310.60, suelo a 20 °C)",305.0,01402569,eeq-seccion-c-f-2024-10-18-signed,134
+MV,Al,500,"XLPE o TRXLPE 90 °C, 100 %",25,41.7,suma de mínimos,510.0,"enterrado (310.60, suelo a 20 °C)",370.0,01402575,eeq-seccion-c-f-2024-10-18-signed,137
+MV,Al,750,"XLPE o TRXLPE 90 °C, 100 %",25,46.3,suma de mínimos,635.0,"enterrado (310.60, suelo a 20 °C)",455.0,01402578,eeq-seccion-c-f-2024-10-18-signed,140

@@ -1,0 +1,37 @@
+codigo,codigo_up,tipo,fuente,configuracion,lugar,uso,descripcion,documento,pagina,documento_materiales,pagina_materiales
+EU0-0CS,EU0001,camara,MINISTERIO,CS,,,Cámara eléctrica subterránea,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,53
+EU0-0CN,EU0002,camara,MINISTERIO,CN,,,Cámara eléctrica a nivel,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,51
+EU0-0B1x2B1,EU0003,banco,MINISTERIO,1x2B,acera,,Banco de ductos config. 1x2 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,1
+EU0-0B1x3B1,EU0004,banco,MINISTERIO,1x3B,acera,,Banco de ductos config. 1x3 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,3
+EU0-0B1x4B1,EU0005,banco,MINISTERIO,1x4B,acera,,Banco de ductos config. 1x4 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,5
+EU0-0B2x2B1,EU0006,banco,MINISTERIO,2x2B,acera,,Banco de ductos config. 2x2 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,7
+EU0-0B2x3B1,EU0007,banco,MINISTERIO,2x3B,acera,,Banco de ductos config. 2x3 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,9
+EU0-0B2x4B1,EU0008,banco,MINISTERIO,2x4B,acera,,Banco de ductos config. 2x4 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,11
+EU0-0B3x2B1,EU0009,banco,MINISTERIO,3x2B,acera,,Banco de ductos config. 3x2 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,13
+EU0-0B3x3B1,EU0010,banco,MINISTERIO,3x3B,acera,,Banco de ductos config. 3x3 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,15
+EU0-0B3x4B1,EU0011,banco,MINISTERIO,3x4B,acera,,Banco de ductos config. 3x4 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,17
+EU0-0B4x2B1,EU0012,banco,MINISTERIO,4x2B,acera,,Banco de ductos config. 4x2 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,19
+EU0-0B4x3B1,EU0013,banco,MINISTERIO,4x3B,acera,,Banco de ductos config. 4x3 de 110 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,21
+EU0-0B1x2C1,EU0014,banco,MINISTERIO,1x2C,acera,,Banco de ductos config. 1x2 de 160 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,23
+EU0-0B2x2C1,EU0015,banco,MINISTERIO,2x2C,acera,,Banco de ductos config. 2x2 de 160 mm. en acera,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,25
+EU0-0B(1x2C+2x2B)1,EU0016,banco,MINISTERIO,(1x2C+2x2B),acera,,"Banco ductos,config.1x2 de Ø160 mm+2x2 de Ø110 mm acera",up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,27
+EU0-0B(2x2C+1x2B)1,EU0017,banco,MINISTERIO,(2x2C+1x2B),acera,,"Banco ductos,config.2x2 de Ø160 mm+1x2 de Ø110 mm acera",up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,29
+EU0-0B1x2B2,EU0018,banco,MINISTERIO,1x2B,calzada,,Banco de ductos config. 1x2 de 110 mm. calzada,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,31
+EU0-0B2x2B2,EU0019,banco,MINISTERIO,2x2B,calzada,,Banco de ductos config. 2x2 de 110 mm. calzada,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,33
+EU0-0B3x4B2,EU0020,banco,MINISTERIO,3x4B,calzada,,Banco de ductos config. 3x4 de 110 mm. calzada,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,35
+EU0-0B(1x2C+2x2B)2,EU0021,banco,MINISTERIO,(1x2C+2x2B),calzada,,"Banco ductos,config.1x2 de Ø160 mm+2x2 de Ø110 mm calzada",up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,37
+EU0-0B(2x2C+1x2B)2,EU0022,banco,MINISTERIO,(2x2C+1x2B),calzada,,"Banco ductos,config.2x2 de Ø160 mm+1x2 de Ø110 mm calzada",up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,39
+EU0-0PA,EU0023,pozo,MINISTERIO,PA,,,Pozo tipo A,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,41
+EU0-0PB,EU0024,pozo,MINISTERIO,PB,,,Pozo tipo B,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,43
+EU0-0PC,EU0025,pozo,MINISTERIO,PC,,,Pozo tipo C,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,45
+EU0-0PD,EU0026,pozo,MINISTERIO,PD,,,Pozo tipo D,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,47
+EU0-0PE,EU0027,pozo,MINISTERIO,PE,,,Pozo tipo E,up-Codificacion-a9d3,1,up-Manual-de-UP-aa1b,49
+EU0-0PX,EU0028,pozo,MINISTERIO,PX,,,Pozo tipo X,up-Codificacion-a9d3,1,,
+EU0-0PY,EU0029,pozo,MINISTERIO,PY,,,Pozo tipo Y,up-Codificacion-a9d3,1,,
+EU0-0PZ,EU0030,pozo,MINISTERIO,PZ,,,Pozo tipo Z,up-Codificacion-a9d3,1,,
+EU0_0B4x3C2T,,banco,EEQ,4x3C,calzada,Salidas de subestaciones,"Banco de ductos 4x3C con triducto, en calzada",eeq-9-parte-b-seccion-b-15,8,,
+EU0_0B(2x3C+2x3B)2T,,banco,EEQ,(2x3C+2x3B),calzada,Ingreso o salida de cámaras de seccionamiento,"Banco de ductos 2x3C+2x3B con triducto, en calzada",eeq-9-parte-b-seccion-b-15,9,,
+EU0_0B(1x3C+3x3B)2T,,banco,EEQ,(1x3C+3x3B),calzada,Ingreso o salida de cámaras de transformación,"Banco de ductos 1x3C+3x3B con triducto, en calzada",eeq-9-parte-b-seccion-b-15,10,,
+EU0_0B(1x3C+2x3B)2T,,banco,EEQ,(1x3C+2x3B),calzada,Ingreso o salida de cámaras de transformación,"Banco de ductos 1x3C+2x3B con triducto, en calzada",eeq-9-parte-b-seccion-b-15,11,,
+EU0_0B3x3B2T,,banco,EEQ,3x3B,calzada,Ingreso o salida de cámaras de transformación,"Banco de ductos 3x3B con triducto, en calzada",eeq-9-parte-b-seccion-b-15,12,,
+EU0_0B2x2B2T,,banco,EEQ,2x2B,calzada,Ingreso a cámaras de transformación o circuitos exprés,"Banco de ductos 2x2B con triducto, en calzada",eeq-9-parte-b-seccion-b-15,13,,
