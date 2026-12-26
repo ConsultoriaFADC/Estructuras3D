@@ -26,6 +26,9 @@ NOMBRE = {
 }
 
 
+AGUJEROS = 38      # mm del tope del ala de la cruceta a la línea de sus agujeros
+
+
 class Armado:
     def __init__(self, codigo, largo, r0):
         self.codigo, self.largo, self.r0 = codigo, largo, r0
@@ -173,7 +176,9 @@ def media_tension(cod, g):
             a.puente(0, -f, f, z + 66, (0, -100, 195), exp=(0, 0, 880), h=330)
     if fase == '1' and disp == 'C':
         return a
-    # Crucetas.
+    # Crucetas. Se arman con zc en el tope del ala y al final suben AGUJEROS: la cota de la lámina
+    # (0,20 m desde la punta en 3S y 3V) va a la línea de pernos, no al tope.
+    desde = len(a.cuerpos)
     vol = disp == 'V'
     zc = {'CP': -500, 'CA': -500, 'CR': -500, 'CD': -700}.get(disp + fn, -200)
     rp, za, sep = a.crucetas(zc, doble, vol)
@@ -214,6 +219,9 @@ def media_tension(cod, g):
                 if vol and fase == '1':
                     a.pon('varilla_armar', 'varilla', (xpin(i), -ypin, ztop), par={'largo': 220}, exp=(0, -420, 760))
                 a.puente(x, -(sep / 2 + 75 + 564.5), sep / 2 + 70 + 564.5, zb + 66, (xpin(i), -ypin, ztop), exp=(0, -300, 880))
+    for c in a.cuerpos[desde:]:
+        x, y, z = c['o']
+        c['o'] = (x, y, round(z + AGUJEROS, 2))
     return a
 
 
